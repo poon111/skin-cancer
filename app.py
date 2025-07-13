@@ -70,9 +70,8 @@ st.markdown("""
 
 st.markdown("""**สามารถตรวจมะเร็งผิวหนังชนิด:**
 
-    - Melanoma  
     - Basal cell carcinoma  
-    - Squamous cell carcinoma  
+  
 """, unsafe_allow_html=True)
 
 # Camera input
