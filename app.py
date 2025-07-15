@@ -103,7 +103,6 @@ if image is not None:
 
     # Show prediction
     st.markdown(f"### Predicted Class: **{class_name}**")
-    st.markdown(f"ความมั่นใจของโมเดล: **{confidence:.2%}**")
     st.success("Classification complete.")
 
 # Disease-specific information
