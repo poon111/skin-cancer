@@ -68,7 +68,7 @@ test.describe('Varee Smart Traffic (demo mode)', () => {
     await expect(page.getByTestId('qr-locked')).toBeVisible();
     await page.getByPlaceholder('https://forms.gle/…').first().fill('https://forms.gle/example');
     await page.getByTestId('approve').check();
-    await expect(page.getByTestId('qr-area').locator('img')).toBeVisible();
+    await expect(page.getByTestId('qr-area').locator('img').first()).toBeVisible();
     await page.getByRole('tab', { name: 'ตรวจสอบข้อมูล' }).click();
     await expect(page.getByTestId('val-summary')).toBeVisible();
   });
