@@ -1,5 +1,5 @@
 import type { DistItem, Filters, Settings, TrafficRecord } from '../types';
-import { CAUSES, FLEX, GRADES, METHODS, SOLUTIONS, dropMid, isVehicleMethod, timeMid } from '../utils/buckets';
+import { CAUSES, DISTANCES, FLEX, GRADES, METHODS, PLACES, SOLUTIONS, TRAVEL_TIMES, dropMid, isVehicleMethod, timeMid } from '../utils/buckets';
 import { suppressCounts } from '../utils/privacy';
 import { mean } from '../utils/stats';
 import { slotLabel, slotsWithEdges, windowSlots } from '../utils/time';
@@ -143,4 +143,19 @@ export function overview(rs: TrafficRecord[], s: Settings, lang: 'th' | 'en' = '
     peakArrival: peakSlot(arr), peakDeparture: peakSlot(dep),
     methods: methodDistribution(rs, k, lang),
   };
+}
+
+export const distanceDistribution = (rs: TrafficRecord[], k: number, lang: 'th' | 'en' = 'th') =>
+  distribution(rs, DISTANCES.map((d) => ({ key: d.key, label: d[lang] })), (r) => r.distance, k);
+export const travelTimeDistribution = (rs: TrafficRecord[], k: number, lang: 'th' | 'en' = 'th') =>
+  distribution(rs, TRAVEL_TIMES.map((d) => ({ key: d.key, label: d[lang] })), (r) => r.travelTime, k);
+export const placeDistribution = (rs: TrafficRecord[], k: number, lang: 'th' | 'en' = 'th') =>
+  distribution(rs.filter((r) => isVehicleMethod(r.method)), PLACES.filter((p) => p.key !== 'not_applicable').map((d) => ({ key: d.key, label: d[lang] })), (r) => r.dropoffPlace, k);
+
+/** Which drop-off arrangements go with longer delays (vehicle users only; groups below k hidden). */
+export function delayByPlace(rs: TrafficRecord[], k: number, lang: 'th' | 'en' = 'th') {
+  return PLACES.filter((p) => p.key !== 'not_applicable').map((p) => {
+    const g = rs.filter((r) => isVehicleMethod(r.method) && r.dropoffPlace === p.key && r.morningDelay !== undefined);
+    return { key: p.key, label: p[lang], n: g.length, morning: g.length >= k ? avgMorningDelay(g) : undefined, dropoffSec: g.length >= k ? avgDropoffSec(g) : undefined };
+  }).filter((x) => x.n > 0);
 }

@@ -1,5 +1,5 @@
 import type { Settings, TrafficRecord } from '../types';
-import { GRADES, METHODS, TIME_BUCKETS } from './buckets';
+import { DISTANCES, GRADES, METHODS, PLACES, TIME_BUCKETS, TRAVEL_TIMES } from './buckets';
 import { slotsWithEdges } from './time';
 
 export interface Issue { id: string; level: 'error' | 'warning'; message: string }
@@ -25,6 +25,10 @@ export function validateRecords(rs: TrafficRecord[], s: Settings): { issues: Iss
     }
     if (r.grade && !GRADES.includes(r.grade)) add(r, 'error', 'Unknown grade');
     if (r.method && !methods.includes(r.method)) add(r, 'error', 'Unknown transportation method');
+    if (r.pmMethod && !methods.includes(r.pmMethod)) add(r, 'error', 'Unknown afternoon method');
+    if (r.distance && !DISTANCES.some((x) => x.key === r.distance)) add(r, 'error', 'Unknown distance range');
+    if (r.travelTime && !TRAVEL_TIMES.some((x) => x.key === r.travelTime)) add(r, 'error', 'Unknown travel-time range');
+    if (r.dropoffPlace && !PLACES.some((x) => x.key === r.dropoffPlace)) add(r, 'error', 'Unknown drop-off place');
     for (const f of [r.morningDelay, r.afternoonDelay, r.pickupWait]) if (f && !buckets.includes(f)) add(r, 'error', 'Invalid time range value');
     if (r.arrivalSlot && !am.includes(r.arrivalSlot)) add(r, 'error', 'Arrival slot not in morning window options');
     if (r.departureSlot && !pm.includes(r.departureSlot)) add(r, 'error', 'Departure slot not in afternoon window options');

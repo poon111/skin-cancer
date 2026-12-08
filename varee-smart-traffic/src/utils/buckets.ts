@@ -75,3 +75,17 @@ export const UNUSUAL: { key: UnusualKey; th: string; en: string }[] = [
 ];
 
 export const gradeLevel = (g?: Grade) => (g ? (['M1', 'M2', 'M3'].includes(g) ? 'M1–M3' : 'M4–M6') : undefined);
+
+export const DISTANCES = [
+  { key: 'lt1', th: 'น้อยกว่า 1 กม.', en: '< 1 km' }, { key: '1-3', th: '1–3 กม.', en: '1–3 km' }, { key: '3-5', th: '3–5 กม.', en: '3–5 km' },
+  { key: '5-10', th: '5–10 กม.', en: '5–10 km' }, { key: 'gt10', th: 'มากกว่า 10 กม.', en: '> 10 km' },
+] as const;
+export const TRAVEL_TIMES = [
+  { key: 'lt10', th: 'น้อยกว่า 10 นาที', en: '< 10 min' }, { key: '10-20', th: '10–20 นาที', en: '10–20 min' }, { key: '20-30', th: '20–30 นาที', en: '20–30 min' },
+  { key: '30-45', th: '30–45 นาที', en: '30–45 min' }, { key: 'gt45', th: 'มากกว่า 45 นาที', en: '> 45 min' },
+] as const;
+export const PLACES = [
+  { key: 'inside_school', th: 'จอดส่งภายในบริเวณโรงเรียน', en: 'Inside school grounds' }, { key: 'at_gate', th: 'จอดส่งที่ประตู/ริมถนนหน้าโรงเรียน', en: 'At the gate / kerb in front' },
+  { key: 'side_street', th: 'จอดส่งที่ถนนข้างเคียงแล้วเดินเข้าโรงเรียน', en: 'Side street, then walk' }, { key: 'far_walk', th: 'ลงรถไกลจากโรงเรียนแล้วเดินมา', en: 'Dropped far away, then walk' },
+  { key: 'not_applicable', th: 'ไม่เกี่ยวข้อง (เดิน/ขี่เอง)', en: 'Not applicable (walk/ride own)' },
+] as const;

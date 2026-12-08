@@ -1,521 +1,521 @@
-id,survey,synthetic,date,grade,method,session,arrival_slot,departure_slot,morning_delay,afternoon_delay,pickup_wait,occupancy,dropoff_duration,severity,causes,area,flex_arrival,carpool,acc_stagger_arrival,acc_shared_ride,acc_separate_zones,acc_pickup_coordination,acc_stagger_dismissal,unusual,satisfaction,solution_tried
-A-DEMO-0001,A,TRUE,2026-01-12,M6,bicycle,,07:30,17:00,11-15,6-10,0,,,5,double_parking|junction_signal,area_gate,15,maybe,3,1,3,5,2,,,
-A-DEMO-0002,A,TRUE,2026-01-13,M2,bicycle,,07:15,before,6-10,1-5,0,,,3,many_vehicles|double_parking|slow_dropoff,area_front_road,no,yes,2,2,3,4,2,,,
-A-DEMO-0003,A,TRUE,2026-01-14,M2,parent_car,,07:00,16:45,6-10,11-15,11-15,2,30-60,3,many_vehicles|double_parking|narrow_road|weather,area_dropoff,no,maybe,3,1,5,3,3,,,
-A-DEMO-0004,A,TRUE,2026-01-15,M1,private_van,,07:15,17:00,11-15,6-10,6-10,5,lt30,3,many_vehicles|double_parking|pickup_crowd,area_dropoff,15,yes,5,2,3,4,4,,,
-A-DEMO-0005,A,TRUE,2026-01-16,M2,songthaew,,07:30,16:45,11-15,11-15,11-15,5,120-300,3,many_vehicles|pickup_crowd|weather,area_gate,15,no,3,3,4,4,3,,,
-A-DEMO-0006,A,TRUE,2026-01-12,M3,parent_motorcycle,,07:15,16:45,11-15,11-15,11-15,2,30-60,3,slow_dropoff,area_gate,30,maybe,4,3,4,3,3,,,
-A-DEMO-0007,A,TRUE,2026-01-13,M4,parent_motorcycle,,before,16:30,6-10,6-10,1-5,1,30-60,3,many_vehicles|pickup_crowd|weather,area_dropoff,15,maybe,3,1,3,4,4,,,
-A-DEMO-0008,A,TRUE,2026-01-14,M3,public_transit,,07:30,17:00,11-15,1-5,0,,,4,many_vehicles,area_unsure,no,yes,1,3,4,3,4,,,
-A-DEMO-0009,A,TRUE,2026-01-15,M6,private_van,,07:30,16:30,11-15,6-10,11-15,4,60-120,3,double_parking|events_roadworks,area_gate,no,maybe,3,1,3,5,5,,,
-A-DEMO-0010,A,TRUE,2026-01-16,M5,songthaew,,07:00,17:00,6-10,11-15,6-10,3,60-120,2,many_vehicles|pickup_crowd|junction_signal|weather,area_front_road,30,no,3,3,5,4,2,,,
-A-DEMO-0011,A,TRUE,2026-01-12,M6,songthaew,,07:45,16:45,6-10,11-15,11-15,4,60-120,3,many_vehicles|double_parking|slow_dropoff|pickup_crowd,area_front_road,no,maybe,3,2,4,4,1,,,
-A-DEMO-0012,A,TRUE,2026-01-13,M3,public_transit,,07:15,16:45,6-10,11-15,0,,,2,many_vehicles|slow_dropoff|narrow_road|pickup_crowd|junction_signal,area_dropoff,no,maybe,2,3,3,4,3,,,
-A-DEMO-0013,A,TRUE,2026-01-14,M5,songthaew,,07:00,17:00,1-5,6-10,6-10,4,60-120,2,double_parking|junction_signal|weather,area_unsure,45,maybe,3,3,4,3,2,,,
-A-DEMO-0014,A,TRUE,2026-01-15,M2,bicycle,,07:30,17:15,6-10,1-5,0,,,3,many_vehicles|pickup_crowd,area_gate,no,maybe,3,3,3,4,2,,,
-A-DEMO-0015,A,TRUE,2026-01-16,M2,public_transit,,before,17:00,1-5,1-5,0,,,3,double_parking|slow_dropoff|narrow_road|pickup_crowd,area_gate,no,no,4,2,4,3,3,,,
-A-DEMO-0016,A,TRUE,2026-01-12,M3,private_van,,after,16:45,11-15,11-15,11-15,5,30-60,2,many_vehicles|double_parking|slow_dropoff|narrow_road,area_front_road,15,yes,2,3,4,4,2,,,
-A-DEMO-0017,A,TRUE,2026-01-13,M1,parent_motorcycle,,07:15,17:15,6-10,6-10,6-10,1,30-60,4,junction_signal,area_dropoff,15,maybe,3,2,2,3,3,,,
-A-DEMO-0018,A,TRUE,2026-01-14,M2,other,,07:30,17:00,11-15,6-10,0,,,3,narrow_road,area_gate,15,maybe,2,3,4,4,4,,,
-A-DEMO-0019,A,TRUE,2026-01-15,M1,parent_car,,07:15,16:45,6-10,11-15,11-15,1,120-300,3,many_vehicles|slow_dropoff|pickup_crowd,area_junction,30,no,3,3,4,4,4,,,
-A-DEMO-0020,A,TRUE,2026-01-16,M6,songthaew,,before,16:45,6-10,11-15,11-15,5,60-120,3,many_vehicles|junction_signal,area_front_road,no,no,4,2,3,4,2,,,
-A-DEMO-0021,A,TRUE,2026-01-12,M3,songthaew,,07:30,17:15,11-15,1-5,1-5,5,60-120,2,,area_dropoff,no,maybe,4,2,5,3,3,,,
-A-DEMO-0022,A,TRUE,2026-01-13,M2,bicycle,,07:30,17:15,11-15,6-10,0,,,2,many_vehicles|narrow_road|pickup_crowd|junction_signal,area_gate,30,no,3,4,4,3,4,,,
-A-DEMO-0023,A,TRUE,2026-01-14,M6,parent_car,,07:30,17:00,11-15,11-15,11-15,1,120-300,3,many_vehicles|double_parking|slow_dropoff|pickup_crowd,area_front_road,no,yes,4,2,4,4,3,,,
-A-DEMO-0024,A,TRUE,2026-01-15,M4,walk,,07:30,16:45,6-10,11-15,0,,,3,many_vehicles|double_parking|junction_signal,area_front_road,30,maybe,2,3,4,5,3,,,
-A-DEMO-0025,A,TRUE,2026-01-16,M6,parent_motorcycle,,07:45,16:30,6-10,1-5,11-15,2,60-120,1,many_vehicles|slow_dropoff|narrow_road|pickup_crowd|weather,area_gate,no,no,2,3,4,5,2,,,
-A-DEMO-0026,A,TRUE,2026-01-12,M5,parent_car,,07:30,16:30,16-20,6-10,6-10,1,60-120,5,events_roadworks,area_dropoff,no,maybe,3,4,3,4,2,,,
-A-DEMO-0027,A,TRUE,2026-01-13,M2,other,,07:45,16:30,6-10,1-5,0,,,3,double_parking|pickup_crowd|junction_signal,area_gate,no,maybe,4,4,4,5,2,,,
-A-DEMO-0028,A,TRUE,2026-01-14,M2,parent_motorcycle,,07:30,16:45,6-10,16-20,6-10,1,60-120,4,many_vehicles|slow_dropoff,area_unsure,no,maybe,3,2,3,3,4,,,
-A-DEMO-0029,A,TRUE,2026-01-15,M2,parent_car,,07:30,17:15,11-15,1-5,6-10,3,60-120,3,narrow_road|events_roadworks,area_gate,15,no,3,3,4,4,2,,,
-A-DEMO-0030,A,TRUE,2026-01-16,M3,public_transit,,07:45,17:15,6-10,1-5,0,,,4,narrow_road|pickup_crowd|junction_signal,area_gate,30,no,4,2,2,5,3,,,
-A-DEMO-0031,A,TRUE,2026-01-12,M4,parent_car,,07:00,16:30,6-10,11-15,6-10,1,30-60,2,,area_gate,15,no,3,1,4,3,2,,,
-A-DEMO-0032,A,TRUE,2026-01-13,M6,parent_car,,07:00,17:00,1-5,6-10,11-15,2,60-120,1,many_vehicles|double_parking|slow_dropoff|junction_signal|weather,area_gate,no,maybe,3,3,3,4,3,,,
-A-DEMO-0033,A,TRUE,2026-01-14,M3,parent_motorcycle,,07:00,after,6-10,1-5,6-10,1,30-60,5,double_parking|junction_signal|weather,area_gate,15,yes,3,2,3,3,3,,,
-A-DEMO-0034,A,TRUE,2026-01-15,M6,parent_motorcycle,,after,16:45,1-5,11-15,16-20,1,30-60,1,many_vehicles|double_parking|pickup_crowd,area_front_road,15,no,5,4,4,2,4,,,
-A-DEMO-0035,A,TRUE,2026-01-16,M4,bicycle,,07:15,16:30,6-10,1-5,0,,,3,many_vehicles|pickup_crowd,area_dropoff,no,yes,3,3,3,5,3,,,
-A-DEMO-0036,A,TRUE,2026-01-12,M4,other,,07:30,16:45,11-15,11-15,0,,,2,many_vehicles|double_parking|slow_dropoff,area_front_road,no,no,2,2,3,4,3,,,
-A-DEMO-0037,A,TRUE,2026-01-13,M1,parent_motorcycle,,07:30,before,16-20,6-10,6-10,1,60-120,4,many_vehicles|pickup_crowd,area_front_road,30,yes,2,4,5,4,5,,,
-A-DEMO-0038,A,TRUE,2026-01-14,M5,parent_motorcycle,,07:45,before,1-5,1-5,6-10,1,60-120,4,many_vehicles|pickup_crowd,area_front_road,15,no,3,2,5,4,2,,,
-A-DEMO-0039,A,TRUE,2026-01-15,M2,parent_motorcycle,,before,16:30,1-5,1-5,11-15,2,60-120,1,many_vehicles|double_parking|junction_signal,area_front_road,15,no,4,2,5,3,2,,,
-A-DEMO-0040,A,TRUE,2026-01-16,M3,walk,,07:15,before,6-10,0,0,,,4,double_parking,area_dropoff,no,yes,2,2,3,4,4,,,
-A-DEMO-0041,A,TRUE,2026-01-12,M2,parent_car,,07:00,after,6-10,1-5,6-10,2,60-120,3,many_vehicles|slow_dropoff|junction_signal|weather,area_front_road,30,yes,3,1,5,4,2,,,
-A-DEMO-0042,A,TRUE,2026-01-13,M5,other,,before,before,1-5,0,0,,,2,many_vehicles|slow_dropoff,area_dropoff,no,no,2,3,5,4,1,,,
-A-DEMO-0043,A,TRUE,2026-01-14,M5,parent_motorcycle,,07:00,17:15,6-10,6-10,16-20,2,30-60,3,double_parking|slow_dropoff,area_front_road,15,no,4,2,4,4,3,,,
-A-DEMO-0044,A,TRUE,2026-01-15,M3,parent_motorcycle,,07:00,17:00,0,6-10,11-15,1,60-120,2,many_vehicles|narrow_road,area_gate,30,no,3,3,3,3,2,,,
-A-DEMO-0045,A,TRUE,2026-01-16,M6,parent_motorcycle,,07:00,17:00,6-10,11-15,6-10,1,60-120,2,many_vehicles|double_parking,area_dropoff,15,yes,3,2,4,5,2,,,
-A-DEMO-0046,A,TRUE,2026-01-12,M4,parent_motorcycle,,07:15,17:00,6-10,6-10,6-10,2,60-120,3,many_vehicles|weather,area_dropoff,no,maybe,3,2,5,4,4,,,
-A-DEMO-0047,A,TRUE,2026-01-13,M5,parent_car,,before,17:15,6-10,6-10,6-10,3,60-120,1,many_vehicles|double_parking,area_gate,no,yes,4,3,5,3,2,,,
-A-DEMO-0048,A,TRUE,2026-01-14,M5,parent_car,,07:15,17:00,6-10,6-10,11-15,1,60-120,1,double_parking|junction_signal,area_front_road,15,maybe,3,3,4,3,2,,,
-A-DEMO-0049,A,TRUE,2026-01-15,M3,motorcycle_self,,07:15,16:45,6-10,1-5,0,,,3,many_vehicles,area_dropoff,45,no,2,2,4,4,4,,,
-A-DEMO-0050,A,TRUE,2026-01-16,M3,public_transit,,07:30,16:30,11-15,0,0,,,3,many_vehicles|double_parking|slow_dropoff|weather,area_gate,30,no,5,3,3,3,3,,,
-A-DEMO-0051,A,TRUE,2026-01-12,M4,other,,07:15,16:30,1-5,0,0,,,3,many_vehicles|slow_dropoff|junction_signal,area_dropoff,no,yes,3,2,5,3,4,,,
-A-DEMO-0052,A,TRUE,2026-01-13,M2,parent_motorcycle,,07:15,16:45,11-15,16-20,11-15,1,30-60,2,double_parking|narrow_road,area_dropoff,no,maybe,2,3,4,5,3,,,
-A-DEMO-0053,A,TRUE,2026-01-14,M6,public_transit,,after,17:15,1-5,1-5,0,,,2,many_vehicles|narrow_road,area_dropoff,no,maybe,2,3,3,2,3,,,
-A-DEMO-0054,A,TRUE,2026-01-15,M4,parent_motorcycle,,before,17:00,0,1-5,11-15,1,60-120,1,many_vehicles|double_parking|pickup_crowd|junction_signal,area_front_road,15,maybe,4,4,4,3,4,,,
-A-DEMO-0055,A,TRUE,2026-01-16,M4,private_van,,07:30,before,16-20,6-10,6-10,3,30-60,4,narrow_road|pickup_crowd|weather,area_dropoff,15,yes,2,1,2,4,3,,,
-A-DEMO-0056,A,TRUE,2026-01-12,M5,private_van,,07:15,16:45,11-15,6-10,6-10,5,60-120,3,many_vehicles|narrow_road|pickup_crowd|weather,area_front_road,no,no,3,4,3,4,3,,,
-A-DEMO-0057,A,TRUE,2026-01-13,M4,private_van,,07:15,before,6-10,1-5,11-15,5,120-300,4,many_vehicles|slow_dropoff|narrow_road,area_gate,15,maybe,3,2,4,3,3,,,
-A-DEMO-0058,A,TRUE,2026-01-14,M2,parent_motorcycle,,07:30,16:30,16-20,6-10,6-10,1,60-120,3,many_vehicles|narrow_road|pickup_crowd|junction_signal|weather|events_roadworks,area_front_road,no,yes,4,3,4,4,3,,,
-A-DEMO-0059,A,TRUE,2026-01-15,M3,public_transit,,07:00,17:00,1-5,6-10,0,,,1,many_vehicles|slow_dropoff|pickup_crowd,area_front_road,no,yes,3,3,2,4,3,,,
-A-DEMO-0060,A,TRUE,2026-01-16,M3,parent_car,,07:15,16:45,6-10,11-15,11-15,1,60-120,5,many_vehicles|double_parking|narrow_road|junction_signal,area_front_road,30,maybe,3,4,5,2,4,,,
-A-DEMO-0061,A,TRUE,2026-01-12,M1,walk,,07:00,16:45,1-5,6-10,0,,,3,many_vehicles|slow_dropoff|narrow_road|pickup_crowd|junction_signal,area_gate,no,no,4,3,4,3,4,,,
-A-DEMO-0062,A,TRUE,2026-01-13,M2,taxi_app,,07:30,16:30,11-15,11-15,1-5,2,60-120,3,many_vehicles|double_parking|slow_dropoff|narrow_road|pickup_crowd,area_junction,30,no,3,4,3,3,4,,,
-A-DEMO-0063,A,TRUE,2026-01-14,M3,private_van,,07:30,16:30,16-20,6-10,11-15,4,60-120,5,many_vehicles|narrow_road|pickup_crowd|junction_signal,area_gate,no,maybe,3,2,4,5,3,,,
-A-DEMO-0064,A,TRUE,2026-01-15,M6,parent_car,,07:45,17:00,6-10,11-15,16-20,1,30-60,4,many_vehicles|slow_dropoff|narrow_road|pickup_crowd,area_dropoff,15,no,2,3,3,3,4,,,
-A-DEMO-0065,A,TRUE,2026-01-16,M5,motorcycle_self,,07:30,16:45,11-15,11-15,0,,,3,many_vehicles|slow_dropoff|events_roadworks,area_gate,no,no,2,4,4,4,3,,,
-A-DEMO-0066,A,TRUE,2026-01-12,M1,songthaew,,07:45,16:45,1-5,11-15,11-15,3,60-120,2,narrow_road,area_front_road,30,yes,3,2,3,4,2,,,
-A-DEMO-0067,A,TRUE,2026-01-13,M2,private_van,,07:45,16:45,6-10,11-15,16-20,5,60-120,2,many_vehicles|pickup_crowd|junction_signal,area_front_road,15,maybe,3,3,3,4,2,,,
-A-DEMO-0068,A,TRUE,2026-01-14,M5,parent_motorcycle,,07:15,16:30,6-10,6-10,6-10,1,60-120,2,,area_gate,15,maybe,3,3,4,2,2,,,
-A-DEMO-0069,A,TRUE,2026-01-15,M4,parent_car,,07:45,17:00,6-10,0,11-15,2,60-120,3,many_vehicles|double_parking|slow_dropoff|pickup_crowd,area_front_road,30,yes,3,1,5,2,3,,,
-A-DEMO-0070,A,TRUE,2026-01-16,M3,parent_car,,07:30,16:30,6-10,6-10,11-15,1,60-120,4,many_vehicles|slow_dropoff|pickup_crowd,area_dropoff,15,maybe,2,4,5,3,3,,,
-A-DEMO-0071,A,TRUE,2026-01-12,M4,walk,,07:30,16:30,6-10,1-5,0,,,4,many_vehicles,area_dropoff,no,no,2,4,5,4,5,,,
-A-DEMO-0072,A,TRUE,2026-01-13,M1,walk,,07:30,after,11-15,1-5,0,,,4,many_vehicles|slow_dropoff|pickup_crowd|junction_signal,area_dropoff,45,no,4,2,4,5,2,,,
-A-DEMO-0073,A,TRUE,2026-01-14,M3,parent_motorcycle,,before,16:45,6-10,6-10,11-15,2,60-120,3,many_vehicles|double_parking|slow_dropoff|junction_signal,area_gate,15,maybe,4,3,3,3,2,,,
-A-DEMO-0074,A,TRUE,2026-01-15,M6,parent_motorcycle,,07:30,16:30,11-15,6-10,11-15,2,60-120,2,double_parking|pickup_crowd|junction_signal,area_unsure,no,maybe,4,2,4,2,4,,,
-A-DEMO-0075,A,TRUE,2026-01-16,M1,taxi_app,,07:15,16:45,6-10,16-20,11-15,2,60-120,3,many_vehicles|pickup_crowd|junction_signal,area_front_road,15,maybe,2,2,4,3,1,,,
-A-DEMO-0076,A,TRUE,2026-01-12,M3,parent_car,,07:30,17:00,16-20,1-5,11-15,1,60-120,5,many_vehicles|double_parking|slow_dropoff|narrow_road|junction_signal|weather,area_gate,30,no,2,3,5,3,3,,,
-A-DEMO-0077,A,TRUE,2026-01-13,M4,parent_motorcycle,,07:15,17:00,6-10,1-5,11-15,1,60-120,2,many_vehicles|double_parking,area_dropoff,30,no,2,4,3,3,3,,,
-A-DEMO-0078,A,TRUE,2026-01-14,M1,parent_car,,07:30,17:00,16-20,6-10,1-5,1,30-60,3,many_vehicles|double_parking|slow_dropoff,area_dropoff,15,yes,4,2,5,3,4,,,
-A-DEMO-0079,A,TRUE,2026-01-15,M6,private_van,,07:30,17:15,11-15,6-10,6-10,4,60-120,3,,area_gate,no,maybe,4,2,3,3,5,,,
-A-DEMO-0080,A,TRUE,2026-01-16,M3,parent_motorcycle,,07:30,16:45,11-15,16-20,11-15,2,60-120,4,slow_dropoff,area_junction,15,maybe,3,3,4,4,4,,,
-A-DEMO-0081,A,TRUE,2026-01-12,M6,parent_car,,07:30,17:00,11-15,6-10,11-15,3,60-120,4,slow_dropoff|junction_signal,area_junction,no,no,3,2,4,3,4,,,
-A-DEMO-0082,A,TRUE,2026-01-13,M1,other,,07:00,16:30,1-5,6-10,0,,,2,double_parking|slow_dropoff|pickup_crowd,area_front_road,15,maybe,3,1,3,1,3,,,
-A-DEMO-0083,A,TRUE,2026-01-14,M3,parent_car,,07:15,16:30,1-5,6-10,6-10,1,60-120,4,many_vehicles|slow_dropoff,area_front_road,no,no,4,3,1,4,2,,,
-A-DEMO-0084,A,TRUE,2026-01-15,M1,bicycle,,07:00,16:45,0,11-15,0,,,2,many_vehicles|narrow_road,area_gate,15,no,3,3,5,3,5,,,
-A-DEMO-0085,A,TRUE,2026-01-16,M3,motorcycle_self,,07:30,16:45,11-15,11-15,0,,,5,many_vehicles|double_parking|slow_dropoff|narrow_road|pickup_crowd,area_gate,30,yes,3,3,4,4,5,,,
-A-DEMO-0086,A,TRUE,2026-01-12,M5,parent_motorcycle,,07:30,17:15,16-20,1-5,11-15,1,60-120,3,double_parking|weather,area_gate,no,no,4,4,4,4,5,,,
-A-DEMO-0087,A,TRUE,2026-01-13,M5,walk,,07:30,17:15,6-10,1-5,0,,,4,many_vehicles|double_parking|pickup_crowd|junction_signal,area_gate,no,no,5,1,4,2,2,,,
-A-DEMO-0088,A,TRUE,2026-01-14,M4,motorcycle_self,,07:15,after,1-5,1-5,0,,,2,many_vehicles|double_parking|slow_dropoff|narrow_road|pickup_crowd,area_gate,30,maybe,3,3,4,5,3,,,
-A-DEMO-0089,A,TRUE,2026-01-15,M5,public_transit,,07:30,16:45,11-15,6-10,0,,,4,many_vehicles|double_parking|slow_dropoff,area_front_road,30,no,4,2,4,2,2,,,
-A-DEMO-0090,A,TRUE,2026-01-16,M3,parent_car,,07:15,16:30,11-15,11-15,11-15,3,30-60,2,many_vehicles|double_parking|slow_dropoff|pickup_crowd,area_gate,30,no,3,3,2,4,2,,,
-A-DEMO-0091,A,TRUE,2026-01-12,M3,motorcycle_self,,07:30,17:00,11-15,6-10,0,,,3,many_vehicles|double_parking|slow_dropoff|pickup_crowd|junction_signal,area_front_road,15,no,3,2,5,3,4,,,
-A-DEMO-0092,A,TRUE,2026-01-13,M2,parent_car,,07:15,17:00,6-10,11-15,11-15,2,30-60,3,narrow_road,area_dropoff,no,maybe,4,3,3,3,2,,,
-A-DEMO-0093,A,TRUE,2026-01-14,M5,parent_car,,07:15,17:15,11-15,0,1-5,3,60-120,4,double_parking|junction_signal,area_dropoff,30,no,4,2,3,3,1,,,
-A-DEMO-0094,A,TRUE,2026-01-15,M1,motorcycle_self,,07:30,17:00,11-15,11-15,0,,,3,many_vehicles|double_parking|slow_dropoff|narrow_road,area_gate,30,yes,4,1,4,3,2,,,
-A-DEMO-0095,A,TRUE,2026-01-16,M2,songthaew,,07:45,17:00,6-10,6-10,6-10,5,30-60,2,many_vehicles|double_parking|pickup_crowd,area_dropoff,no,maybe,1,2,3,4,4,,,
-A-DEMO-0096,A,TRUE,2026-01-12,M5,walk,,07:00,16:30,6-10,1-5,0,,,2,double_parking|narrow_road|junction_signal,area_front_road,30,no,4,3,2,3,3,,,
-A-DEMO-0097,A,TRUE,2026-01-13,M3,parent_car,,07:00,16:30,6-10,11-15,11-15,1,30-60,4,slow_dropoff|narrow_road|junction_signal,area_front_road,45,yes,2,3,4,3,3,,,
-A-DEMO-0098,A,TRUE,2026-01-14,M4,motorcycle_self,,07:00,16:30,1-5,6-10,0,,,3,many_vehicles|double_parking|slow_dropoff,area_dropoff,no,no,3,2,4,4,3,,,
-A-DEMO-0099,A,TRUE,2026-01-15,M1,parent_car,,07:15,16:30,11-15,11-15,6-10,1,60-120,3,many_vehicles|weather,area_front_road,no,maybe,3,3,4,5,4,,,
-A-DEMO-0100,A,TRUE,2026-01-16,M6,private_van,,07:00,17:15,6-10,6-10,1-5,3,60-120,2,double_parking|slow_dropoff|pickup_crowd|junction_signal,area_front_road,30,yes,3,2,3,3,2,,,
-A-DEMO-0101,A,TRUE,2026-01-12,M5,parent_car,,07:30,before,21-30,1-5,6-10,1,60-120,4,double_parking|narrow_road|pickup_crowd,area_front_road,45,no,4,3,3,3,2,,,
-A-DEMO-0102,A,TRUE,2026-01-13,M5,taxi_app,,07:00,17:15,1-5,6-10,6-10,2,30-60,3,double_parking,area_front_road,15,no,3,2,5,4,4,,,
-A-DEMO-0103,A,TRUE,2026-01-14,M6,parent_motorcycle,,07:30,17:00,11-15,6-10,1-5,1,60-120,4,double_parking|narrow_road,area_junction,15,maybe,2,2,5,3,3,,,
-A-DEMO-0104,A,TRUE,2026-01-15,M3,parent_car,,07:30,16:45,11-15,11-15,11-15,1,60-120,3,many_vehicles|events_roadworks,area_dropoff,no,no,3,2,5,2,4,,,
-A-DEMO-0105,A,TRUE,2026-01-16,M4,motorcycle_self,,07:00,16:45,1-5,16-20,0,,,1,slow_dropoff|junction_signal,area_front_road,30,no,4,3,4,4,2,,,
-A-DEMO-0106,A,TRUE,2026-01-12,M4,other,,07:00,17:00,0,1-5,0,,,2,many_vehicles|double_parking|events_roadworks,area_unsure,15,maybe,3,3,4,5,4,,,
-A-DEMO-0107,A,TRUE,2026-01-13,M2,private_van,,07:45,17:00,6-10,6-10,6-10,5,30-60,3,many_vehicles|pickup_crowd,area_dropoff,45,maybe,3,2,5,4,3,,,
-A-DEMO-0108,A,TRUE,2026-01-14,M6,public_transit,,before,17:15,6-10,1-5,0,,,2,many_vehicles|double_parking|narrow_road,area_dropoff,15,yes,4,1,4,2,3,,,
-A-DEMO-0109,A,TRUE,2026-01-15,M3,parent_motorcycle,,before,16:30,1-5,6-10,6-10,1,30-60,2,many_vehicles,area_gate,30,no,3,3,5,4,4,,,
-A-DEMO-0110,A,TRUE,2026-01-16,M1,public_transit,,07:30,17:15,11-15,6-10,0,,,3,slow_dropoff|pickup_crowd|junction_signal|weather,area_front_road,15,maybe,4,2,4,5,4,,,
-A-DEMO-0111,A,TRUE,2026-01-12,M3,parent_motorcycle,,07:45,16:45,11-15,11-15,11-15,1,60-120,3,many_vehicles|double_parking|narrow_road|events_roadworks,area_gate,no,no,5,5,5,5,4,,,
-A-DEMO-0112,A,TRUE,2026-01-13,M1,parent_motorcycle,,07:30,16:30,6-10,6-10,11-15,1,60-120,4,pickup_crowd,area_front_road,no,maybe,3,3,4,4,3,,,
-A-DEMO-0113,A,TRUE,2026-01-14,M4,parent_motorcycle,,07:15,after,11-15,0,11-15,1,60-120,2,many_vehicles|double_parking|slow_dropoff,area_front_road,30,maybe,4,3,2,4,2,,,
-A-DEMO-0114,A,TRUE,2026-01-15,M1,parent_motorcycle,,07:00,16:30,6-10,6-10,11-15,1,60-120,3,many_vehicles|double_parking|events_roadworks,area_front_road,15,yes,2,2,3,4,4,,,
-A-DEMO-0115,A,TRUE,2026-01-16,M6,parent_motorcycle,,07:30,16:45,16-20,11-15,11-15,2,60-120,2,slow_dropoff|pickup_crowd|junction_signal,area_front_road,no,maybe,4,3,4,3,1,,,
-A-DEMO-0116,A,TRUE,2026-01-12,M4,parent_car,,07:15,17:00,11-15,6-10,11-15,3,60-120,3,many_vehicles|double_parking,area_gate,no,no,3,2,3,4,3,,,
-A-DEMO-0117,A,TRUE,2026-01-13,M4,taxi_app,,07:45,16:45,11-15,16-20,16-20,3,30-60,3,many_vehicles|double_parking|narrow_road|pickup_crowd,area_dropoff,no,maybe,3,3,4,5,4,,,
-A-DEMO-0118,A,TRUE,2026-01-14,M1,parent_motorcycle,,07:30,16:45,11-15,16-20,16-20,2,60-120,4,many_vehicles|double_parking|narrow_road,area_gate,no,no,3,3,4,4,2,,,
-A-DEMO-0119,A,TRUE,2026-01-15,M3,parent_car,,07:30,after,16-20,6-10,6-10,1,60-120,4,many_vehicles|double_parking|narrow_road|weather,area_dropoff,no,maybe,3,1,3,4,3,,,
-A-DEMO-0120,A,TRUE,2026-01-16,M3,parent_car,,07:30,17:00,11-15,6-10,11-15,1,60-120,4,many_vehicles|double_parking|narrow_road|pickup_crowd|weather,area_junction,30,maybe,1,2,3,4,5,,,
-A-DEMO-0121,A,TRUE,2026-01-12,M6,parent_car,,07:15,16:45,11-15,11-15,11-15,2,30-60,3,pickup_crowd|events_roadworks,area_gate,30,maybe,2,3,4,3,4,,,
-A-DEMO-0122,A,TRUE,2026-01-13,M2,public_transit,,07:45,17:00,6-10,6-10,0,,,2,narrow_road,area_dropoff,15,maybe,1,2,5,4,5,,,
-A-DEMO-0123,A,TRUE,2026-01-14,M4,parent_motorcycle,,before,17:00,6-10,6-10,6-10,1,60-120,3,slow_dropoff,area_front_road,15,no,3,2,3,4,3,,,
-A-DEMO-0124,A,TRUE,2026-01-15,M4,private_van,,07:30,16:45,16-20,11-15,11-15,5,60-120,4,slow_dropoff,area_front_road,15,yes,4,2,4,3,3,,,
-A-DEMO-0125,A,TRUE,2026-01-16,M3,parent_motorcycle,,after,17:15,6-10,1-5,6-10,1,30-60,3,many_vehicles|pickup_crowd,area_junction,no,maybe,1,4,4,4,5,,,
-A-DEMO-0126,A,TRUE,2026-01-12,M4,parent_car,,07:15,before,6-10,6-10,1-5,1,60-120,3,many_vehicles|junction_signal,area_dropoff,30,no,3,3,4,3,2,,,
-A-DEMO-0127,A,TRUE,2026-01-13,M4,other,,07:45,16:45,6-10,11-15,0,,,2,many_vehicles|pickup_crowd,area_gate,no,no,3,3,5,2,4,,,
-A-DEMO-0128,A,TRUE,2026-01-14,M6,private_van,,07:45,17:15,11-15,1-5,11-15,3,60-120,4,many_vehicles|pickup_crowd|weather,area_junction,15,maybe,2,3,4,3,3,,,
-A-DEMO-0129,A,TRUE,2026-01-15,M5,other,,07:45,16:45,1-5,11-15,0,,,3,double_parking,area_front_road,30,maybe,1,3,4,4,3,,,
-A-DEMO-0130,A,TRUE,2026-01-16,M1,motorcycle_self,,07:30,16:30,6-10,6-10,0,,,4,many_vehicles|double_parking|narrow_road|junction_signal|weather,area_dropoff,15,no,2,2,3,4,3,,,
-A-DEMO-0131,A,TRUE,2026-01-12,M1,public_transit,,07:45,16:30,1-5,0,0,,,4,double_parking|pickup_crowd,area_junction,15,no,5,2,4,3,4,,,
-A-DEMO-0132,A,TRUE,2026-01-13,M4,other,,07:30,17:00,11-15,6-10,0,,,5,many_vehicles|slow_dropoff|weather,area_junction,30,yes,5,3,5,4,2,,,
-A-DEMO-0133,A,TRUE,2026-01-14,M1,other,,07:00,before,0,1-5,0,,,1,double_parking|slow_dropoff|junction_signal,area_dropoff,15,maybe,3,2,3,3,3,,,
-A-DEMO-0134,A,TRUE,2026-01-15,M1,public_transit,,before,17:00,6-10,11-15,0,,,2,many_vehicles|double_parking|slow_dropoff|narrow_road|events_roadworks,area_dropoff,30,no,3,2,4,3,5,,,
-A-DEMO-0135,A,TRUE,2026-01-16,M1,motorcycle_self,,07:30,before,11-15,1-5,0,,,4,double_parking|narrow_road|pickup_crowd,area_gate,15,maybe,2,3,2,4,2,,,
-A-DEMO-0136,A,TRUE,2026-01-12,M5,parent_car,,07:45,17:00,11-15,11-15,11-15,2,60-120,3,narrow_road,area_junction,45,maybe,4,2,5,4,2,,,
-A-DEMO-0137,A,TRUE,2026-01-13,M1,parent_car,,07:30,16:30,11-15,11-15,6-10,2,60-120,3,double_parking,area_unsure,no,maybe,4,2,5,5,2,,,
-A-DEMO-0138,A,TRUE,2026-01-14,M4,walk,,07:30,17:00,6-10,1-5,0,,,4,many_vehicles|narrow_road|junction_signal,area_front_road,45,no,3,3,4,5,4,,,
-A-DEMO-0139,A,TRUE,2026-01-15,M2,parent_car,,07:30,17:15,16-20,6-10,6-10,2,120-300,3,many_vehicles|double_parking|narrow_road|junction_signal|weather,area_junction,45,maybe,3,4,4,4,4,,,
-A-DEMO-0140,A,TRUE,2026-01-16,M2,parent_motorcycle,,07:30,17:00,16-20,11-15,1-5,1,60-120,4,many_vehicles|narrow_road,area_dropoff,15,maybe,1,3,4,4,1,,,
-A-DEMO-0141,A,TRUE,2026-01-12,M1,parent_car,,07:00,16:30,0,6-10,11-15,2,60-120,2,many_vehicles|narrow_road|junction_signal|events_roadworks,area_front_road,no,maybe,3,2,3,4,3,,,
-A-DEMO-0142,A,TRUE,2026-01-13,M6,other,,07:00,17:00,6-10,6-10,0,,,3,many_vehicles,area_gate,no,maybe,4,3,3,3,3,,,
-A-DEMO-0143,A,TRUE,2026-01-14,M1,private_van,,07:30,17:00,11-15,6-10,1-5,5,30-60,4,many_vehicles|double_parking|slow_dropoff|weather|events_roadworks,area_gate,45,maybe,3,3,4,5,5,,,
-A-DEMO-0144,A,TRUE,2026-01-15,M3,walk,,07:00,16:30,1-5,1-5,0,,,2,slow_dropoff|narrow_road|pickup_crowd,area_junction,no,no,3,2,3,4,4,,,
-A-DEMO-0145,A,TRUE,2026-01-16,M4,taxi_app,,07:30,17:00,16-20,6-10,6-10,2,60-120,3,many_vehicles|double_parking,area_unsure,15,no,3,3,4,4,3,,,
-A-DEMO-0146,A,TRUE,2026-01-12,M3,parent_car,,07:00,16:45,6-10,11-15,16-20,2,30-60,3,many_vehicles|narrow_road,area_junction,no,no,4,4,4,5,4,,,
-A-DEMO-0147,A,TRUE,2026-01-13,M4,parent_motorcycle,,07:00,16:45,6-10,16-20,11-15,2,60-120,2,double_parking|narrow_road,area_dropoff,45,no,2,3,3,3,2,,,
-A-DEMO-0148,A,TRUE,2026-01-14,M2,other,,07:30,16:45,11-15,1-5,0,,,3,many_vehicles|slow_dropoff|pickup_crowd,area_front_road,no,no,3,3,3,4,3,,,
-A-DEMO-0149,A,TRUE,2026-01-15,M3,bicycle,,07:15,16:45,6-10,11-15,0,,,3,many_vehicles|double_parking|pickup_crowd|junction_signal,area_dropoff,45,no,3,4,4,3,2,,,
-A-DEMO-0150,A,TRUE,2026-01-16,M3,parent_car,,07:30,16:45,11-15,6-10,11-15,2,60-120,3,many_vehicles|weather,area_gate,no,maybe,2,3,2,4,3,,,
-A-DEMO-0151,A,TRUE,2026-01-12,M1,parent_car,,07:30,16:45,16-20,6-10,11-15,1,60-120,4,many_vehicles|slow_dropoff|narrow_road|pickup_crowd|junction_signal,area_front_road,no,yes,2,2,3,4,4,,,
-A-DEMO-0152,A,TRUE,2026-01-13,M1,parent_car,,07:30,17:15,11-15,1-5,6-10,2,60-120,3,many_vehicles|double_parking|narrow_road|pickup_crowd,area_dropoff,15,yes,3,2,4,3,1,,,
-A-DEMO-0153,A,TRUE,2026-01-14,M2,parent_car,,07:30,17:15,16-20,1-5,6-10,1,30-60,4,many_vehicles|double_parking|slow_dropoff|pickup_crowd|events_roadworks,area_front_road,no,no,3,3,2,3,3,,,
-A-DEMO-0154,A,TRUE,2026-01-15,M1,motorcycle_self,,07:30,16:45,11-15,11-15,0,,,4,narrow_road|junction_signal,area_gate,30,maybe,3,1,5,5,3,,,
-A-DEMO-0155,A,TRUE,2026-01-16,M1,parent_car,,07:15,17:00,11-15,6-10,11-15,1,60-120,2,double_parking|narrow_road|junction_signal,area_gate,no,no,4,2,4,4,2,,,
-A-DEMO-0156,A,TRUE,2026-01-12,M4,public_transit,,07:00,16:45,6-10,6-10,0,,,2,many_vehicles|double_parking|pickup_crowd|weather,area_dropoff,30,maybe,1,2,4,4,4,,,
-A-DEMO-0157,A,TRUE,2026-01-13,M3,parent_car,,before,17:00,0,6-10,6-10,2,60-120,3,many_vehicles,area_dropoff,30,yes,2,4,4,4,2,,,
-A-DEMO-0158,A,TRUE,2026-01-14,M4,songthaew,,before,17:00,1-5,6-10,6-10,5,30-60,1,double_parking|pickup_crowd|junction_signal,area_dropoff,45,yes,4,4,5,4,4,,,
-A-DEMO-0159,A,TRUE,2026-01-15,M6,parent_car,,before,16:30,1-5,6-10,6-10,2,30-60,2,many_vehicles|double_parking|slow_dropoff|junction_signal|weather,area_front_road,no,maybe,2,4,5,5,3,,,
-A-DEMO-0160,A,TRUE,2026-01-16,M4,parent_car,,07:45,17:15,6-10,6-10,1-5,3,lt30,3,double_parking|slow_dropoff|pickup_crowd,area_front_road,45,no,3,3,5,4,4,,,
-A-DEMO-0161,A,TRUE,2026-01-12,M5,parent_car,,before,16:45,6-10,6-10,11-15,2,60-120,3,many_vehicles|double_parking,area_dropoff,15,no,1,4,3,5,3,,,
-A-DEMO-0162,A,TRUE,2026-01-13,M1,songthaew,,07:30,16:30,11-15,11-15,6-10,4,60-120,3,many_vehicles|double_parking|pickup_crowd,area_front_road,30,maybe,3,3,5,5,2,,,
-A-DEMO-0163,A,TRUE,2026-01-14,M5,parent_motorcycle,,07:00,17:15,1-5,1-5,6-10,1,60-120,1,double_parking|slow_dropoff,area_junction,no,yes,2,1,4,4,4,,,
-A-DEMO-0164,A,TRUE,2026-01-15,M3,songthaew,,before,17:00,0,11-15,1-5,3,30-60,3,many_vehicles|slow_dropoff|pickup_crowd,area_dropoff,15,no,2,1,5,4,2,,,
-A-DEMO-0165,A,TRUE,2026-01-16,M1,parent_motorcycle,,07:45,16:30,11-15,11-15,11-15,1,60-120,4,narrow_road|pickup_crowd,area_unsure,30,maybe,2,4,5,5,2,,,
-A-DEMO-0166,A,TRUE,2026-01-12,M5,public_transit,,before,17:00,6-10,6-10,0,,,2,many_vehicles|slow_dropoff,area_front_road,30,no,2,3,3,3,3,,,
-A-DEMO-0167,A,TRUE,2026-01-13,M1,parent_motorcycle,,07:45,before,1-5,1-5,11-15,1,30-60,4,double_parking|narrow_road|pickup_crowd,area_dropoff,30,maybe,3,1,5,4,2,,,
-A-DEMO-0168,A,TRUE,2026-01-14,M1,parent_car,,07:30,17:00,16-20,6-10,6-10,1,60-120,4,double_parking|pickup_crowd,area_gate,15,maybe,3,2,3,1,3,,,
-A-DEMO-0169,A,TRUE,2026-01-15,M5,parent_motorcycle,,07:30,17:00,11-15,6-10,11-15,1,60-120,4,many_vehicles|double_parking|slow_dropoff,area_front_road,no,no,3,2,3,4,4,,,
-A-DEMO-0170,A,TRUE,2026-01-16,M5,parent_motorcycle,,07:00,17:00,6-10,11-15,6-10,1,60-120,3,many_vehicles|double_parking|weather,area_dropoff,no,maybe,3,3,5,5,3,,,
-A-DEMO-0171,A,TRUE,2026-01-12,M5,walk,,before,17:00,0,6-10,0,,,4,many_vehicles|narrow_road|junction_signal,area_junction,no,maybe,3,2,4,4,3,,,
-A-DEMO-0172,A,TRUE,2026-01-13,M2,parent_motorcycle,,07:30,16:45,11-15,16-20,16-20,1,60-120,4,many_vehicles|double_parking|slow_dropoff|narrow_road,area_gate,no,maybe,3,4,4,4,4,,,
-A-DEMO-0173,A,TRUE,2026-01-14,M6,walk,,07:30,17:00,11-15,6-10,0,,,4,many_vehicles|double_parking|junction_signal,area_front_road,30,no,3,3,4,3,3,,,
-A-DEMO-0174,A,TRUE,2026-01-15,M1,parent_motorcycle,,07:15,16:45,6-10,11-15,6-10,1,60-120,3,many_vehicles|weather,area_dropoff,15,no,3,2,4,5,4,,,
-A-DEMO-0175,A,TRUE,2026-01-16,M5,parent_motorcycle,,07:30,16:30,11-15,6-10,6-10,1,60-120,3,double_parking|narrow_road,area_dropoff,15,maybe,2,3,4,4,2,,,
-A-DEMO-0176,A,TRUE,2026-01-12,M5,taxi_app,,before,16:30,0,11-15,16-20,3,60-120,2,many_vehicles,area_dropoff,15,maybe,3,2,5,2,4,,,
-A-DEMO-0177,A,TRUE,2026-01-13,M3,taxi_app,,07:45,17:00,6-10,6-10,11-15,1,60-120,3,many_vehicles|junction_signal,area_dropoff,15,maybe,4,3,3,3,3,,,
-A-DEMO-0178,A,TRUE,2026-01-14,M1,parent_motorcycle,,07:45,17:00,6-10,11-15,6-10,1,60-120,3,many_vehicles|events_roadworks,area_front_road,15,maybe,3,3,5,5,4,,,
-A-DEMO-0179,A,TRUE,2026-01-15,M5,parent_motorcycle,,07:30,17:00,11-15,6-10,16-20,2,60-120,4,slow_dropoff|narrow_road|pickup_crowd,area_gate,no,yes,3,3,4,4,3,,,
-A-DEMO-0180,A,TRUE,2026-01-16,M3,private_van,,07:45,17:00,11-15,11-15,16-20,4,30-60,2,many_vehicles|double_parking|junction_signal,area_front_road,15,maybe,4,3,3,3,3,,,
-A-DEMO-0181,A,TRUE,2026-01-12,M4,songthaew,,07:30,17:00,11-15,6-10,11-15,5,30-60,3,many_vehicles|narrow_road|junction_signal,area_front_road,no,maybe,4,1,5,4,4,,,
-A-DEMO-0182,A,TRUE,2026-01-13,M5,private_van,,07:15,16:45,11-15,11-15,1-5,4,60-120,3,many_vehicles|double_parking|pickup_crowd,area_unsure,45,yes,2,3,4,2,4,,,
-A-DEMO-0183,A,TRUE,2026-01-14,M4,parent_motorcycle,,07:30,after,16-20,6-10,1-5,1,60-120,4,many_vehicles|slow_dropoff|pickup_crowd,area_front_road,no,no,2,4,5,4,3,,,
-A-DEMO-0184,A,TRUE,2026-01-15,M5,taxi_app,,before,16:45,1-5,16-20,16-20,1,60-120,2,slow_dropoff|narrow_road|pickup_crowd,area_gate,30,no,2,3,5,4,3,,,
-A-DEMO-0185,A,TRUE,2026-01-16,M4,parent_motorcycle,,before,before,1-5,1-5,11-15,1,60-120,2,many_vehicles|double_parking|slow_dropoff|junction_signal,area_dropoff,no,yes,3,3,2,2,4,,,
-A-DEMO-0186,A,TRUE,2026-01-12,M4,songthaew,,07:30,after,16-20,6-10,16-20,5,60-120,4,double_parking|pickup_crowd,area_dropoff,no,no,3,2,1,2,3,,,
-A-DEMO-0187,A,TRUE,2026-01-13,M6,private_van,,07:45,16:30,6-10,6-10,6-10,4,60-120,3,double_parking|slow_dropoff|narrow_road|weather,area_dropoff,45,maybe,5,2,3,4,4,,,
-A-DEMO-0188,A,TRUE,2026-01-14,M4,walk,,after,after,0,6-10,0,,,2,many_vehicles|narrow_road,area_gate,15,maybe,3,2,5,4,1,,,
-A-DEMO-0189,A,TRUE,2026-01-15,M4,parent_car,,07:45,16:45,11-15,11-15,6-10,1,60-120,2,double_parking|slow_dropoff|pickup_crowd,area_dropoff,30,no,4,2,4,5,3,,,
-A-DEMO-0190,A,TRUE,2026-01-16,M3,other,,07:30,16:45,11-15,6-10,0,,,3,narrow_road,area_front_road,15,no,2,4,4,4,3,,,
-A-DEMO-0191,A,TRUE,2026-01-12,M3,parent_car,,before,16:30,6-10,11-15,1-5,1,60-120,3,many_vehicles|slow_dropoff,area_dropoff,no,no,4,3,4,4,5,,,
-A-DEMO-0192,A,TRUE,2026-01-13,M2,walk,,07:30,16:45,16-20,6-10,0,,,5,many_vehicles|double_parking|junction_signal,area_unsure,no,maybe,4,2,4,3,3,,,
-A-DEMO-0193,A,TRUE,2026-01-14,M5,parent_motorcycle,,07:00,16:30,1-5,6-10,11-15,1,60-120,2,many_vehicles|double_parking|slow_dropoff|narrow_road|pickup_crowd,area_junction,no,no,3,4,3,4,2,,,
-A-DEMO-0194,A,TRUE,2026-01-15,M4,parent_motorcycle,,07:45,16:45,1-5,11-15,11-15,1,60-120,3,many_vehicles|pickup_crowd,area_front_road,no,yes,3,3,4,4,2,,,
-A-DEMO-0195,A,TRUE,2026-01-16,M2,motorcycle_self,,07:15,16:45,1-5,6-10,0,,,3,double_parking|narrow_road|weather,area_gate,no,no,2,2,4,4,4,,,
-A-DEMO-0196,A,TRUE,2026-01-12,M4,motorcycle_self,,07:30,16:45,6-10,11-15,0,,,3,many_vehicles|slow_dropoff,area_front_road,30,yes,4,3,3,3,4,,,
-A-DEMO-0197,A,TRUE,2026-01-13,M5,parent_car,,07:15,16:45,11-15,11-15,16-20,2,30-60,1,many_vehicles|slow_dropoff|pickup_crowd|weather,area_gate,no,no,3,4,4,4,3,,,
-A-DEMO-0198,A,TRUE,2026-01-14,M6,parent_car,,07:00,17:00,6-10,11-15,6-10,1,60-120,2,many_vehicles|double_parking|slow_dropoff,area_junction,15,no,2,2,5,4,1,,,
-A-DEMO-0199,A,TRUE,2026-01-15,M4,parent_car,,07:30,16:45,11-15,6-10,16-20,2,30-60,4,many_vehicles|slow_dropoff|pickup_crowd,area_junction,no,yes,2,3,5,4,2,,,
-A-DEMO-0200,A,TRUE,2026-01-16,M1,parent_motorcycle,,07:15,16:45,1-5,16-20,11-15,1,30-60,3,many_vehicles|junction_signal|weather,area_dropoff,30,maybe,3,2,4,3,3,,,
-A-DEMO-0201,A,TRUE,2026-01-12,M6,parent_motorcycle,,07:30,17:00,16-20,6-10,11-15,1,60-120,3,weather,area_front_road,15,no,2,2,5,4,4,,,
-A-DEMO-0202,A,TRUE,2026-01-13,M5,parent_motorcycle,,07:30,16:45,16-20,11-15,11-15,1,120-300,3,many_vehicles|narrow_road|pickup_crowd,area_front_road,15,no,4,1,5,4,3,,,
-A-DEMO-0203,A,TRUE,2026-01-14,M6,parent_car,,07:30,16:30,11-15,6-10,6-10,1,60-120,4,many_vehicles|weather|events_roadworks,area_dropoff,30,no,3,2,4,4,4,,,
-A-DEMO-0204,A,TRUE,2026-01-15,M1,parent_motorcycle,,07:15,16:45,6-10,11-15,11-15,1,60-120,3,slow_dropoff|pickup_crowd|junction_signal,area_gate,15,no,2,4,5,4,2,,,
-A-DEMO-0205,A,TRUE,2026-01-16,M2,parent_motorcycle,,07:00,16:30,6-10,6-10,6-10,1,30-60,2,double_parking|slow_dropoff|narrow_road,area_gate,30,no,3,2,5,3,3,,,
-A-DEMO-0206,A,TRUE,2026-01-12,M6,other,,07:15,16:45,6-10,1-5,0,,,2,many_vehicles|double_parking|narrow_road,area_front_road,no,maybe,3,4,4,4,3,,,
-A-DEMO-0207,A,TRUE,2026-01-13,M3,bicycle,,07:15,16:30,6-10,6-10,0,,,3,slow_dropoff|narrow_road|events_roadworks,area_dropoff,15,maybe,2,3,3,3,2,,,
-A-DEMO-0208,A,TRUE,2026-01-14,M3,walk,,07:45,16:30,6-10,6-10,0,,,3,many_vehicles|double_parking|pickup_crowd,area_front_road,no,maybe,3,4,3,4,4,,,
-A-DEMO-0209,A,TRUE,2026-01-15,M1,parent_car,,07:00,17:00,6-10,11-15,6-10,1,60-120,3,many_vehicles|slow_dropoff|narrow_road,area_gate,30,no,1,2,4,3,4,,,
-A-DEMO-0210,A,TRUE,2026-01-16,M5,parent_motorcycle,,07:15,16:30,11-15,6-10,11-15,1,60-120,2,many_vehicles|double_parking|slow_dropoff|narrow_road|junction_signal,area_gate,30,maybe,1,2,4,4,3,,,
-A-DEMO-0211,A,TRUE,2026-01-12,M6,parent_motorcycle,,07:30,17:15,6-10,1-5,1-5,1,30-60,4,slow_dropoff|narrow_road,area_junction,30,no,3,2,3,4,2,,,
-A-DEMO-0212,A,TRUE,2026-01-13,M1,taxi_app,,07:45,16:45,6-10,16-20,11-15,3,60-120,3,many_vehicles|pickup_crowd,area_front_road,no,no,3,3,3,3,3,,,
-A-DEMO-0213,A,TRUE,2026-01-14,M5,parent_car,,07:30,16:30,16-20,6-10,6-10,2,60-120,4,double_parking,area_front_road,no,yes,3,1,4,3,5,,,
-A-DEMO-0214,A,TRUE,2026-01-15,M2,parent_car,,07:00,17:15,1-5,6-10,11-15,1,30-60,1,,area_front_road,no,yes,2,3,3,4,3,,,
-A-DEMO-0215,A,TRUE,2026-01-16,M6,parent_car,,07:00,16:45,11-15,11-15,11-15,1,60-120,2,many_vehicles|double_parking,area_front_road,no,maybe,3,1,5,4,3,,,
-A-DEMO-0216,A,TRUE,2026-01-12,M4,parent_motorcycle,,07:00,16:30,1-5,1-5,11-15,2,60-120,1,many_vehicles|slow_dropoff|pickup_crowd|junction_signal,area_front_road,no,no,3,1,3,5,3,,,
-A-DEMO-0217,A,TRUE,2026-01-13,M5,parent_car,,07:45,17:15,6-10,1-5,6-10,1,30-60,3,many_vehicles|double_parking|slow_dropoff|narrow_road|pickup_crowd,area_gate,15,maybe,2,2,4,4,3,,,
-A-DEMO-0218,A,TRUE,2026-01-14,M2,public_transit,,07:45,16:45,6-10,6-10,0,,,4,many_vehicles|slow_dropoff|narrow_road,area_front_road,no,no,4,2,4,3,2,,,
-A-DEMO-0219,A,TRUE,2026-01-15,M6,parent_motorcycle,,07:30,16:45,16-20,11-15,11-15,2,60-120,4,slow_dropoff|narrow_road,area_gate,15,yes,2,2,5,3,4,,,
-A-DEMO-0220,A,TRUE,2026-01-16,M3,parent_car,,07:00,17:00,1-5,11-15,6-10,3,60-120,1,many_vehicles|weather,area_gate,30,maybe,4,4,5,4,2,,,
-A-DEMO-0221,A,TRUE,2026-01-12,M6,private_van,,before,17:00,0,11-15,11-15,4,30-60,3,many_vehicles|slow_dropoff|junction_signal,area_junction,no,no,3,3,5,5,3,,,
-A-DEMO-0222,A,TRUE,2026-01-13,M4,motorcycle_self,,07:45,17:00,0,6-10,0,,,4,slow_dropoff|narrow_road|junction_signal,area_front_road,30,maybe,3,4,3,3,4,,,
-A-DEMO-0223,A,TRUE,2026-01-14,M4,parent_motorcycle,,07:30,16:30,16-20,11-15,6-10,2,120-300,3,,area_junction,no,no,3,3,3,3,2,,,
-A-DEMO-0224,A,TRUE,2026-01-15,M6,other,,07:15,17:00,11-15,6-10,0,,,4,many_vehicles,area_dropoff,15,no,3,3,2,4,3,,,
-A-DEMO-0225,A,TRUE,2026-01-16,M2,parent_motorcycle,,07:15,17:15,6-10,6-10,6-10,1,60-120,3,many_vehicles|weather,area_front_road,no,maybe,2,3,3,3,2,,,
-A-DEMO-0226,A,TRUE,2026-01-12,M5,parent_motorcycle,,07:15,17:00,11-15,16-20,6-10,2,60-120,3,many_vehicles|slow_dropoff,area_gate,no,maybe,2,2,4,2,3,,,
-A-DEMO-0227,A,TRUE,2026-01-13,M6,parent_motorcycle,,07:30,after,11-15,6-10,6-10,1,60-120,3,double_parking,area_dropoff,no,no,2,3,4,4,4,,,
-A-DEMO-0228,A,TRUE,2026-01-14,M3,public_transit,,07:30,16:45,11-15,11-15,0,,,3,many_vehicles|double_parking,area_front_road,no,maybe,2,3,3,3,3,,,
-A-DEMO-0229,A,TRUE,2026-01-15,M6,parent_motorcycle,,07:30,16:30,11-15,11-15,6-10,1,30-60,3,many_vehicles|double_parking|slow_dropoff,area_front_road,15,no,3,4,3,3,3,,,
-A-DEMO-0230,A,TRUE,2026-01-16,M4,parent_car,,before,16:30,6-10,6-10,6-10,2,60-120,2,many_vehicles|slow_dropoff|junction_signal,area_gate,30,no,1,4,3,4,2,,,
-A-DEMO-0231,A,TRUE,2026-01-12,M2,parent_car,,07:45,17:00,11-15,6-10,6-10,2,60-120,3,junction_signal,area_gate,30,no,2,2,3,3,3,,,
-A-DEMO-0232,A,TRUE,2026-01-13,M3,parent_car,,07:30,16:30,11-15,0,6-10,1,60-120,4,double_parking|pickup_crowd,area_gate,45,maybe,3,1,4,3,3,,,
-A-DEMO-0233,A,TRUE,2026-01-14,M1,parent_car,,07:30,17:00,16-20,1-5,6-10,2,60-120,3,many_vehicles|events_roadworks,area_unsure,30,no,3,4,4,5,2,,,
-A-DEMO-0234,A,TRUE,2026-01-15,M2,walk,,07:30,16:30,6-10,6-10,0,,,2,narrow_road,area_front_road,15,no,3,2,4,4,3,,,
-A-DEMO-0235,A,TRUE,2026-01-16,M6,private_van,,07:30,16:30,16-20,6-10,6-10,4,lt30,4,slow_dropoff|narrow_road|junction_signal,area_dropoff,no,no,3,1,3,4,5,,,
-A-DEMO-0236,A,TRUE,2026-01-12,M6,parent_motorcycle,,07:00,after,1-5,1-5,6-10,1,60-120,2,many_vehicles|slow_dropoff|junction_signal,area_gate,15,yes,1,2,4,3,4,,,
-A-DEMO-0237,A,TRUE,2026-01-13,M2,walk,,before,16:30,1-5,6-10,0,,,2,many_vehicles,area_gate,15,maybe,4,4,4,3,3,,,
-A-DEMO-0238,A,TRUE,2026-01-14,M6,songthaew,,07:45,16:30,11-15,11-15,11-15,4,60-120,1,double_parking|slow_dropoff|narrow_road|junction_signal,area_front_road,no,no,3,3,5,3,5,,,
-A-DEMO-0239,A,TRUE,2026-01-15,M5,parent_car,,07:45,16:45,6-10,16-20,11-15,1,60-120,3,many_vehicles|double_parking|slow_dropoff|events_roadworks,area_gate,15,yes,2,2,4,3,3,,,
-A-DEMO-0240,A,TRUE,2026-01-16,M4,private_van,,07:30,17:15,11-15,0,6-10,3,60-120,4,junction_signal,area_front_road,45,yes,5,3,4,4,4,,,
-B-DEMO-0001,B,TRUE,2026-01-12,M3,parent_car,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0002,B,TRUE,2026-01-12,M2,parent_car,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0003,B,TRUE,2026-01-12,M1,parent_car,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0004,B,TRUE,2026-01-12,M1,parent_car,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0005,B,TRUE,2026-01-12,M6,parent_motorcycle,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0006,B,TRUE,2026-01-12,M2,parent_motorcycle,morning,07:30,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0007,B,TRUE,2026-01-12,M1,parent_car,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0008,B,TRUE,2026-01-12,M1,parent_car,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0009,B,TRUE,2026-01-12,M4,parent_car,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0010,B,TRUE,2026-01-12,M4,parent_car,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0011,B,TRUE,2026-01-12,M3,parent_car,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0012,B,TRUE,2026-01-12,M4,parent_car,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0013,B,TRUE,2026-01-12,M3,parent_car,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0014,B,TRUE,2026-01-12,M3,parent_car,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0015,B,TRUE,2026-01-12,M2,parent_car,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0016,B,TRUE,2026-01-12,M4,parent_car,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0017,B,TRUE,2026-01-12,M1,parent_car,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0018,B,TRUE,2026-01-12,M4,parent_car,afternoon,,16:45,,11-15,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0019,B,TRUE,2026-01-12,M1,parent_car,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0020,B,TRUE,2026-01-12,M4,parent_car,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0021,B,TRUE,2026-01-12,M3,parent_car,afternoon,,17:00,,11-15,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0022,B,TRUE,2026-01-12,M1,parent_motorcycle,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0023,B,TRUE,2026-01-12,M1,parent_car,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0024,B,TRUE,2026-01-12,M2,parent_car,afternoon,,17:00,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0025,B,TRUE,2026-01-12,M6,parent_car,afternoon,,16:45,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0026,B,TRUE,2026-01-12,M2,parent_car,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0027,B,TRUE,2026-01-12,M6,private_van,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0028,B,TRUE,2026-01-12,M2,walk,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0029,B,TRUE,2026-01-13,M5,parent_car,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0030,B,TRUE,2026-01-13,M5,parent_car,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0031,B,TRUE,2026-01-13,M4,parent_motorcycle,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0032,B,TRUE,2026-01-13,M3,parent_car,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0033,B,TRUE,2026-01-13,M5,parent_car,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0034,B,TRUE,2026-01-13,M5,parent_motorcycle,morning,07:45,,1-5,,,,,,,,,,,,,,,none,,
-B-DEMO-0035,B,TRUE,2026-01-13,M5,parent_motorcycle,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0036,B,TRUE,2026-01-13,M4,parent_motorcycle,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0037,B,TRUE,2026-01-13,M4,parent_car,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0038,B,TRUE,2026-01-13,M3,parent_car,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0039,B,TRUE,2026-01-13,M1,parent_motorcycle,morning,07:45,,1-5,,,,,,,,,,,,,,,none,,
-B-DEMO-0040,B,TRUE,2026-01-13,M5,parent_car,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0041,B,TRUE,2026-01-13,M6,parent_car,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0042,B,TRUE,2026-01-13,M1,private_van,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0043,B,TRUE,2026-01-13,M5,parent_car,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0044,B,TRUE,2026-01-13,M5,parent_car,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0045,B,TRUE,2026-01-13,M1,parent_car,afternoon,,16:45,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0046,B,TRUE,2026-01-13,M2,parent_car,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0047,B,TRUE,2026-01-13,M3,private_van,afternoon,,17:00,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0048,B,TRUE,2026-01-13,M1,private_van,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0049,B,TRUE,2026-01-13,M1,parent_car,afternoon,,17:00,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0050,B,TRUE,2026-01-13,M5,private_van,afternoon,,17:00,,11-15,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0051,B,TRUE,2026-01-13,M2,parent_car,afternoon,,16:45,,11-15,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0052,B,TRUE,2026-01-13,M1,parent_car,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0053,B,TRUE,2026-01-13,M4,parent_car,afternoon,,16:30,,1-5,1-5,,,,,,,,,,,,,none,,
-B-DEMO-0054,B,TRUE,2026-01-13,M4,parent_car,afternoon,,17:00,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0055,B,TRUE,2026-01-13,M1,parent_car,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0056,B,TRUE,2026-01-13,M1,parent_car,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0057,B,TRUE,2026-01-14,M1,parent_car,morning,07:15,,11-15,,,,,,,,,,,,,,,rain,,
-B-DEMO-0058,B,TRUE,2026-01-14,M4,parent_car,morning,07:45,,11-15,,,,,,,,,,,,,,,rain,,
-B-DEMO-0059,B,TRUE,2026-01-14,M4,parent_motorcycle,morning,07:30,,11-15,,,,,,,,,,,,,,,rain,,
-B-DEMO-0060,B,TRUE,2026-01-14,M5,parent_motorcycle,morning,07:30,,16-20,,,,,,,,,,,,,,,rain,,
-B-DEMO-0061,B,TRUE,2026-01-14,M4,parent_car,morning,07:45,,11-15,,,,,,,,,,,,,,,rain,,
-B-DEMO-0062,B,TRUE,2026-01-14,M1,parent_car,morning,07:15,,11-15,,,,,,,,,,,,,,,rain,,
-B-DEMO-0063,B,TRUE,2026-01-14,M5,parent_car,morning,07:45,,6-10,,,,,,,,,,,,,,,rain,,
-B-DEMO-0064,B,TRUE,2026-01-14,M2,private_van,morning,07:30,,11-15,,,,,,,,,,,,,,,rain,,
-B-DEMO-0065,B,TRUE,2026-01-14,M1,parent_motorcycle,morning,07:45,,11-15,,,,,,,,,,,,,,,rain,,
-B-DEMO-0066,B,TRUE,2026-01-14,M1,walk,morning,07:30,,16-20,,,,,,,,,,,,,,,rain,,
-B-DEMO-0067,B,TRUE,2026-01-14,M4,parent_motorcycle,morning,07:30,,11-15,,,,,,,,,,,,,,,rain,,
-B-DEMO-0068,B,TRUE,2026-01-14,M6,parent_motorcycle,morning,07:45,,11-15,,,,,,,,,,,,,,,rain,,
-B-DEMO-0069,B,TRUE,2026-01-14,M2,parent_car,morning,07:45,,6-10,,,,,,,,,,,,,,,rain,,
-B-DEMO-0070,B,TRUE,2026-01-14,M4,parent_car,morning,07:30,,16-20,,,,,,,,,,,,,,,rain,,
-B-DEMO-0071,B,TRUE,2026-01-14,M1,parent_car,afternoon,,16:30,,11-15,11-15,,,,,,,,,,,,,rain,,
-B-DEMO-0072,B,TRUE,2026-01-14,M2,parent_motorcycle,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,rain,,
-B-DEMO-0073,B,TRUE,2026-01-14,M4,parent_motorcycle,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,rain,,
-B-DEMO-0074,B,TRUE,2026-01-14,M6,parent_car,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,rain,,
-B-DEMO-0075,B,TRUE,2026-01-14,M1,parent_car,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,rain,,
-B-DEMO-0076,B,TRUE,2026-01-14,M6,parent_motorcycle,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,rain,,
-B-DEMO-0077,B,TRUE,2026-01-14,M1,parent_motorcycle,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,rain,,
-B-DEMO-0078,B,TRUE,2026-01-14,M5,walk,afternoon,,17:00,,11-15,11-15,,,,,,,,,,,,,rain,,
-B-DEMO-0079,B,TRUE,2026-01-14,M3,parent_car,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,rain,,
-B-DEMO-0080,B,TRUE,2026-01-14,M2,parent_car,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,rain,,
-B-DEMO-0081,B,TRUE,2026-01-14,M4,parent_motorcycle,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,rain,,
-B-DEMO-0082,B,TRUE,2026-01-14,M3,private_van,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,rain,,
-B-DEMO-0083,B,TRUE,2026-01-14,M3,parent_car,afternoon,,16:45,,16-20,11-15,,,,,,,,,,,,,rain,,
-B-DEMO-0084,B,TRUE,2026-01-14,M3,private_van,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,rain,,
-B-DEMO-0085,B,TRUE,2026-01-15,M5,parent_car,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0086,B,TRUE,2026-01-15,M2,parent_car,morning,07:45,,1-5,,,,,,,,,,,,,,,none,,
-B-DEMO-0087,B,TRUE,2026-01-15,M4,private_van,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0088,B,TRUE,2026-01-15,M6,parent_motorcycle,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0089,B,TRUE,2026-01-15,M5,parent_car,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0090,B,TRUE,2026-01-15,M2,parent_car,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0091,B,TRUE,2026-01-15,M3,parent_car,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0092,B,TRUE,2026-01-15,M1,parent_motorcycle,morning,07:30,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0093,B,TRUE,2026-01-15,M1,parent_car,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0094,B,TRUE,2026-01-15,M5,parent_car,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0095,B,TRUE,2026-01-15,M4,parent_car,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0096,B,TRUE,2026-01-15,M5,parent_car,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0097,B,TRUE,2026-01-15,M3,walk,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0098,B,TRUE,2026-01-15,M1,parent_car,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0099,B,TRUE,2026-01-15,M3,parent_motorcycle,afternoon,,17:00,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0100,B,TRUE,2026-01-15,M4,parent_motorcycle,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0101,B,TRUE,2026-01-15,M2,walk,afternoon,,16:45,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0102,B,TRUE,2026-01-15,M2,parent_car,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0103,B,TRUE,2026-01-15,M4,private_van,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0104,B,TRUE,2026-01-15,M4,private_van,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0105,B,TRUE,2026-01-15,M2,parent_car,afternoon,,16:30,,1-5,1-5,,,,,,,,,,,,,none,,
-B-DEMO-0106,B,TRUE,2026-01-15,M5,private_van,afternoon,,17:00,,11-15,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0107,B,TRUE,2026-01-15,M1,parent_motorcycle,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0108,B,TRUE,2026-01-15,M5,walk,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0109,B,TRUE,2026-01-15,M5,parent_car,afternoon,,17:15,,6-10,1-5,,,,,,,,,,,,,none,,
-B-DEMO-0110,B,TRUE,2026-01-15,M6,walk,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0111,B,TRUE,2026-01-15,M5,walk,afternoon,,16:45,,11-15,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0112,B,TRUE,2026-01-15,M1,parent_car,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0113,B,TRUE,2026-01-16,M1,private_van,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0114,B,TRUE,2026-01-16,M6,parent_car,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0115,B,TRUE,2026-01-16,M2,walk,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0116,B,TRUE,2026-01-16,M2,parent_motorcycle,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0117,B,TRUE,2026-01-16,M6,parent_car,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0118,B,TRUE,2026-01-16,M5,parent_motorcycle,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0119,B,TRUE,2026-01-16,M2,parent_car,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0120,B,TRUE,2026-01-16,M4,parent_car,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0121,B,TRUE,2026-01-16,M3,walk,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0122,B,TRUE,2026-01-16,M5,parent_car,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0123,B,TRUE,2026-01-16,M4,parent_car,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0124,B,TRUE,2026-01-16,M5,parent_car,morning,07:30,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0125,B,TRUE,2026-01-16,M1,parent_motorcycle,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
-B-DEMO-0126,B,TRUE,2026-01-16,M3,parent_car,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
-B-DEMO-0127,B,TRUE,2026-01-16,M1,parent_car,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0128,B,TRUE,2026-01-16,M5,parent_motorcycle,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0129,B,TRUE,2026-01-16,M2,parent_car,afternoon,,16:45,,11-15,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0130,B,TRUE,2026-01-16,M2,parent_car,afternoon,,16:45,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0131,B,TRUE,2026-01-16,M6,walk,afternoon,,17:00,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0132,B,TRUE,2026-01-16,M1,parent_car,afternoon,,17:00,,11-15,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0133,B,TRUE,2026-01-16,M3,parent_car,afternoon,,17:00,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0134,B,TRUE,2026-01-16,M5,parent_motorcycle,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0135,B,TRUE,2026-01-16,M1,parent_car,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0136,B,TRUE,2026-01-16,M6,parent_car,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
-B-DEMO-0137,B,TRUE,2026-01-16,M3,parent_car,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0138,B,TRUE,2026-01-16,M5,private_van,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0139,B,TRUE,2026-01-16,M5,parent_car,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
-B-DEMO-0140,B,TRUE,2026-01-16,M1,parent_motorcycle,afternoon,,17:15,,1-5,1-5,,,,,,,,,,,,,none,,
-C-DEMO-0001,C,TRUE,2026-02-02,M3,private_van,,before,17:00,6-10,1-5,6-10,3,30-60,2,many_vehicles,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0002,C,TRUE,2026-02-03,M2,parent_motorcycle,,07:00,16:45,1-5,11-15,6-10,2,60-120,1,many_vehicles|double_parking|slow_dropoff,area_gate,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0003,C,TRUE,2026-02-04,M2,public_transit,,07:00,17:00,6-10,6-10,0,,,3,many_vehicles|junction_signal,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0004,C,TRUE,2026-02-05,M2,parent_car,,before,16:45,1-5,6-10,6-10,2,lt30,2,many_vehicles|double_parking|slow_dropoff|junction_signal,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0005,C,TRUE,2026-02-06,M2,taxi_app,,07:00,after,0,1-5,1-5,2,30-60,1,slow_dropoff,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0006,C,TRUE,2026-02-02,M2,walk,,07:45,after,6-10,6-10,0,,,3,many_vehicles|double_parking|narrow_road|junction_signal,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0007,C,TRUE,2026-02-03,M5,parent_motorcycle,,07:45,17:15,1-5,1-5,6-10,2,30-60,2,,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0008,C,TRUE,2026-02-04,M2,public_transit,,07:15,17:15,11-15,1-5,0,,,3,many_vehicles|double_parking|slow_dropoff,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0009,C,TRUE,2026-02-05,M1,parent_car,,07:45,16:30,1-5,11-15,6-10,3,60-120,3,many_vehicles|slow_dropoff|junction_signal,area_dropoff,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0010,C,TRUE,2026-02-06,M2,private_van,,07:15,17:00,1-5,1-5,6-10,5,60-120,3,many_vehicles|slow_dropoff|weather,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0011,C,TRUE,2026-02-02,M1,other,,before,17:15,0,1-5,0,,,1,narrow_road|junction_signal,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0012,C,TRUE,2026-02-03,M2,public_transit,,before,16:45,1-5,1-5,0,,,2,double_parking,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0013,C,TRUE,2026-02-04,M4,walk,,07:00,17:15,1-5,6-10,0,,,1,many_vehicles|narrow_road|pickup_crowd,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0014,C,TRUE,2026-02-05,M2,walk,,07:30,16:45,6-10,11-15,0,,,3,many_vehicles|narrow_road,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0015,C,TRUE,2026-02-06,M2,walk,,07:30,17:15,6-10,1-5,0,,,3,double_parking|pickup_crowd,area_junction,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0016,C,TRUE,2026-02-02,M6,parent_car,,07:00,17:15,1-5,1-5,1-5,1,lt30,1,many_vehicles|double_parking|slow_dropoff|pickup_crowd|junction_signal,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0017,C,TRUE,2026-02-03,M2,parent_car,,07:30,16:30,6-10,1-5,6-10,3,60-120,4,many_vehicles|pickup_crowd,area_junction,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0018,C,TRUE,2026-02-04,M1,parent_motorcycle,,07:30,16:45,6-10,6-10,6-10,2,60-120,5,many_vehicles|pickup_crowd,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0019,C,TRUE,2026-02-05,M4,private_van,,before,17:15,6-10,6-10,6-10,3,60-120,1,pickup_crowd|junction_signal,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0020,C,TRUE,2026-02-06,M3,parent_car,,07:00,17:15,6-10,6-10,11-15,2,30-60,1,slow_dropoff|narrow_road,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0021,C,TRUE,2026-02-02,M2,walk,,07:00,after,0,1-5,0,,,2,many_vehicles|double_parking|junction_signal|weather,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0022,C,TRUE,2026-02-03,M2,parent_car,,07:15,17:15,6-10,1-5,6-10,2,30-60,2,many_vehicles|slow_dropoff|pickup_crowd,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0023,C,TRUE,2026-02-04,M2,motorcycle_self,,07:30,17:00,6-10,1-5,0,,,4,many_vehicles|slow_dropoff|junction_signal,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0024,C,TRUE,2026-02-05,M2,other,,07:15,16:45,6-10,1-5,0,,,2,many_vehicles|narrow_road|pickup_crowd,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0025,C,TRUE,2026-02-06,M2,parent_car,,07:30,16:30,6-10,6-10,6-10,2,30-60,3,many_vehicles|double_parking|pickup_crowd|events_roadworks,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0026,C,TRUE,2026-02-02,M4,motorcycle_self,,07:45,17:15,1-5,1-5,0,,,3,many_vehicles|double_parking|slow_dropoff|pickup_crowd|weather,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0027,C,TRUE,2026-02-03,M3,parent_car,,07:00,16:30,1-5,6-10,6-10,3,lt30,1,pickup_crowd|events_roadworks,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0028,C,TRUE,2026-02-04,M4,songthaew,,07:00,17:00,1-5,1-5,6-10,4,30-60,2,slow_dropoff|junction_signal,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0029,C,TRUE,2026-02-05,M3,parent_car,,07:00,16:45,6-10,6-10,11-15,2,60-120,2,many_vehicles|double_parking,area_junction,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0030,C,TRUE,2026-02-06,M5,parent_motorcycle,,07:45,17:00,6-10,6-10,6-10,2,30-60,3,many_vehicles|slow_dropoff|narrow_road|junction_signal,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0031,C,TRUE,2026-02-02,M6,parent_car,,07:00,16:30,0,11-15,1-5,2,30-60,2,junction_signal|weather,area_dropoff,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0032,C,TRUE,2026-02-03,M6,private_van,,07:15,17:00,6-10,11-15,11-15,5,lt30,3,many_vehicles|weather,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0033,C,TRUE,2026-02-04,M6,parent_car,,07:15,17:00,1-5,6-10,6-10,2,30-60,2,many_vehicles|double_parking,area_junction,,,,,,,,,2,DEMO scenario (synthetic)
-C-DEMO-0034,C,TRUE,2026-02-05,M6,public_transit,,07:30,17:15,6-10,1-5,0,,,2,many_vehicles|slow_dropoff,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0035,C,TRUE,2026-02-06,M5,songthaew,,07:15,after,1-5,1-5,6-10,3,30-60,2,many_vehicles|double_parking|narrow_road,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0036,C,TRUE,2026-02-02,M6,parent_car,,07:15,16:45,6-10,16-20,11-15,2,30-60,2,pickup_crowd,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0037,C,TRUE,2026-02-03,M6,parent_motorcycle,,07:45,16:45,6-10,6-10,6-10,1,30-60,1,many_vehicles,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0038,C,TRUE,2026-02-04,M4,parent_car,,07:00,17:15,1-5,1-5,1-5,2,30-60,1,double_parking|slow_dropoff|pickup_crowd|junction_signal,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0039,C,TRUE,2026-02-05,M2,parent_car,,07:45,17:00,6-10,11-15,6-10,2,lt30,3,many_vehicles,area_gate,,,,,,,,,2,DEMO scenario (synthetic)
-C-DEMO-0040,C,TRUE,2026-02-06,M5,parent_car,,07:30,17:00,11-15,11-15,1-5,1,30-60,4,many_vehicles|double_parking|pickup_crowd,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0041,C,TRUE,2026-02-02,M6,songthaew,,07:30,16:30,6-10,6-10,11-15,4,60-120,4,pickup_crowd,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0042,C,TRUE,2026-02-03,M5,parent_car,,07:45,after,6-10,6-10,6-10,3,60-120,3,many_vehicles,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0043,C,TRUE,2026-02-04,M5,parent_motorcycle,,07:30,16:45,11-15,6-10,11-15,2,60-120,3,many_vehicles|double_parking|pickup_crowd|junction_signal,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0044,C,TRUE,2026-02-05,M4,walk,,07:30,16:30,11-15,0,0,,,4,many_vehicles|double_parking|narrow_road,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0045,C,TRUE,2026-02-06,M1,parent_car,,07:30,16:45,11-15,11-15,1-5,3,30-60,3,many_vehicles|slow_dropoff|junction_signal,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0046,C,TRUE,2026-02-02,M2,parent_motorcycle,,before,17:00,6-10,1-5,11-15,1,60-120,1,double_parking,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0047,C,TRUE,2026-02-03,M6,songthaew,,before,after,6-10,1-5,6-10,5,30-60,1,many_vehicles,area_dropoff,,,,,,,,,2,DEMO scenario (synthetic)
-C-DEMO-0048,C,TRUE,2026-02-04,M5,parent_motorcycle,,07:30,16:45,11-15,6-10,6-10,2,30-60,3,many_vehicles|double_parking|narrow_road,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0049,C,TRUE,2026-02-05,M6,walk,,07:45,17:00,6-10,1-5,0,,,3,double_parking|slow_dropoff|events_roadworks,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0050,C,TRUE,2026-02-06,M4,parent_car,,07:15,16:45,6-10,1-5,11-15,1,60-120,2,pickup_crowd,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0051,C,TRUE,2026-02-02,M5,songthaew,,before,17:00,6-10,6-10,6-10,5,60-120,2,many_vehicles|slow_dropoff|junction_signal,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0052,C,TRUE,2026-02-03,M2,parent_motorcycle,,07:30,17:15,6-10,1-5,11-15,1,60-120,3,,area_unsure,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0053,C,TRUE,2026-02-04,M4,parent_car,,07:00,16:45,6-10,6-10,6-10,2,30-60,2,double_parking|slow_dropoff|narrow_road|junction_signal,area_unsure,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0054,C,TRUE,2026-02-05,M2,songthaew,,07:00,17:00,1-5,1-5,1-5,3,60-120,2,double_parking|junction_signal,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0055,C,TRUE,2026-02-06,M1,other,,07:15,16:30,0,6-10,0,,,2,many_vehicles|junction_signal,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0056,C,TRUE,2026-02-02,M1,private_van,,07:45,after,11-15,1-5,1-5,3,60-120,3,many_vehicles|double_parking|junction_signal,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0057,C,TRUE,2026-02-03,M2,taxi_app,,07:45,16:45,6-10,11-15,11-15,2,60-120,2,many_vehicles|junction_signal|events_roadworks,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0058,C,TRUE,2026-02-04,M4,parent_car,,07:45,17:15,1-5,6-10,6-10,2,60-120,2,double_parking|slow_dropoff,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0059,C,TRUE,2026-02-05,M1,parent_motorcycle,,07:30,16:45,11-15,6-10,6-10,1,60-120,3,many_vehicles|slow_dropoff,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0060,C,TRUE,2026-02-06,M5,motorcycle_self,,07:00,16:30,0,6-10,0,,,1,many_vehicles,area_unsure,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0061,C,TRUE,2026-02-02,M3,parent_motorcycle,,07:15,16:30,11-15,6-10,6-10,2,30-60,3,many_vehicles|slow_dropoff,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0062,C,TRUE,2026-02-03,M2,parent_motorcycle,,07:15,16:30,6-10,1-5,6-10,2,30-60,3,many_vehicles|slow_dropoff|narrow_road,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0063,C,TRUE,2026-02-04,M4,parent_car,,07:15,before,1-5,1-5,6-10,1,30-60,3,narrow_road,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0064,C,TRUE,2026-02-05,M3,parent_car,,07:45,17:00,1-5,1-5,6-10,1,60-120,1,many_vehicles|double_parking|pickup_crowd,area_junction,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0065,C,TRUE,2026-02-06,M6,other,,07:45,17:00,6-10,1-5,0,,,1,many_vehicles|pickup_crowd,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0066,C,TRUE,2026-02-02,M3,parent_motorcycle,,07:15,17:15,6-10,6-10,1-5,2,60-120,2,many_vehicles|junction_signal,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0067,C,TRUE,2026-02-03,M1,public_transit,,before,16:30,0,1-5,0,,,1,many_vehicles|slow_dropoff,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0068,C,TRUE,2026-02-04,M6,walk,,07:00,17:00,1-5,1-5,0,,,1,many_vehicles|double_parking,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0069,C,TRUE,2026-02-05,M3,walk,,07:15,before,1-5,1-5,0,,,3,many_vehicles|double_parking|slow_dropoff|events_roadworks,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0070,C,TRUE,2026-02-06,M2,parent_motorcycle,,07:00,17:15,1-5,1-5,6-10,2,30-60,3,many_vehicles|double_parking|narrow_road|junction_signal,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0071,C,TRUE,2026-02-02,M2,songthaew,,before,17:00,11-15,6-10,1-5,3,60-120,1,double_parking|slow_dropoff,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0072,C,TRUE,2026-02-03,M5,private_van,,07:00,16:45,6-10,11-15,6-10,5,60-120,2,many_vehicles,area_front_road,,,,,,,,,2,DEMO scenario (synthetic)
-C-DEMO-0073,C,TRUE,2026-02-04,M2,public_transit,,07:45,17:15,1-5,0,0,,,3,many_vehicles|narrow_road,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0074,C,TRUE,2026-02-05,M5,parent_car,,before,16:45,1-5,16-20,6-10,2,60-120,2,many_vehicles|junction_signal,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0075,C,TRUE,2026-02-06,M5,motorcycle_self,,07:45,17:15,6-10,1-5,0,,,2,many_vehicles|double_parking|slow_dropoff,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0076,C,TRUE,2026-02-02,M5,parent_car,,07:00,16:30,6-10,1-5,6-10,2,60-120,2,slow_dropoff|narrow_road|pickup_crowd|junction_signal|events_roadworks,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0077,C,TRUE,2026-02-03,M4,parent_car,,before,16:30,1-5,6-10,11-15,2,lt30,1,weather,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0078,C,TRUE,2026-02-04,M4,parent_motorcycle,,07:15,after,11-15,0,6-10,2,30-60,2,narrow_road,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0079,C,TRUE,2026-02-05,M6,motorcycle_self,,before,17:00,1-5,6-10,0,,,1,many_vehicles|narrow_road|pickup_crowd,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0080,C,TRUE,2026-02-06,M6,parent_motorcycle,,07:15,16:45,6-10,16-20,1-5,1,30-60,3,many_vehicles|slow_dropoff|junction_signal,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0081,C,TRUE,2026-02-02,M2,public_transit,,07:00,17:00,1-5,1-5,0,,,2,many_vehicles|double_parking|slow_dropoff,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0082,C,TRUE,2026-02-03,M5,walk,,after,16:45,6-10,6-10,0,,,2,many_vehicles,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0083,C,TRUE,2026-02-04,M3,private_van,,07:15,17:15,6-10,0,1-5,5,30-60,3,many_vehicles|slow_dropoff|narrow_road,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0084,C,TRUE,2026-02-05,M6,parent_motorcycle,,07:00,16:45,1-5,11-15,6-10,1,60-120,2,many_vehicles|double_parking|slow_dropoff|narrow_road,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0085,C,TRUE,2026-02-06,M5,parent_car,,07:30,after,11-15,0,1-5,2,60-120,3,many_vehicles,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0086,C,TRUE,2026-02-02,M4,public_transit,,07:15,after,1-5,1-5,0,,,2,many_vehicles|narrow_road,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0087,C,TRUE,2026-02-03,M5,parent_motorcycle,,07:15,17:00,6-10,6-10,11-15,2,60-120,3,many_vehicles|pickup_crowd,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0088,C,TRUE,2026-02-04,M4,parent_motorcycle,,07:00,17:15,0,1-5,1-5,1,lt30,1,many_vehicles|junction_signal,area_front_road,,,,,,,,,2,DEMO scenario (synthetic)
-C-DEMO-0089,C,TRUE,2026-02-05,M2,public_transit,,before,17:15,1-5,6-10,0,,,1,many_vehicles,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0090,C,TRUE,2026-02-06,M1,motorcycle_self,,07:30,after,6-10,1-5,0,,,3,double_parking|narrow_road,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0091,C,TRUE,2026-02-02,M4,parent_motorcycle,,before,after,1-5,6-10,6-10,1,30-60,2,many_vehicles|double_parking|slow_dropoff|narrow_road|weather,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0092,C,TRUE,2026-02-03,M5,parent_car,,07:45,17:00,6-10,1-5,1-5,2,60-120,2,many_vehicles|slow_dropoff|narrow_road,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0093,C,TRUE,2026-02-04,M5,songthaew,,07:15,before,11-15,6-10,6-10,3,60-120,3,many_vehicles|double_parking|slow_dropoff|narrow_road,area_gate,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0094,C,TRUE,2026-02-05,M6,parent_car,,07:15,17:15,11-15,6-10,1-5,4,lt30,1,double_parking|narrow_road|pickup_crowd,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0095,C,TRUE,2026-02-06,M2,parent_car,,after,16:45,1-5,6-10,6-10,2,30-60,1,many_vehicles|slow_dropoff|narrow_road,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0096,C,TRUE,2026-02-02,M6,parent_car,,07:00,16:45,0,6-10,1-5,1,60-120,2,many_vehicles|narrow_road,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0097,C,TRUE,2026-02-03,M2,parent_motorcycle,,07:45,16:45,6-10,6-10,6-10,2,30-60,2,,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0098,C,TRUE,2026-02-04,M2,motorcycle_self,,07:00,17:15,6-10,0,0,,,2,narrow_road|junction_signal,area_front_road,,,,,,,,,2,DEMO scenario (synthetic)
-C-DEMO-0099,C,TRUE,2026-02-05,M1,parent_car,,07:00,17:00,1-5,1-5,6-10,1,30-60,1,,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0100,C,TRUE,2026-02-06,M6,other,,07:45,16:45,6-10,6-10,0,,,3,many_vehicles|pickup_crowd|junction_signal|weather|events_roadworks,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0101,C,TRUE,2026-02-02,M1,motorcycle_self,,before,16:45,1-5,6-10,0,,,2,many_vehicles|double_parking|narrow_road,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0102,C,TRUE,2026-02-03,M6,parent_motorcycle,,07:15,16:30,6-10,1-5,6-10,2,60-120,1,double_parking|slow_dropoff|pickup_crowd,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0103,C,TRUE,2026-02-04,M6,parent_motorcycle,,07:45,17:00,6-10,6-10,6-10,1,30-60,3,many_vehicles|narrow_road|pickup_crowd|junction_signal,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0104,C,TRUE,2026-02-05,M1,other,,07:00,16:30,1-5,0,0,,,3,many_vehicles|double_parking|narrow_road|pickup_crowd,area_junction,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0105,C,TRUE,2026-02-06,M6,other,,before,17:00,0,6-10,0,,,1,many_vehicles|slow_dropoff|narrow_road|junction_signal,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0106,C,TRUE,2026-02-02,M6,motorcycle_self,,before,16:45,1-5,1-5,0,,,2,many_vehicles|slow_dropoff|pickup_crowd|junction_signal,area_dropoff,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0107,C,TRUE,2026-02-03,M4,parent_car,,07:45,16:30,6-10,6-10,6-10,4,30-60,3,many_vehicles|weather,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0108,C,TRUE,2026-02-04,M6,parent_motorcycle,,07:00,17:00,0,6-10,1-5,2,30-60,1,slow_dropoff|junction_signal,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0109,C,TRUE,2026-02-05,M5,private_van,,07:15,16:45,11-15,11-15,6-10,3,60-120,3,many_vehicles|double_parking|slow_dropoff|pickup_crowd,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0110,C,TRUE,2026-02-06,M5,parent_car,,07:15,16:45,6-10,1-5,11-15,1,30-60,4,slow_dropoff,area_junction,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0111,C,TRUE,2026-02-02,M2,parent_motorcycle,,07:00,16:45,0,6-10,11-15,1,lt30,3,many_vehicles|slow_dropoff|narrow_road|pickup_crowd,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0112,C,TRUE,2026-02-03,M6,parent_motorcycle,,before,16:30,6-10,11-15,1-5,2,lt30,2,many_vehicles|double_parking|slow_dropoff|pickup_crowd,area_gate,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0113,C,TRUE,2026-02-04,M2,parent_motorcycle,,before,16:30,0,1-5,6-10,1,lt30,1,many_vehicles|double_parking,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0114,C,TRUE,2026-02-05,M5,bicycle,,07:15,16:45,6-10,1-5,0,,,2,many_vehicles|junction_signal|weather,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0115,C,TRUE,2026-02-06,M1,walk,,07:45,16:30,1-5,11-15,0,,,2,many_vehicles|double_parking|pickup_crowd,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0116,C,TRUE,2026-02-02,M5,public_transit,,07:00,17:15,1-5,0,0,,,2,slow_dropoff,area_junction,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0117,C,TRUE,2026-02-03,M4,bicycle,,07:30,before,1-5,1-5,0,,,4,many_vehicles|pickup_crowd,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0118,C,TRUE,2026-02-04,M2,parent_car,,07:15,16:30,1-5,6-10,6-10,1,60-120,3,double_parking,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0119,C,TRUE,2026-02-05,M1,bicycle,,07:45,17:00,6-10,6-10,0,,,1,many_vehicles|double_parking|slow_dropoff|junction_signal,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0120,C,TRUE,2026-02-06,M5,parent_car,,07:30,16:45,6-10,16-20,1-5,1,60-120,4,many_vehicles|pickup_crowd,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0121,C,TRUE,2026-02-02,M5,parent_car,,after,16:45,1-5,11-15,1-5,1,30-60,3,many_vehicles|slow_dropoff|pickup_crowd,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0122,C,TRUE,2026-02-03,M4,private_van,,07:45,16:30,11-15,6-10,11-15,4,60-120,3,many_vehicles|double_parking|narrow_road|pickup_crowd,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0123,C,TRUE,2026-02-04,M4,parent_car,,07:30,17:00,11-15,6-10,6-10,2,60-120,4,many_vehicles|double_parking|pickup_crowd|weather,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0124,C,TRUE,2026-02-05,M3,parent_motorcycle,,07:00,17:15,1-5,1-5,1-5,2,30-60,3,slow_dropoff,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0125,C,TRUE,2026-02-06,M3,parent_car,,07:45,16:45,6-10,11-15,6-10,4,60-120,2,double_parking|slow_dropoff,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0126,C,TRUE,2026-02-02,M4,parent_car,,07:00,16:45,1-5,6-10,11-15,2,30-60,2,many_vehicles|double_parking|pickup_crowd,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0127,C,TRUE,2026-02-03,M3,parent_motorcycle,,before,17:00,1-5,6-10,6-10,2,30-60,2,many_vehicles|double_parking|narrow_road|junction_signal,area_gate,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0128,C,TRUE,2026-02-04,M1,public_transit,,after,before,0,6-10,0,,,2,junction_signal,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0129,C,TRUE,2026-02-05,M5,parent_car,,07:15,16:30,6-10,6-10,11-15,2,30-60,3,double_parking,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0130,C,TRUE,2026-02-06,M6,parent_car,,07:00,16:30,6-10,6-10,6-10,2,60-120,1,many_vehicles|pickup_crowd,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0131,C,TRUE,2026-02-02,M1,parent_car,,07:00,before,11-15,6-10,6-10,2,30-60,3,many_vehicles|narrow_road|pickup_crowd|junction_signal,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0132,C,TRUE,2026-02-03,M6,private_van,,07:15,17:15,6-10,1-5,6-10,5,lt30,2,double_parking|pickup_crowd,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0133,C,TRUE,2026-02-04,M3,parent_car,,07:00,16:45,0,11-15,6-10,4,60-120,2,many_vehicles|double_parking|narrow_road|junction_signal|weather|events_roadworks,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0134,C,TRUE,2026-02-05,M4,parent_car,,07:00,16:30,6-10,6-10,6-10,4,30-60,2,many_vehicles|double_parking|slow_dropoff,area_unsure,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0135,C,TRUE,2026-02-06,M6,parent_motorcycle,,07:45,17:00,1-5,6-10,6-10,1,30-60,3,double_parking|narrow_road|pickup_crowd|weather,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0136,C,TRUE,2026-02-02,M2,parent_motorcycle,,07:45,16:45,6-10,1-5,6-10,1,60-120,2,many_vehicles,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
-C-DEMO-0137,C,TRUE,2026-02-03,M5,parent_car,,after,17:00,1-5,1-5,11-15,3,60-120,2,many_vehicles|double_parking|slow_dropoff|junction_signal,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0138,C,TRUE,2026-02-04,M4,private_van,,07:00,16:45,6-10,1-5,11-15,5,30-60,2,many_vehicles|double_parking|narrow_road|weather,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
-C-DEMO-0139,C,TRUE,2026-02-05,M4,walk,,07:30,16:45,1-5,6-10,0,,,3,many_vehicles|narrow_road,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
-C-DEMO-0140,C,TRUE,2026-02-06,M4,parent_motorcycle,,07:00,16:45,6-10,11-15,11-15,1,30-60,2,double_parking|slow_dropoff,area_dropoff,,,,,,,,,5,DEMO scenario (synthetic)
+id,survey,synthetic,date,grade,method,pm_method,distance,travel_time,dropoff_place,session,arrival_slot,departure_slot,morning_delay,afternoon_delay,pickup_wait,occupancy,dropoff_duration,severity,causes,area,flex_arrival,carpool,acc_stagger_arrival,acc_shared_ride,acc_separate_zones,acc_pickup_coordination,acc_stagger_dismissal,unusual,satisfaction,solution_tried
+A-DEMO-0001,A,TRUE,2026-01-12,M2,bicycle,bicycle,1-3,10-20,not_applicable,,07:30,17:00,11-15,6-10,0,,,5,double_parking|junction_signal,area_front_road,15,yes,3,1,3,5,2,,,
+A-DEMO-0002,A,TRUE,2026-01-13,M4,parent_car,parent_car,1-3,lt10,side_street,,07:00,17:00,1-5,11-15,6-10,3,30-60,2,slow_dropoff|weather|events_roadworks,area_junction,30,yes,3,3,4,3,2,,,
+A-DEMO-0003,A,TRUE,2026-01-14,M5,parent_car,parent_car,3-5,20-30,at_gate,,07:00,16:45,6-10,16-20,16-20,1,60-120,2,many_vehicles|double_parking|narrow_road|pickup_crowd,area_gate,15,yes,2,4,3,3,4,,,
+A-DEMO-0004,A,TRUE,2026-01-15,M4,parent_motorcycle,parent_car,gt10,gt45,inside_school,,07:30,17:00,16-20,1-5,11-15,1,60-120,4,many_vehicles|slow_dropoff,area_front_road,no,no,2,3,5,3,4,,,
+A-DEMO-0005,A,TRUE,2026-01-16,M1,parent_car,parent_car,5-10,30-45,at_gate,,07:00,16:45,6-10,6-10,11-15,2,lt30,2,many_vehicles|double_parking|slow_dropoff|narrow_road|pickup_crowd,area_dropoff,15,maybe,3,4,4,3,3,,,
+A-DEMO-0006,A,TRUE,2026-01-12,M3,motorcycle_self,motorcycle_self,3-5,20-30,not_applicable,,07:45,17:00,1-5,1-5,0,,,3,many_vehicles|double_parking|slow_dropoff,area_front_road,15,maybe,4,2,3,3,3,,,
+A-DEMO-0007,A,TRUE,2026-01-13,M4,motorcycle_self,motorcycle_self,1-3,10-20,not_applicable,,07:45,16:45,1-5,6-10,0,,,3,double_parking|narrow_road,area_front_road,15,yes,2,2,4,4,4,,,
+A-DEMO-0008,A,TRUE,2026-01-14,M4,parent_motorcycle,public_transit,gt10,gt45,at_gate,,after,before,1-5,6-10,6-10,1,60-120,2,many_vehicles|pickup_crowd,area_front_road,15,no,4,3,4,4,4,,,
+A-DEMO-0009,A,TRUE,2026-01-15,M1,parent_car,parent_car,3-5,10-20,inside_school,,before,16:30,1-5,6-10,11-15,1,30-60,3,many_vehicles|double_parking|slow_dropoff|narrow_road|pickup_crowd,area_junction,15,yes,3,1,3,4,3,,,
+A-DEMO-0010,A,TRUE,2026-01-16,M5,walk,walk,1-3,10-20,not_applicable,,07:15,before,11-15,1-5,0,,,3,many_vehicles|double_parking|narrow_road|pickup_crowd,area_front_road,15,no,2,4,5,5,3,,,
+A-DEMO-0011,A,TRUE,2026-01-12,M3,public_transit,public_transit,1-3,10-20,not_applicable,,07:15,16:45,1-5,11-15,0,,,3,many_vehicles|double_parking|pickup_crowd,area_gate,no,maybe,4,2,3,4,3,,,
+A-DEMO-0012,A,TRUE,2026-01-13,M2,taxi_app,taxi_app,3-5,20-30,at_gate,,07:30,16:45,16-20,16-20,16-20,1,120-300,3,many_vehicles|double_parking|slow_dropoff|pickup_crowd,area_gate,30,yes,2,1,5,3,2,,,
+A-DEMO-0013,A,TRUE,2026-01-14,M5,parent_motorcycle,parent_motorcycle,3-5,30-45,at_gate,,07:15,16:30,11-15,1-5,11-15,2,30-60,2,many_vehicles|slow_dropoff|pickup_crowd,area_dropoff,no,maybe,3,2,4,3,5,,,
+A-DEMO-0014,A,TRUE,2026-01-15,M3,parent_car,parent_car,5-10,30-45,inside_school,,07:00,16:30,6-10,11-15,11-15,1,60-120,2,narrow_road|weather,area_front_road,no,yes,2,3,4,3,3,,,
+A-DEMO-0015,A,TRUE,2026-01-16,M1,parent_motorcycle,public_transit,1-3,lt10,inside_school,,07:15,17:15,6-10,6-10,6-10,1,30-60,4,junction_signal,area_gate,15,maybe,3,2,2,3,3,,,
+A-DEMO-0016,A,TRUE,2026-01-12,M5,other,other,1-3,20-30,not_applicable,,07:15,16:45,1-5,16-20,0,,,4,many_vehicles|junction_signal|events_roadworks,area_front_road,no,yes,3,4,3,5,2,,,
+A-DEMO-0017,A,TRUE,2026-01-13,M2,other,other,3-5,20-30,not_applicable,,07:45,16:45,1-5,6-10,0,,,4,many_vehicles|slow_dropoff|pickup_crowd|junction_signal|weather,area_gate,no,no,3,3,4,4,4,,,
+A-DEMO-0018,A,TRUE,2026-01-14,M6,public_transit,public_transit,3-5,10-20,not_applicable,,07:30,17:15,11-15,1-5,0,,,5,many_vehicles|double_parking|slow_dropoff|pickup_crowd|weather,area_dropoff,15,maybe,2,3,3,5,3,,,
+A-DEMO-0019,A,TRUE,2026-01-15,M5,motorcycle_self,motorcycle_self,5-10,gt45,not_applicable,,07:30,17:00,16-20,6-10,0,,,3,many_vehicles|slow_dropoff|narrow_road|junction_signal,area_dropoff,no,no,4,3,4,2,1,,,
+A-DEMO-0020,A,TRUE,2026-01-16,M1,walk,walk,lt1,10-20,not_applicable,,07:30,16:45,6-10,11-15,0,,,4,slow_dropoff,area_front_road,no,no,2,3,5,3,4,,,
+A-DEMO-0021,A,TRUE,2026-01-12,M5,parent_car,parent_car,3-5,20-30,inside_school,,07:30,17:00,16-20,6-10,6-10,2,60-120,5,many_vehicles|double_parking|slow_dropoff|pickup_crowd|junction_signal,area_front_road,30,no,4,1,3,3,3,,,
+A-DEMO-0022,A,TRUE,2026-01-13,M5,parent_car,parent_car,lt1,20-30,at_gate,,07:45,16:45,6-10,21-30,16-20,3,60-120,4,many_vehicles|double_parking|narrow_road|pickup_crowd,area_front_road,15,maybe,3,3,2,3,3,,,
+A-DEMO-0023,A,TRUE,2026-01-14,M1,public_transit,public_transit,3-5,20-30,not_applicable,,07:00,16:45,6-10,6-10,0,,,1,double_parking|narrow_road|pickup_crowd|junction_signal,area_front_road,30,yes,2,3,5,2,3,,,
+A-DEMO-0024,A,TRUE,2026-01-15,M4,private_van,private_van,lt1,10-20,at_gate,,07:45,17:00,6-10,1-5,11-15,5,60-120,4,many_vehicles|pickup_crowd|junction_signal,area_front_road,45,maybe,5,2,4,5,4,,,
+A-DEMO-0025,A,TRUE,2026-01-16,M5,parent_motorcycle,parent_motorcycle,1-3,20-30,at_gate,,07:15,17:00,11-15,6-10,6-10,1,60-120,4,many_vehicles|narrow_road,area_junction,30,maybe,3,2,3,4,3,,,
+A-DEMO-0026,A,TRUE,2026-01-12,M2,parent_motorcycle,parent_motorcycle,gt10,30-45,at_gate,,07:00,16:45,6-10,6-10,11-15,1,60-120,3,many_vehicles|slow_dropoff|narrow_road|junction_signal,area_gate,no,yes,4,3,3,3,5,,,
+A-DEMO-0027,A,TRUE,2026-01-13,M5,public_transit,public_transit,5-10,30-45,not_applicable,,07:30,17:00,11-15,6-10,0,,,4,many_vehicles|slow_dropoff,area_front_road,no,maybe,2,3,4,3,5,,,
+A-DEMO-0028,A,TRUE,2026-01-14,M2,parent_motorcycle,parent_motorcycle,3-5,30-45,at_gate,,07:30,17:00,6-10,6-10,6-10,1,60-120,3,many_vehicles|double_parking|slow_dropoff,area_front_road,30,maybe,3,1,4,5,1,,,
+A-DEMO-0029,A,TRUE,2026-01-15,M6,motorcycle_self,motorcycle_self,3-5,20-30,not_applicable,,07:00,before,1-5,1-5,0,,,3,narrow_road,area_front_road,no,no,4,3,2,5,2,,,
+A-DEMO-0030,A,TRUE,2026-01-16,M2,parent_motorcycle,parent_motorcycle,1-3,10-20,at_gate,,07:30,16:30,11-15,11-15,11-15,1,60-120,3,many_vehicles|pickup_crowd,area_dropoff,15,yes,4,1,2,3,1,,,
+A-DEMO-0031,A,TRUE,2026-01-12,M5,private_van,private_van,5-10,30-45,inside_school,,07:45,16:30,11-15,6-10,1-5,4,60-120,3,slow_dropoff|narrow_road,area_junction,45,yes,3,4,4,2,4,,,
+A-DEMO-0032,A,TRUE,2026-01-13,M4,bicycle,bicycle,lt1,lt10,not_applicable,,07:30,17:15,11-15,0,0,,,4,double_parking|pickup_crowd,area_front_road,15,no,3,3,3,3,3,,,
+A-DEMO-0033,A,TRUE,2026-01-14,M1,parent_motorcycle,parent_motorcycle,1-3,20-30,side_street,,07:30,before,16-20,6-10,6-10,1,60-120,4,many_vehicles|pickup_crowd,area_dropoff,30,maybe,2,4,5,4,5,,,
+A-DEMO-0034,A,TRUE,2026-01-15,M4,taxi_app,taxi_app,1-3,10-20,at_gate,,07:30,17:15,16-20,1-5,11-15,1,60-120,3,many_vehicles|double_parking|junction_signal|weather,area_unsure,30,no,5,2,3,4,4,,,
+A-DEMO-0035,A,TRUE,2026-01-16,M2,parent_car,parent_car,3-5,20-30,side_street,,07:45,17:00,11-15,11-15,11-15,1,60-120,3,many_vehicles|slow_dropoff|narrow_road|pickup_crowd,area_gate,15,maybe,4,3,5,4,1,,,
+A-DEMO-0036,A,TRUE,2026-01-12,M5,songthaew,songthaew,5-10,gt45,at_gate,,07:30,16:45,11-15,11-15,6-10,4,30-60,3,double_parking|slow_dropoff|narrow_road,area_gate,15,yes,3,4,2,4,3,,,
+A-DEMO-0037,A,TRUE,2026-01-13,M2,other,other,1-3,10-20,not_applicable,,07:30,16:45,11-15,6-10,0,,,4,many_vehicles|double_parking|narrow_road|pickup_crowd,area_dropoff,15,yes,3,3,4,4,4,,,
+A-DEMO-0038,A,TRUE,2026-01-14,M5,parent_car,walk,3-5,20-30,inside_school,,07:00,17:15,1-5,6-10,6-10,3,60-120,3,,area_dropoff,no,yes,3,4,2,3,1,,,
+A-DEMO-0039,A,TRUE,2026-01-15,M4,public_transit,public_transit,1-3,20-30,not_applicable,,07:30,16:30,11-15,1-5,0,,,3,double_parking|slow_dropoff|pickup_crowd|junction_signal,area_gate,15,maybe,2,3,4,4,3,,,
+A-DEMO-0040,A,TRUE,2026-01-16,M1,motorcycle_self,motorcycle_self,3-5,10-20,not_applicable,,after,16:45,1-5,11-15,0,,,3,many_vehicles|slow_dropoff|pickup_crowd,area_dropoff,no,no,3,3,3,5,4,,,
+A-DEMO-0041,A,TRUE,2026-01-12,M6,other,parent_motorcycle,1-3,10-20,not_applicable,,07:45,16:30,6-10,11-15,0,,,2,double_parking|pickup_crowd,area_gate,15,no,5,2,5,5,3,,,
+A-DEMO-0042,A,TRUE,2026-01-13,M4,motorcycle_self,other,1-3,10-20,not_applicable,,07:30,16:45,11-15,11-15,0,,,3,slow_dropoff,area_dropoff,no,maybe,2,2,3,4,4,,,
+A-DEMO-0043,A,TRUE,2026-01-14,M2,walk,walk,lt1,10-20,not_applicable,,07:15,16:30,6-10,11-15,0,,,2,double_parking|narrow_road|pickup_crowd,area_dropoff,30,maybe,3,1,4,1,3,,,
+A-DEMO-0044,A,TRUE,2026-01-15,M5,parent_motorcycle,parent_motorcycle,5-10,gt45,at_gate,,07:30,16:45,11-15,11-15,11-15,2,60-120,3,many_vehicles|junction_signal,area_front_road,30,no,3,2,5,4,3,,,
+A-DEMO-0045,A,TRUE,2026-01-16,M2,motorcycle_self,motorcycle_self,3-5,30-45,not_applicable,,07:30,17:00,11-15,1-5,0,,,3,many_vehicles,area_front_road,15,no,2,3,3,5,3,,,
+A-DEMO-0046,A,TRUE,2026-01-12,M3,other,other,5-10,30-45,not_applicable,,07:00,17:15,6-10,0,0,,,3,many_vehicles|slow_dropoff|junction_signal,area_dropoff,no,maybe,3,2,3,4,4,,,
+A-DEMO-0047,A,TRUE,2026-01-13,M6,public_transit,public_transit,1-3,10-20,not_applicable,,07:15,17:00,1-5,6-10,0,,,3,pickup_crowd|junction_signal,area_gate,15,yes,4,1,5,3,3,,,
+A-DEMO-0048,A,TRUE,2026-01-14,M6,taxi_app,taxi_app,1-3,10-20,at_gate,,07:15,16:45,11-15,11-15,11-15,1,60-120,2,many_vehicles|junction_signal,area_front_road,15,maybe,2,3,4,5,4,,,
+A-DEMO-0049,A,TRUE,2026-01-15,M6,parent_motorcycle,parent_motorcycle,lt1,lt10,at_gate,,before,17:15,1-5,1-5,1-5,2,60-120,1,many_vehicles|double_parking,area_gate,no,no,1,2,4,5,3,,,
+A-DEMO-0050,A,TRUE,2026-01-16,M6,motorcycle_self,parent_car,1-3,10-20,not_applicable,,07:15,17:00,6-10,1-5,0,,,3,many_vehicles|double_parking|slow_dropoff|narrow_road,area_front_road,30,maybe,5,2,5,5,3,,,
+A-DEMO-0051,A,TRUE,2026-01-12,M2,parent_motorcycle,parent_motorcycle,5-10,20-30,at_gate,,07:15,17:15,6-10,6-10,1-5,1,60-120,3,many_vehicles|junction_signal,area_front_road,no,maybe,2,3,5,3,3,,,
+A-DEMO-0052,A,TRUE,2026-01-13,M1,songthaew,songthaew,lt1,10-20,at_gate,,07:30,17:00,11-15,6-10,11-15,4,60-120,3,many_vehicles|double_parking|narrow_road,area_junction,no,yes,3,2,5,5,4,,,
+A-DEMO-0053,A,TRUE,2026-01-14,M6,walk,walk,lt1,lt10,not_applicable,,07:15,16:30,6-10,0,0,,,3,many_vehicles|slow_dropoff|junction_signal|events_roadworks,area_front_road,no,maybe,4,1,4,3,4,,,
+A-DEMO-0054,A,TRUE,2026-01-15,M3,public_transit,public_transit,1-3,10-20,not_applicable,,07:15,16:45,6-10,11-15,0,,,5,many_vehicles|slow_dropoff|pickup_crowd|junction_signal,area_front_road,no,no,2,5,4,3,1,,,
+A-DEMO-0055,A,TRUE,2026-01-16,M4,parent_car,parent_car,gt10,30-45,inside_school,,07:30,16:45,6-10,11-15,11-15,1,60-120,3,many_vehicles|double_parking|narrow_road,area_gate,45,yes,3,2,5,3,5,,,
+A-DEMO-0056,A,TRUE,2026-01-12,M2,parent_car,parent_car,5-10,30-45,inside_school,,before,16:30,1-5,6-10,11-15,1,60-120,2,many_vehicles|pickup_crowd,area_front_road,15,yes,3,2,4,3,3,,,
+A-DEMO-0057,A,TRUE,2026-01-13,M4,parent_motorcycle,parent_motorcycle,1-3,20-30,at_gate,,07:30,16:30,16-20,6-10,6-10,1,30-60,2,many_vehicles|double_parking|slow_dropoff,area_unsure,45,maybe,5,3,5,2,4,,,
+A-DEMO-0058,A,TRUE,2026-01-14,M6,public_transit,public_transit,1-3,lt10,not_applicable,,07:00,16:45,1-5,11-15,0,,,4,junction_signal,area_front_road,no,no,2,3,4,3,4,,,
+A-DEMO-0059,A,TRUE,2026-01-15,M2,bicycle,public_transit,lt1,10-20,not_applicable,,07:00,16:30,1-5,6-10,0,,,3,many_vehicles|narrow_road|junction_signal,area_gate,45,maybe,3,2,3,3,3,,,
+A-DEMO-0060,A,TRUE,2026-01-16,M4,motorcycle_self,motorcycle_self,lt1,lt10,not_applicable,,07:30,17:00,11-15,6-10,0,,,4,many_vehicles|pickup_crowd,area_front_road,15,yes,3,3,2,3,3,,,
+A-DEMO-0061,A,TRUE,2026-01-12,M4,parent_motorcycle,parent_motorcycle,lt1,10-20,inside_school,,07:30,16:30,11-15,11-15,6-10,1,60-120,3,many_vehicles|double_parking|narrow_road,area_dropoff,30,maybe,1,4,3,3,3,,,
+A-DEMO-0062,A,TRUE,2026-01-13,M5,walk,walk,1-3,10-20,not_applicable,,07:15,16:45,6-10,6-10,0,,,4,many_vehicles|double_parking|slow_dropoff,area_gate,15,maybe,3,4,3,3,3,,,
+A-DEMO-0063,A,TRUE,2026-01-14,M5,songthaew,songthaew,1-3,20-30,at_gate,,07:30,16:30,11-15,11-15,6-10,3,120-300,4,many_vehicles|slow_dropoff|narrow_road|weather,area_gate,no,no,2,1,2,5,4,,,
+A-DEMO-0064,A,TRUE,2026-01-15,M2,private_van,private_van,1-3,10-20,side_street,,07:00,after,6-10,6-10,11-15,5,60-120,2,many_vehicles|double_parking|slow_dropoff|pickup_crowd,area_front_road,30,no,4,5,4,4,4,,,
+A-DEMO-0065,A,TRUE,2026-01-16,M3,parent_car,parent_car,gt10,gt45,far_walk,,07:45,before,11-15,6-10,11-15,1,60-120,2,double_parking|narrow_road|events_roadworks,area_front_road,no,maybe,4,1,4,1,3,,,
+A-DEMO-0066,A,TRUE,2026-01-12,M1,motorcycle_self,parent_motorcycle,3-5,30-45,not_applicable,,07:15,16:45,6-10,11-15,0,,,3,many_vehicles|slow_dropoff,area_front_road,no,yes,3,2,4,5,3,,,
+A-DEMO-0067,A,TRUE,2026-01-13,M4,private_van,public_transit,lt1,lt10,inside_school,,07:15,17:15,6-10,6-10,1-5,4,60-120,5,many_vehicles|slow_dropoff,area_front_road,no,maybe,3,2,3,3,4,,,
+A-DEMO-0068,A,TRUE,2026-01-14,M3,parent_car,other,1-3,20-30,at_gate,,07:15,16:45,11-15,16-20,11-15,1,60-120,4,double_parking|slow_dropoff|narrow_road|junction_signal,area_gate,30,maybe,4,3,5,3,4,,,
+A-DEMO-0069,A,TRUE,2026-01-15,M6,parent_motorcycle,parent_motorcycle,5-10,30-45,inside_school,,07:30,17:15,11-15,0,11-15,1,60-120,4,many_vehicles|slow_dropoff|pickup_crowd,area_front_road,no,maybe,4,2,3,4,2,,,
+A-DEMO-0070,A,TRUE,2026-01-16,M5,walk,walk,lt1,lt10,not_applicable,,07:00,after,0,0,0,,,2,many_vehicles,area_front_road,15,maybe,3,2,4,3,1,,,
+A-DEMO-0071,A,TRUE,2026-01-12,M4,motorcycle_self,other,5-10,30-45,not_applicable,,07:45,16:30,6-10,6-10,0,,,2,many_vehicles|slow_dropoff,area_front_road,15,maybe,5,2,5,4,3,,,
+A-DEMO-0072,A,TRUE,2026-01-13,M2,songthaew,songthaew,gt10,gt45,inside_school,,07:15,16:45,6-10,11-15,11-15,5,60-120,4,many_vehicles|double_parking|junction_signal,area_gate,no,no,3,4,5,3,2,,,
+A-DEMO-0073,A,TRUE,2026-01-14,M5,parent_motorcycle,parent_motorcycle,1-3,20-30,at_gate,,07:15,17:00,16-20,1-5,11-15,2,60-120,3,many_vehicles|slow_dropoff|narrow_road|junction_signal,area_dropoff,30,yes,2,4,5,5,3,,,
+A-DEMO-0074,A,TRUE,2026-01-15,M3,parent_car,parent_car,5-10,30-45,far_walk,,07:15,16:45,6-10,6-10,11-15,2,30-60,4,many_vehicles|double_parking|narrow_road|pickup_crowd,area_junction,no,no,1,2,3,4,3,,,
+A-DEMO-0075,A,TRUE,2026-01-16,M6,parent_motorcycle,parent_motorcycle,lt1,10-20,side_street,,07:15,17:00,6-10,11-15,11-15,2,30-60,3,slow_dropoff,area_gate,30,maybe,2,1,4,4,1,,,
+A-DEMO-0076,A,TRUE,2026-01-12,M3,other,other,1-3,10-20,not_applicable,,before,before,1-5,0,0,,,3,double_parking|slow_dropoff,area_gate,no,yes,3,3,5,5,3,,,
+A-DEMO-0077,A,TRUE,2026-01-13,M5,parent_motorcycle,parent_motorcycle,5-10,gt45,side_street,,07:30,17:15,16-20,1-5,11-15,1,60-120,3,double_parking|weather,area_junction,no,no,4,4,4,4,5,,,
+A-DEMO-0078,A,TRUE,2026-01-14,M2,parent_car,parent_car,5-10,20-30,at_gate,,07:15,16:30,6-10,6-10,11-15,1,60-120,4,many_vehicles|narrow_road|pickup_crowd,area_front_road,15,no,1,1,5,3,4,,,
+A-DEMO-0079,A,TRUE,2026-01-15,M3,motorcycle_self,motorcycle_self,3-5,20-30,not_applicable,,07:00,17:00,1-5,6-10,0,,,2,many_vehicles|slow_dropoff,area_dropoff,30,maybe,2,2,4,5,3,,,
+A-DEMO-0080,A,TRUE,2026-01-16,M2,other,other,1-3,10-20,not_applicable,,07:00,16:45,1-5,6-10,0,,,1,double_parking|narrow_road|junction_signal,area_gate,15,no,3,3,2,3,3,,,
+A-DEMO-0081,A,TRUE,2026-01-12,M2,songthaew,public_transit,1-3,10-20,at_gate,,07:30,before,16-20,6-10,1-5,4,60-120,2,many_vehicles|slow_dropoff|narrow_road|junction_signal,area_front_road,no,maybe,3,3,4,3,3,,,
+A-DEMO-0082,A,TRUE,2026-01-13,M1,parent_car,parent_car,gt10,gt45,inside_school,,07:30,16:30,11-15,6-10,11-15,2,60-120,3,many_vehicles|double_parking|junction_signal,area_front_road,45,no,3,4,5,3,3,,,
+A-DEMO-0083,A,TRUE,2026-01-14,M6,parent_car,parent_car,3-5,10-20,at_gate,,before,17:00,6-10,11-15,11-15,1,60-120,2,many_vehicles|slow_dropoff|pickup_crowd,area_front_road,30,no,2,3,5,4,5,,,
+A-DEMO-0084,A,TRUE,2026-01-15,M3,songthaew,songthaew,gt10,gt45,at_gate,,07:15,16:30,6-10,1-5,6-10,5,60-120,2,many_vehicles|double_parking|weather,area_gate,no,no,4,1,5,1,2,,,
+A-DEMO-0085,A,TRUE,2026-01-16,M3,parent_car,parent_car,gt10,gt45,at_gate,,07:45,after,6-10,0,1-5,1,60-120,3,double_parking,area_junction,45,no,2,3,4,4,4,,,
+A-DEMO-0086,A,TRUE,2026-01-12,M4,parent_motorcycle,parent_motorcycle,3-5,20-30,at_gate,,07:30,17:00,11-15,11-15,11-15,1,60-120,4,many_vehicles|double_parking|slow_dropoff|narrow_road|pickup_crowd,area_gate,45,no,4,2,4,5,2,,,
+A-DEMO-0087,A,TRUE,2026-01-13,M2,parent_motorcycle,parent_motorcycle,gt10,30-45,side_street,,07:00,before,6-10,1-5,6-10,1,60-120,2,many_vehicles|junction_signal,area_front_road,30,no,3,3,4,4,3,,,
+A-DEMO-0088,A,TRUE,2026-01-14,M1,parent_motorcycle,parent_motorcycle,5-10,gt45,at_gate,,07:30,16:45,16-20,11-15,16-20,1,60-120,5,many_vehicles|double_parking|slow_dropoff|narrow_road|pickup_crowd,area_front_road,30,maybe,3,3,3,4,5,,,
+A-DEMO-0089,A,TRUE,2026-01-15,M6,parent_car,parent_car,lt1,lt10,side_street,,07:15,17:00,6-10,6-10,11-15,3,60-120,2,many_vehicles|narrow_road,area_front_road,no,no,3,4,5,3,3,,,
+A-DEMO-0090,A,TRUE,2026-01-16,M2,parent_car,parent_car,5-10,20-30,far_walk,,07:00,16:45,6-10,1-5,11-15,1,30-60,2,many_vehicles|narrow_road,area_front_road,30,maybe,3,3,4,3,4,,,
+A-DEMO-0091,A,TRUE,2026-01-12,M5,motorcycle_self,motorcycle_self,5-10,30-45,not_applicable,,before,16:45,1-5,16-20,0,,,2,many_vehicles|narrow_road,area_dropoff,no,maybe,3,3,3,4,3,,,
+A-DEMO-0092,A,TRUE,2026-01-13,M1,taxi_app,taxi_app,5-10,30-45,at_gate,,07:15,17:00,6-10,6-10,1-5,2,60-120,4,many_vehicles|double_parking|pickup_crowd,area_gate,no,maybe,2,2,3,4,2,,,
+A-DEMO-0093,A,TRUE,2026-01-14,M4,taxi_app,taxi_app,1-3,10-20,at_gate,,07:45,16:30,1-5,11-15,11-15,3,60-120,3,many_vehicles,area_front_road,15,no,4,2,4,4,5,,,
+A-DEMO-0094,A,TRUE,2026-01-15,M6,other,other,3-5,lt10,not_applicable,,07:00,17:00,0,1-5,0,,,2,many_vehicles|double_parking|events_roadworks,area_gate,15,maybe,3,3,4,5,4,,,
+A-DEMO-0095,A,TRUE,2026-01-16,M6,walk,walk,lt1,lt10,not_applicable,,before,16:45,0,6-10,0,,,3,many_vehicles|double_parking|pickup_crowd,area_front_road,no,no,5,2,3,5,2,,,
+A-DEMO-0096,A,TRUE,2026-01-12,M1,other,public_transit,1-3,10-20,not_applicable,,07:45,16:45,6-10,6-10,0,,,2,many_vehicles|slow_dropoff|events_roadworks,area_front_road,15,maybe,4,4,3,5,4,,,
+A-DEMO-0097,A,TRUE,2026-01-13,M4,private_van,private_van,5-10,20-30,side_street,,07:00,16:30,6-10,6-10,6-10,4,30-60,2,double_parking|pickup_crowd|weather,area_front_road,no,no,4,2,5,5,3,,,
+A-DEMO-0098,A,TRUE,2026-01-14,M1,parent_motorcycle,parent_motorcycle,1-3,10-20,side_street,,before,before,1-5,6-10,6-10,1,60-120,2,many_vehicles|double_parking|slow_dropoff,area_front_road,no,maybe,2,2,4,4,4,,,
+A-DEMO-0099,A,TRUE,2026-01-15,M6,public_transit,public_transit,gt10,30-45,not_applicable,,07:45,after,6-10,1-5,0,,,3,double_parking,area_front_road,15,maybe,3,3,5,2,4,,,
+A-DEMO-0100,A,TRUE,2026-01-16,M1,parent_motorcycle,parent_motorcycle,5-10,20-30,at_gate,,07:45,16:45,6-10,11-15,11-15,1,60-120,2,many_vehicles|double_parking|pickup_crowd,area_front_road,no,yes,2,1,3,4,4,,,
+A-DEMO-0101,A,TRUE,2026-01-12,M5,walk,walk,1-3,20-30,not_applicable,,07:15,17:15,6-10,0,0,,,3,many_vehicles|double_parking|slow_dropoff|narrow_road,area_gate,30,yes,4,2,3,4,2,,,
+A-DEMO-0102,A,TRUE,2026-01-13,M3,motorcycle_self,motorcycle_self,1-3,10-20,not_applicable,,07:15,16:45,6-10,11-15,0,,,3,many_vehicles|double_parking|pickup_crowd|junction_signal|weather,area_gate,no,yes,3,3,2,5,2,,,
+A-DEMO-0103,A,TRUE,2026-01-14,M4,public_transit,public_transit,3-5,10-20,not_applicable,,07:00,17:00,0,11-15,0,,,3,many_vehicles|slow_dropoff|junction_signal,area_front_road,30,yes,4,4,3,3,3,,,
+A-DEMO-0104,A,TRUE,2026-01-15,M2,parent_motorcycle,parent_motorcycle,5-10,30-45,side_street,,07:15,17:00,6-10,6-10,6-10,1,60-120,3,many_vehicles|weather,area_front_road,30,no,3,3,3,4,5,,,
+A-DEMO-0105,A,TRUE,2026-01-16,M5,bicycle,bicycle,lt1,10-20,not_applicable,,07:30,17:15,11-15,0,0,,,3,many_vehicles|double_parking,area_gate,15,no,3,2,5,2,3,,,
+A-DEMO-0106,A,TRUE,2026-01-12,M4,motorcycle_self,motorcycle_self,1-3,10-20,not_applicable,,07:45,17:15,11-15,1-5,0,,,3,double_parking|slow_dropoff|pickup_crowd|junction_signal,area_gate,15,maybe,3,2,5,4,5,,,
+A-DEMO-0107,A,TRUE,2026-01-13,M2,private_van,private_van,1-3,lt10,side_street,,07:00,17:15,1-5,6-10,6-10,5,60-120,3,many_vehicles|double_parking|slow_dropoff|narrow_road|junction_signal,area_dropoff,no,no,3,3,5,4,1,,,
+A-DEMO-0108,A,TRUE,2026-01-14,M6,parent_motorcycle,public_transit,3-5,20-30,at_gate,,07:45,16:45,6-10,11-15,11-15,2,60-120,4,many_vehicles|double_parking|slow_dropoff,area_junction,15,no,5,1,3,4,3,,,
+A-DEMO-0109,A,TRUE,2026-01-15,M4,taxi_app,taxi_app,3-5,20-30,at_gate,,07:00,17:15,1-5,1-5,0,1,60-120,2,many_vehicles|pickup_crowd|weather|events_roadworks,area_dropoff,30,no,4,2,4,4,4,,,
+A-DEMO-0110,A,TRUE,2026-01-16,M5,public_transit,public_transit,lt1,lt10,not_applicable,,07:45,17:00,6-10,1-5,0,,,3,many_vehicles|double_parking|slow_dropoff|junction_signal,area_gate,no,maybe,3,2,2,3,5,,,
+A-DEMO-0111,A,TRUE,2026-01-12,M2,parent_car,parent_car,3-5,20-30,at_gate,,07:45,17:15,11-15,6-10,6-10,1,30-60,4,many_vehicles|double_parking|slow_dropoff,area_gate,no,maybe,3,4,4,3,3,,,
+A-DEMO-0112,A,TRUE,2026-01-13,M2,walk,walk,lt1,lt10,not_applicable,,07:15,16:45,6-10,11-15,0,,,2,double_parking|narrow_road,area_front_road,45,no,4,4,3,4,2,,,
+A-DEMO-0113,A,TRUE,2026-01-14,M5,parent_motorcycle,parent_car,1-3,10-20,at_gate,,07:30,17:00,16-20,11-15,11-15,1,60-120,3,many_vehicles,area_front_road,15,no,4,4,3,4,3,,,
+A-DEMO-0114,A,TRUE,2026-01-15,M1,parent_motorcycle,parent_motorcycle,3-5,20-30,at_gate,,before,17:00,1-5,1-5,11-15,1,60-120,3,many_vehicles|double_parking|narrow_road|pickup_crowd|weather,area_gate,no,yes,3,2,4,4,2,,,
+A-DEMO-0115,A,TRUE,2026-01-16,M5,parent_car,parent_car,1-3,10-20,at_gate,,07:45,17:15,11-15,0,1-5,1,60-120,4,many_vehicles,area_gate,45,maybe,4,3,5,2,3,,,
+A-DEMO-0116,A,TRUE,2026-01-12,M5,bicycle,bicycle,1-3,20-30,not_applicable,,07:30,17:15,6-10,1-5,0,,,4,many_vehicles|narrow_road|junction_signal,area_front_road,30,no,3,2,4,5,3,,,
+A-DEMO-0117,A,TRUE,2026-01-13,M5,parent_car,parent_car,gt10,30-45,inside_school,,07:45,after,6-10,6-10,6-10,4,60-120,3,many_vehicles|pickup_crowd,area_unsure,30,no,2,3,4,4,4,,,
+A-DEMO-0118,A,TRUE,2026-01-14,M2,parent_motorcycle,parent_motorcycle,1-3,10-20,side_street,,07:00,17:00,6-10,6-10,6-10,2,60-120,3,double_parking|narrow_road,area_front_road,no,no,4,3,3,4,3,,,
+A-DEMO-0119,A,TRUE,2026-01-15,M4,private_van,private_van,3-5,20-30,at_gate,,07:45,before,6-10,6-10,11-15,5,60-120,3,narrow_road|junction_signal,area_gate,no,maybe,3,2,5,4,2,,,
+A-DEMO-0120,A,TRUE,2026-01-16,M5,walk,walk,1-3,10-20,not_applicable,,07:00,16:45,1-5,1-5,0,,,2,many_vehicles|double_parking|narrow_road|weather,area_dropoff,15,yes,4,2,4,5,4,,,
+A-DEMO-0121,A,TRUE,2026-01-12,M2,parent_car,parent_car,3-5,20-30,far_walk,,after,17:15,6-10,1-5,6-10,3,60-120,2,many_vehicles|slow_dropoff|narrow_road,area_dropoff,no,maybe,3,3,4,3,3,,,
+A-DEMO-0122,A,TRUE,2026-01-13,M6,parent_motorcycle,parent_motorcycle,5-10,gt45,inside_school,,07:30,16:45,11-15,16-20,11-15,2,60-120,2,many_vehicles|double_parking,area_front_road,15,no,2,3,4,4,4,,,
+A-DEMO-0123,A,TRUE,2026-01-14,M5,taxi_app,taxi_app,5-10,20-30,inside_school,,07:30,after,16-20,6-10,16-20,2,60-120,3,double_parking|junction_signal,area_gate,15,no,4,2,4,5,4,,,
+A-DEMO-0124,A,TRUE,2026-01-15,M3,parent_car,parent_car,5-10,20-30,inside_school,,07:45,16:45,6-10,16-20,11-15,4,30-60,3,many_vehicles,area_front_road,15,yes,3,4,3,4,2,,,
+A-DEMO-0125,A,TRUE,2026-01-16,M6,parent_car,parent_car,3-5,30-45,far_walk,,07:30,16:45,11-15,16-20,11-15,1,60-120,3,double_parking|narrow_road|pickup_crowd|junction_signal,area_gate,30,maybe,3,2,5,4,3,,,
+A-DEMO-0126,A,TRUE,2026-01-12,M1,parent_motorcycle,parent_car,3-5,lt10,inside_school,,07:00,16:45,6-10,16-20,16-20,1,30-60,2,slow_dropoff,area_front_road,15,no,2,2,4,3,1,,,
+A-DEMO-0127,A,TRUE,2026-01-13,M5,other,other,5-10,30-45,not_applicable,,07:30,16:30,11-15,6-10,0,,,4,many_vehicles|double_parking|narrow_road|junction_signal|weather,area_dropoff,no,no,3,3,3,4,5,,,
+A-DEMO-0128,A,TRUE,2026-01-14,M4,parent_car,parent_car,3-5,20-30,at_gate,,before,16:45,1-5,6-10,11-15,1,lt30,3,pickup_crowd,area_gate,no,no,4,2,3,4,2,,,
+A-DEMO-0129,A,TRUE,2026-01-15,M4,parent_car,parent_car,lt1,10-20,side_street,,07:00,17:15,6-10,1-5,11-15,1,30-60,3,many_vehicles|double_parking|narrow_road,area_front_road,30,maybe,2,3,3,5,3,,,
+A-DEMO-0130,A,TRUE,2026-01-16,M5,parent_car,parent_car,5-10,gt45,inside_school,,07:15,17:15,6-10,1-5,6-10,2,60-120,3,many_vehicles|junction_signal,area_dropoff,15,no,4,5,3,4,2,,,
+A-DEMO-0131,A,TRUE,2026-01-12,M3,walk,walk,lt1,10-20,not_applicable,,07:30,17:00,11-15,6-10,0,,,4,double_parking|slow_dropoff|narrow_road,area_front_road,no,no,3,2,4,4,3,,,
+A-DEMO-0132,A,TRUE,2026-01-13,M4,songthaew,songthaew,1-3,10-20,at_gate,,07:00,16:45,11-15,11-15,16-20,3,30-60,1,many_vehicles|narrow_road|junction_signal,area_gate,no,maybe,3,5,3,3,2,,,
+A-DEMO-0133,A,TRUE,2026-01-14,M2,public_transit,public_transit,1-3,20-30,not_applicable,,07:30,17:00,11-15,6-10,0,,,3,many_vehicles|junction_signal|weather,area_front_road,30,no,2,3,3,5,2,,,
+A-DEMO-0134,A,TRUE,2026-01-15,M4,parent_motorcycle,parent_motorcycle,5-10,30-45,at_gate,,07:30,16:30,11-15,6-10,16-20,1,60-120,3,many_vehicles|double_parking|slow_dropoff|junction_signal,area_front_road,no,maybe,4,3,3,4,4,,,
+A-DEMO-0135,A,TRUE,2026-01-16,M3,public_transit,public_transit,3-5,20-30,not_applicable,,07:00,16:45,0,6-10,0,,,3,many_vehicles|slow_dropoff|junction_signal,area_front_road,no,no,4,3,4,4,3,,,
+A-DEMO-0136,A,TRUE,2026-01-12,M6,parent_car,parent_car,gt10,30-45,at_gate,,07:45,17:15,6-10,6-10,6-10,3,60-120,4,many_vehicles|double_parking|slow_dropoff,area_front_road,30,maybe,3,3,4,4,4,,,
+A-DEMO-0137,A,TRUE,2026-01-13,M2,parent_car,parent_car,3-5,30-45,at_gate,,07:30,17:15,11-15,1-5,6-10,1,60-120,5,many_vehicles|narrow_road|pickup_crowd,area_junction,30,maybe,3,2,3,4,4,,,
+A-DEMO-0138,A,TRUE,2026-01-14,M4,parent_car,parent_car,3-5,20-30,side_street,,07:15,17:00,6-10,6-10,16-20,2,60-120,3,many_vehicles|slow_dropoff|pickup_crowd|junction_signal,area_dropoff,15,maybe,2,3,4,4,3,,,
+A-DEMO-0139,A,TRUE,2026-01-15,M3,walk,walk,lt1,10-20,not_applicable,,07:15,17:00,6-10,6-10,0,,,3,many_vehicles|junction_signal,area_gate,15,maybe,4,3,4,3,3,,,
+A-DEMO-0140,A,TRUE,2026-01-16,M2,parent_motorcycle,parent_motorcycle,1-3,20-30,at_gate,,07:15,16:45,6-10,16-20,11-15,1,60-120,3,,area_dropoff,no,maybe,3,3,5,4,3,,,
+A-DEMO-0141,A,TRUE,2026-01-12,M5,parent_motorcycle,parent_motorcycle,3-5,30-45,at_gate,,07:00,16:45,1-5,11-15,16-20,1,lt30,1,many_vehicles|narrow_road,area_dropoff,45,maybe,3,3,5,4,4,,,
+A-DEMO-0142,A,TRUE,2026-01-13,M6,parent_car,parent_motorcycle,gt10,gt45,inside_school,,07:30,16:45,11-15,16-20,11-15,2,120-300,5,pickup_crowd,area_gate,no,no,4,2,4,5,3,,,
+A-DEMO-0143,A,TRUE,2026-01-14,M2,private_van,private_van,3-5,10-20,at_gate,,07:45,16:45,11-15,6-10,16-20,4,60-120,4,many_vehicles|slow_dropoff|pickup_crowd|weather,area_front_road,15,maybe,4,2,3,3,4,,,
+A-DEMO-0144,A,TRUE,2026-01-15,M2,parent_motorcycle,parent_motorcycle,3-5,10-20,at_gate,,before,17:15,1-5,6-10,6-10,1,60-120,2,many_vehicles|slow_dropoff|narrow_road,area_front_road,15,maybe,2,2,3,2,3,,,
+A-DEMO-0145,A,TRUE,2026-01-16,M5,parent_car,parent_car,lt1,20-30,at_gate,,07:30,after,11-15,1-5,1-5,1,60-120,5,many_vehicles|double_parking|pickup_crowd|weather,area_junction,no,maybe,4,1,3,3,4,,,
+A-DEMO-0146,A,TRUE,2026-01-12,M1,bicycle,bicycle,1-3,lt10,not_applicable,,before,17:00,0,11-15,0,,,2,many_vehicles|double_parking|narrow_road,area_unsure,no,maybe,4,3,3,5,4,,,
+A-DEMO-0147,A,TRUE,2026-01-13,M6,public_transit,public_transit,5-10,20-30,not_applicable,,before,17:00,6-10,6-10,0,,,2,many_vehicles|slow_dropoff,area_front_road,30,no,2,3,3,3,3,,,
+A-DEMO-0148,A,TRUE,2026-01-14,M5,parent_motorcycle,parent_car,3-5,20-30,at_gate,,07:45,17:00,11-15,6-10,11-15,1,60-120,4,many_vehicles|slow_dropoff,area_gate,15,maybe,5,3,3,4,3,,,
+A-DEMO-0149,A,TRUE,2026-01-15,M2,parent_car,parent_car,1-3,10-20,side_street,,07:30,16:30,16-20,11-15,11-15,3,60-120,4,many_vehicles|double_parking,area_front_road,no,maybe,3,2,3,4,3,,,
+A-DEMO-0150,A,TRUE,2026-01-16,M4,parent_car,parent_car,3-5,20-30,at_gate,,07:15,17:00,11-15,1-5,6-10,2,60-120,2,many_vehicles|double_parking|slow_dropoff,area_dropoff,no,maybe,4,2,2,4,3,,,
+A-DEMO-0151,A,TRUE,2026-01-12,M4,parent_car,parent_car,1-3,10-20,inside_school,,07:15,before,11-15,6-10,11-15,3,120-300,3,double_parking|narrow_road,area_dropoff,30,yes,5,3,4,5,3,,,
+A-DEMO-0152,A,TRUE,2026-01-13,M2,parent_car,parent_car,lt1,10-20,inside_school,,07:30,17:00,16-20,6-10,6-10,1,60-120,4,narrow_road|junction_signal|events_roadworks,area_front_road,no,maybe,3,2,4,4,5,,,
+A-DEMO-0153,A,TRUE,2026-01-14,M5,private_van,private_van,3-5,30-45,at_gate,,07:30,17:00,16-20,1-5,11-15,3,60-120,3,many_vehicles|double_parking|narrow_road,area_junction,30,maybe,3,2,4,3,2,,,
+A-DEMO-0154,A,TRUE,2026-01-15,M2,parent_motorcycle,parent_motorcycle,5-10,30-45,at_gate,,07:45,17:00,6-10,6-10,6-10,1,60-120,2,many_vehicles|double_parking|slow_dropoff,area_gate,30,maybe,5,3,3,3,3,,,
+A-DEMO-0155,A,TRUE,2026-01-16,M1,other,other,lt1,10-20,not_applicable,,07:00,16:45,1-5,6-10,0,,,2,many_vehicles|slow_dropoff|pickup_crowd,area_dropoff,15,yes,3,1,5,4,3,,,
+A-DEMO-0156,A,TRUE,2026-01-12,M4,parent_motorcycle,parent_motorcycle,5-10,20-30,inside_school,,before,17:00,1-5,11-15,11-15,1,30-60,2,many_vehicles|junction_signal,area_gate,no,no,4,2,5,2,4,,,
+A-DEMO-0157,A,TRUE,2026-01-13,M1,parent_motorcycle,public_transit,5-10,30-45,at_gate,,07:00,17:15,1-5,6-10,6-10,1,60-120,1,many_vehicles|double_parking,area_gate,15,yes,4,2,4,3,4,,,
+A-DEMO-0158,A,TRUE,2026-01-14,M3,public_transit,parent_car,1-3,10-20,not_applicable,,07:15,16:30,6-10,11-15,0,,,3,many_vehicles|double_parking|weather,area_front_road,15,yes,4,3,5,4,5,,,
+A-DEMO-0159,A,TRUE,2026-01-15,M3,public_transit,public_transit,3-5,20-30,not_applicable,,07:45,16:30,6-10,6-10,0,,,3,slow_dropoff|events_roadworks,area_unsure,15,no,5,2,3,3,4,,,
+A-DEMO-0160,A,TRUE,2026-01-16,M6,parent_motorcycle,parent_motorcycle,5-10,gt45,at_gate,,after,16:30,1-5,11-15,11-15,1,60-120,2,,area_gate,45,no,2,2,4,3,3,,,
+A-DEMO-0161,A,TRUE,2026-01-12,M3,parent_car,parent_car,3-5,20-30,side_street,,before,after,6-10,6-10,1-5,1,60-120,2,many_vehicles|pickup_crowd|junction_signal,area_gate,no,no,4,2,4,5,2,,,
+A-DEMO-0162,A,TRUE,2026-01-13,M3,walk,walk,lt1,lt10,not_applicable,,after,before,0,0,0,,,2,slow_dropoff,area_dropoff,no,yes,4,4,5,3,2,,,
+A-DEMO-0163,A,TRUE,2026-01-14,M4,parent_motorcycle,parent_motorcycle,lt1,10-20,side_street,,07:30,16:30,11-15,6-10,6-10,1,30-60,4,many_vehicles|double_parking|slow_dropoff,area_dropoff,no,maybe,4,3,3,4,4,,,
+A-DEMO-0164,A,TRUE,2026-01-15,M1,parent_car,parent_car,5-10,20-30,far_walk,,before,16:30,6-10,6-10,6-10,1,60-120,2,many_vehicles|double_parking|pickup_crowd,area_front_road,no,no,3,3,5,3,3,,,
+A-DEMO-0165,A,TRUE,2026-01-16,M1,other,other,3-5,10-20,not_applicable,,after,17:15,0,0,0,,,3,many_vehicles|narrow_road,area_front_road,no,no,4,4,5,3,2,,,
+A-DEMO-0166,A,TRUE,2026-01-12,M5,parent_motorcycle,parent_motorcycle,gt10,30-45,far_walk,,07:15,after,6-10,1-5,6-10,2,60-120,3,many_vehicles|double_parking|slow_dropoff,area_dropoff,30,yes,3,3,4,4,5,,,
+A-DEMO-0167,A,TRUE,2026-01-13,M5,walk,walk,lt1,lt10,not_applicable,,07:45,before,6-10,0,0,,,3,many_vehicles|slow_dropoff|junction_signal|weather,area_dropoff,15,maybe,2,4,2,5,3,,,
+A-DEMO-0168,A,TRUE,2026-01-14,M3,public_transit,public_transit,3-5,20-30,not_applicable,,07:15,before,11-15,6-10,0,,,3,double_parking|slow_dropoff|pickup_crowd|junction_signal,area_front_road,no,no,3,2,2,5,3,,,
+A-DEMO-0169,A,TRUE,2026-01-15,M5,songthaew,songthaew,1-3,10-20,inside_school,,07:30,17:00,11-15,11-15,1-5,5,60-120,4,many_vehicles|double_parking|narrow_road|pickup_crowd|junction_signal,area_front_road,45,maybe,3,2,4,5,4,,,
+A-DEMO-0170,A,TRUE,2026-01-16,M5,bicycle,parent_motorcycle,1-3,10-20,not_applicable,,07:15,16:30,6-10,6-10,0,,,4,many_vehicles|events_roadworks,area_gate,30,maybe,4,1,5,4,4,,,
+A-DEMO-0171,A,TRUE,2026-01-12,M5,parent_car,parent_car,gt10,gt45,side_street,,07:30,16:30,11-15,1-5,11-15,1,60-120,3,many_vehicles|double_parking|pickup_crowd,area_gate,no,no,3,3,4,4,4,,,
+A-DEMO-0172,A,TRUE,2026-01-13,M6,other,other,1-3,10-20,not_applicable,,07:45,16:45,1-5,1-5,0,,,3,many_vehicles|double_parking|slow_dropoff|junction_signal,area_gate,30,maybe,2,2,3,3,3,,,
+A-DEMO-0173,A,TRUE,2026-01-14,M3,private_van,private_van,5-10,20-30,side_street,,before,16:30,1-5,6-10,11-15,4,30-60,1,double_parking|pickup_crowd|weather,area_front_road,no,no,3,2,4,4,3,,,
+A-DEMO-0174,A,TRUE,2026-01-15,M4,parent_car,parent_motorcycle,3-5,20-30,at_gate,,07:30,16:30,11-15,11-15,6-10,1,60-120,4,many_vehicles|double_parking|slow_dropoff|narrow_road,area_front_road,no,no,3,2,5,3,5,,,
+A-DEMO-0175,A,TRUE,2026-01-16,M2,parent_motorcycle,parent_motorcycle,1-3,10-20,at_gate,,07:15,16:30,6-10,6-10,11-15,2,30-60,3,many_vehicles|pickup_crowd|junction_signal|events_roadworks,area_gate,45,maybe,4,2,4,3,2,,,
+A-DEMO-0176,A,TRUE,2026-01-12,M3,motorcycle_self,motorcycle_self,gt10,30-45,not_applicable,,07:15,16:30,1-5,11-15,0,,,3,many_vehicles|pickup_crowd,area_junction,no,maybe,2,5,4,3,3,,,
+A-DEMO-0177,A,TRUE,2026-01-13,M5,parent_car,parent_car,1-3,20-30,at_gate,,07:30,16:45,16-20,16-20,11-15,2,60-120,5,many_vehicles|double_parking|slow_dropoff|events_roadworks,area_gate,30,maybe,4,2,4,4,2,,,
+A-DEMO-0178,A,TRUE,2026-01-14,M5,parent_car,parent_car,3-5,10-20,at_gate,,07:00,17:00,1-5,11-15,6-10,1,30-60,3,many_vehicles|slow_dropoff,area_dropoff,no,maybe,3,4,2,4,3,,,
+A-DEMO-0179,A,TRUE,2026-01-15,M1,other,other,lt1,lt10,not_applicable,,after,16:30,0,1-5,0,,,3,many_vehicles|double_parking|narrow_road|pickup_crowd,area_front_road,no,yes,4,2,4,4,2,,,
+A-DEMO-0180,A,TRUE,2026-01-16,M6,parent_car,parent_car,1-3,20-30,far_walk,,07:30,17:00,11-15,6-10,6-10,2,60-120,3,many_vehicles|narrow_road|pickup_crowd|junction_signal,area_dropoff,30,no,2,3,4,4,2,,,
+A-DEMO-0181,A,TRUE,2026-01-12,M1,parent_motorcycle,parent_motorcycle,lt1,10-20,at_gate,,07:15,16:45,6-10,11-15,11-15,1,60-120,3,slow_dropoff|pickup_crowd|junction_signal,area_dropoff,15,yes,2,4,5,4,2,,,
+A-DEMO-0182,A,TRUE,2026-01-13,M3,songthaew,parent_motorcycle,3-5,20-30,at_gate,,07:15,17:00,6-10,6-10,6-10,5,60-120,3,slow_dropoff,area_gate,45,maybe,2,4,4,4,1,,,
+A-DEMO-0183,A,TRUE,2026-01-14,M2,public_transit,public_transit,1-3,lt10,not_applicable,,before,after,0,6-10,0,,,2,many_vehicles|double_parking|narrow_road|pickup_crowd|junction_signal,area_dropoff,45,no,3,1,4,5,4,,,
+A-DEMO-0184,A,TRUE,2026-01-15,M6,public_transit,public_transit,5-10,20-30,not_applicable,,before,17:00,0,6-10,0,,,2,many_vehicles|double_parking,area_front_road,30,maybe,3,3,3,4,3,,,
+A-DEMO-0185,A,TRUE,2026-01-16,M4,parent_car,parent_car,3-5,30-45,inside_school,,07:30,17:15,11-15,6-10,6-10,1,60-120,4,many_vehicles|narrow_road,area_dropoff,no,yes,2,2,5,4,2,,,
+A-DEMO-0186,A,TRUE,2026-01-12,M1,parent_motorcycle,parent_motorcycle,1-3,20-30,at_gate,,07:30,17:00,16-20,6-10,6-10,1,60-120,3,many_vehicles|slow_dropoff,area_gate,no,no,3,4,3,5,3,,,
+A-DEMO-0187,A,TRUE,2026-01-13,M6,parent_motorcycle,other,1-3,20-30,inside_school,,07:15,16:45,11-15,6-10,6-10,1,30-60,2,many_vehicles|pickup_crowd|junction_signal,area_front_road,15,no,3,3,3,3,4,,,
+A-DEMO-0188,A,TRUE,2026-01-14,M5,parent_car,parent_car,3-5,20-30,inside_school,,07:30,before,11-15,6-10,1-5,2,60-120,3,many_vehicles|pickup_crowd|junction_signal,area_front_road,no,no,2,1,4,4,4,,,
+A-DEMO-0189,A,TRUE,2026-01-15,M5,songthaew,songthaew,lt1,20-30,inside_school,,07:30,17:15,11-15,1-5,1-5,5,60-120,4,many_vehicles|pickup_crowd|junction_signal,area_dropoff,45,maybe,3,3,4,2,3,,,
+A-DEMO-0190,A,TRUE,2026-01-16,M1,other,other,1-3,lt10,not_applicable,,after,17:15,6-10,0,0,,,3,many_vehicles|narrow_road,area_front_road,no,maybe,4,3,4,4,4,,,
+A-DEMO-0191,A,TRUE,2026-01-12,M6,parent_car,parent_car,lt1,lt10,inside_school,,07:00,16:45,1-5,6-10,11-15,1,60-120,1,many_vehicles|double_parking|pickup_crowd|junction_signal|events_roadworks,area_front_road,15,maybe,3,3,5,3,3,,,
+A-DEMO-0192,A,TRUE,2026-01-13,M4,parent_car,parent_car,1-3,10-20,side_street,,before,17:15,11-15,6-10,1-5,2,60-120,2,slow_dropoff|pickup_crowd,area_dropoff,15,no,2,3,3,3,3,,,
+A-DEMO-0193,A,TRUE,2026-01-14,M1,public_transit,public_transit,1-3,20-30,not_applicable,,07:30,17:15,11-15,1-5,0,,,4,many_vehicles,area_front_road,30,maybe,3,4,4,4,2,,,
+A-DEMO-0194,A,TRUE,2026-01-15,M4,motorcycle_self,motorcycle_self,5-10,20-30,not_applicable,,07:00,17:00,0,6-10,0,,,2,many_vehicles|slow_dropoff|pickup_crowd,area_gate,30,maybe,5,2,4,4,3,,,
+A-DEMO-0195,A,TRUE,2026-01-16,M5,motorcycle_self,motorcycle_self,5-10,30-45,not_applicable,,after,before,0,1-5,0,,,1,many_vehicles|double_parking|slow_dropoff,area_dropoff,30,no,4,3,3,4,2,,,
+A-DEMO-0196,A,TRUE,2026-01-12,M6,private_van,private_van,3-5,20-30,at_gate,,before,16:45,6-10,11-15,11-15,5,30-60,2,slow_dropoff|narrow_road|junction_signal,area_dropoff,no,no,4,2,4,5,3,,,
+A-DEMO-0197,A,TRUE,2026-01-13,M5,parent_car,parent_car,1-3,10-20,at_gate,,07:00,16:45,11-15,6-10,11-15,4,60-120,1,narrow_road|pickup_crowd|weather,area_front_road,45,no,2,2,4,4,4,,,
+A-DEMO-0198,A,TRUE,2026-01-14,M6,other,other,3-5,30-45,not_applicable,,07:45,17:15,1-5,6-10,0,,,3,many_vehicles,area_gate,no,no,3,3,4,3,2,,,
+A-DEMO-0199,A,TRUE,2026-01-15,M4,bicycle,bicycle,lt1,lt10,not_applicable,,before,16:30,6-10,6-10,0,,,3,many_vehicles,area_front_road,no,yes,4,4,3,4,4,,,
+A-DEMO-0200,A,TRUE,2026-01-16,M6,parent_car,parent_car,5-10,30-45,at_gate,,07:00,16:45,6-10,11-15,11-15,1,60-120,3,many_vehicles|double_parking,area_gate,30,yes,2,3,3,3,4,,,
+A-DEMO-0201,A,TRUE,2026-01-12,M6,private_van,private_van,lt1,lt10,inside_school,,07:00,16:45,6-10,6-10,11-15,4,60-120,3,slow_dropoff,area_front_road,15,maybe,3,4,3,4,3,,,
+A-DEMO-0202,A,TRUE,2026-01-13,M4,parent_motorcycle,parent_motorcycle,5-10,30-45,far_walk,,07:45,16:45,16-20,11-15,16-20,2,60-120,3,many_vehicles,area_gate,no,yes,5,4,3,4,4,,,
+A-DEMO-0203,A,TRUE,2026-01-14,M3,parent_motorcycle,public_transit,5-10,gt45,at_gate,,07:30,16:45,11-15,6-10,11-15,1,60-120,4,many_vehicles|double_parking|slow_dropoff|narrow_road|pickup_crowd,area_gate,30,no,4,2,3,2,2,,,
+A-DEMO-0204,A,TRUE,2026-01-15,M4,other,other,5-10,30-45,not_applicable,,07:15,after,6-10,1-5,0,,,3,many_vehicles|junction_signal,area_front_road,no,maybe,2,2,3,5,2,,,
+A-DEMO-0205,A,TRUE,2026-01-16,M3,motorcycle_self,motorcycle_self,5-10,30-45,not_applicable,,07:30,17:00,16-20,1-5,0,,,4,many_vehicles|junction_signal,area_gate,no,maybe,2,2,4,3,2,,,
+A-DEMO-0206,A,TRUE,2026-01-12,M1,public_transit,public_transit,1-3,10-20,not_applicable,,07:15,16:45,6-10,6-10,0,,,3,many_vehicles|weather,area_front_road,no,no,5,3,5,3,4,,,
+A-DEMO-0207,A,TRUE,2026-01-13,M3,songthaew,songthaew,3-5,30-45,inside_school,,07:15,17:00,6-10,11-15,6-10,4,120-300,2,many_vehicles|slow_dropoff|pickup_crowd,area_front_road,30,no,4,3,4,4,4,,,
+A-DEMO-0208,A,TRUE,2026-01-14,M2,taxi_app,taxi_app,3-5,30-45,at_gate,,07:30,17:00,11-15,11-15,11-15,2,60-120,4,,area_front_road,15,maybe,3,3,4,3,1,,,
+A-DEMO-0209,A,TRUE,2026-01-15,M1,private_van,private_van,3-5,20-30,at_gate,,after,16:45,6-10,6-10,11-15,4,30-60,2,many_vehicles,area_front_road,30,maybe,5,3,4,5,2,,,
+A-DEMO-0210,A,TRUE,2026-01-16,M4,parent_motorcycle,parent_motorcycle,3-5,20-30,at_gate,,07:30,16:45,11-15,11-15,6-10,2,60-120,4,many_vehicles|double_parking|slow_dropoff|events_roadworks,area_gate,30,maybe,3,3,4,3,4,,,
+A-DEMO-0211,A,TRUE,2026-01-12,M2,parent_car,parent_car,gt10,gt45,inside_school,,07:30,16:30,11-15,6-10,11-15,1,60-120,4,many_vehicles|slow_dropoff|narrow_road,area_dropoff,30,no,4,4,4,4,3,,,
+A-DEMO-0212,A,TRUE,2026-01-13,M2,parent_car,parent_car,3-5,20-30,at_gate,,07:15,17:15,6-10,1-5,6-10,1,60-120,4,double_parking|slow_dropoff|pickup_crowd,area_front_road,no,no,3,3,5,5,3,,,
+A-DEMO-0213,A,TRUE,2026-01-14,M6,motorcycle_self,motorcycle_self,5-10,20-30,not_applicable,,before,16:45,6-10,6-10,0,,,1,many_vehicles|double_parking|slow_dropoff|junction_signal,area_dropoff,30,no,2,4,4,5,1,,,
+A-DEMO-0214,A,TRUE,2026-01-15,M2,motorcycle_self,motorcycle_self,5-10,30-45,not_applicable,,07:00,16:30,0,6-10,0,,,2,many_vehicles|slow_dropoff,area_gate,15,maybe,3,2,3,5,4,,,
+A-DEMO-0215,A,TRUE,2026-01-16,M3,parent_car,parent_car,1-3,10-20,inside_school,,07:30,17:00,21-30,6-10,11-15,3,60-120,5,pickup_crowd,area_junction,30,maybe,4,3,2,4,4,,,
+A-DEMO-0216,A,TRUE,2026-01-12,M1,parent_car,parent_car,gt10,gt45,inside_school,,07:30,16:30,6-10,6-10,6-10,3,60-120,5,weather,area_gate,15,no,2,3,3,2,2,,,
+A-DEMO-0217,A,TRUE,2026-01-13,M2,parent_motorcycle,parent_motorcycle,lt1,lt10,far_walk,,07:30,16:45,11-15,11-15,16-20,2,30-60,3,many_vehicles|double_parking,area_dropoff,30,maybe,2,5,4,5,4,,,
+A-DEMO-0218,A,TRUE,2026-01-14,M4,motorcycle_self,motorcycle_self,3-5,10-20,not_applicable,,after,17:15,1-5,1-5,0,,,2,many_vehicles|slow_dropoff|narrow_road,area_dropoff,no,no,3,3,5,3,4,,,
+A-DEMO-0219,A,TRUE,2026-01-15,M5,public_transit,walk,5-10,20-30,not_applicable,,07:00,17:00,1-5,6-10,0,,,2,many_vehicles,area_front_road,no,maybe,3,3,3,2,3,,,
+A-DEMO-0220,A,TRUE,2026-01-16,M5,parent_motorcycle,parent_motorcycle,3-5,10-20,inside_school,,after,16:45,11-15,11-15,11-15,2,120-300,2,many_vehicles|double_parking,area_gate,30,yes,3,2,3,3,4,,,
+A-DEMO-0221,A,TRUE,2026-01-12,M2,private_van,private_van,1-3,10-20,side_street,,07:45,17:00,11-15,11-15,6-10,4,60-120,3,many_vehicles|double_parking|narrow_road,area_gate,no,yes,3,2,4,4,2,,,
+A-DEMO-0222,A,TRUE,2026-01-13,M2,bicycle,bicycle,1-3,10-20,not_applicable,,07:30,17:00,11-15,6-10,0,,,4,many_vehicles|double_parking|narrow_road,area_gate,no,no,1,3,3,3,3,,,
+A-DEMO-0223,A,TRUE,2026-01-14,M5,parent_motorcycle,parent_motorcycle,3-5,20-30,at_gate,,after,16:30,6-10,1-5,11-15,1,60-120,3,many_vehicles|double_parking|slow_dropoff|narrow_road|pickup_crowd,area_front_road,no,maybe,2,1,3,3,3,,,
+A-DEMO-0224,A,TRUE,2026-01-15,M4,parent_car,parent_car,gt10,30-45,at_gate,,after,16:30,1-5,11-15,6-10,2,60-120,3,many_vehicles|slow_dropoff|pickup_crowd|junction_signal,area_gate,30,yes,3,4,5,3,4,,,
+A-DEMO-0225,A,TRUE,2026-01-16,M5,walk,walk,lt1,lt10,not_applicable,,07:15,16:30,6-10,1-5,0,,,2,many_vehicles|double_parking|pickup_crowd,area_front_road,no,no,3,3,5,3,3,,,
+A-DEMO-0226,A,TRUE,2026-01-12,M6,parent_car,parent_car,1-3,20-30,side_street,,07:30,16:45,11-15,11-15,6-10,2,60-120,3,many_vehicles|slow_dropoff|narrow_road|events_roadworks,area_front_road,no,no,4,2,4,4,3,,,
+A-DEMO-0227,A,TRUE,2026-01-13,M6,songthaew,songthaew,lt1,10-20,at_gate,,07:30,16:45,11-15,6-10,11-15,5,60-120,3,many_vehicles|slow_dropoff|narrow_road,area_gate,no,maybe,2,3,3,3,2,,,
+A-DEMO-0228,A,TRUE,2026-01-14,M5,bicycle,bicycle,lt1,lt10,not_applicable,,before,16:45,1-5,11-15,0,,,2,narrow_road|events_roadworks,area_dropoff,15,maybe,5,3,5,5,4,,,
+A-DEMO-0229,A,TRUE,2026-01-15,M4,songthaew,songthaew,lt1,10-20,far_walk,,before,16:30,6-10,16-20,16-20,5,30-60,2,many_vehicles|double_parking,area_front_road,no,maybe,3,3,4,5,4,,,
+A-DEMO-0230,A,TRUE,2026-01-16,M4,walk,walk,1-3,20-30,not_applicable,,07:30,after,1-5,0,0,,,5,many_vehicles|slow_dropoff|narrow_road,area_front_road,no,maybe,2,2,4,4,4,,,
+A-DEMO-0231,A,TRUE,2026-01-12,M3,parent_car,parent_car,1-3,10-20,far_walk,,07:15,16:30,6-10,6-10,11-15,2,lt30,3,many_vehicles|narrow_road|pickup_crowd,area_gate,15,maybe,3,1,2,3,3,,,
+A-DEMO-0232,A,TRUE,2026-01-13,M2,public_transit,public_transit,5-10,gt45,not_applicable,,07:30,17:15,11-15,1-5,0,,,4,pickup_crowd,area_junction,no,no,2,2,5,3,3,,,
+A-DEMO-0233,A,TRUE,2026-01-14,M6,parent_car,parent_car,3-5,20-30,at_gate,,07:45,16:30,6-10,11-15,6-10,2,60-120,3,pickup_crowd|junction_signal,area_dropoff,no,maybe,3,2,2,4,4,,,
+A-DEMO-0234,A,TRUE,2026-01-15,M6,songthaew,songthaew,5-10,20-30,at_gate,,07:15,16:30,11-15,11-15,6-10,5,60-120,3,many_vehicles|double_parking|slow_dropoff,area_gate,45,maybe,3,2,4,4,3,,,
+A-DEMO-0235,A,TRUE,2026-01-16,M3,taxi_app,taxi_app,lt1,10-20,side_street,,before,16:30,6-10,1-5,6-10,3,60-120,2,many_vehicles|double_parking|slow_dropoff,area_dropoff,15,yes,2,4,4,3,2,,,
+A-DEMO-0236,A,TRUE,2026-01-12,M2,parent_car,public_transit,3-5,20-30,at_gate,,07:30,before,16-20,1-5,6-10,3,60-120,4,many_vehicles|double_parking|narrow_road,area_junction,15,no,2,1,4,3,1,,,
+A-DEMO-0237,A,TRUE,2026-01-13,M3,parent_car,parent_car,3-5,20-30,far_walk,,07:30,17:00,16-20,6-10,6-10,1,60-120,4,many_vehicles|narrow_road|pickup_crowd|junction_signal|events_roadworks,area_junction,15,yes,3,2,2,3,3,,,
+A-DEMO-0238,A,TRUE,2026-01-14,M1,motorcycle_self,parent_car,gt10,gt45,not_applicable,,07:15,17:00,6-10,0,0,,,3,many_vehicles|double_parking,area_front_road,no,yes,5,3,3,4,2,,,
+A-DEMO-0239,A,TRUE,2026-01-15,M2,parent_motorcycle,parent_motorcycle,3-5,10-20,inside_school,,before,16:45,1-5,11-15,6-10,1,30-60,2,pickup_crowd|junction_signal|weather,area_gate,45,no,2,3,5,4,3,,,
+A-DEMO-0240,A,TRUE,2026-01-16,M2,other,other,5-10,gt45,not_applicable,,07:30,16:45,6-10,6-10,0,,,4,double_parking,area_gate,30,no,3,2,4,3,3,,,
+B-DEMO-0001,B,TRUE,2026-01-12,M3,parent_car,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0002,B,TRUE,2026-01-12,M2,parent_car,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0003,B,TRUE,2026-01-12,M1,parent_car,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0004,B,TRUE,2026-01-12,M1,parent_car,,,,,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0005,B,TRUE,2026-01-12,M6,parent_motorcycle,,,,,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0006,B,TRUE,2026-01-12,M2,parent_motorcycle,,,,,morning,07:30,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0007,B,TRUE,2026-01-12,M1,parent_car,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0008,B,TRUE,2026-01-12,M1,parent_car,,,,,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0009,B,TRUE,2026-01-12,M4,parent_car,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0010,B,TRUE,2026-01-12,M4,parent_car,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0011,B,TRUE,2026-01-12,M3,parent_car,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0012,B,TRUE,2026-01-12,M4,parent_car,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0013,B,TRUE,2026-01-12,M3,parent_car,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0014,B,TRUE,2026-01-12,M3,parent_car,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0015,B,TRUE,2026-01-12,M2,parent_car,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0016,B,TRUE,2026-01-12,M4,parent_car,,,,,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0017,B,TRUE,2026-01-12,M1,parent_car,,,,,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0018,B,TRUE,2026-01-12,M4,parent_car,,,,,afternoon,,16:45,,11-15,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0019,B,TRUE,2026-01-12,M1,parent_car,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0020,B,TRUE,2026-01-12,M4,parent_car,,,,,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0021,B,TRUE,2026-01-12,M3,parent_car,,,,,afternoon,,17:00,,11-15,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0022,B,TRUE,2026-01-12,M1,parent_motorcycle,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0023,B,TRUE,2026-01-12,M1,parent_car,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0024,B,TRUE,2026-01-12,M2,parent_car,,,,,afternoon,,17:00,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0025,B,TRUE,2026-01-12,M6,parent_car,,,,,afternoon,,16:45,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0026,B,TRUE,2026-01-12,M2,parent_car,,,,,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0027,B,TRUE,2026-01-12,M6,private_van,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0028,B,TRUE,2026-01-12,M2,walk,,,,,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0029,B,TRUE,2026-01-13,M5,parent_car,,,,,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0030,B,TRUE,2026-01-13,M5,parent_car,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0031,B,TRUE,2026-01-13,M4,parent_motorcycle,,,,,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0032,B,TRUE,2026-01-13,M3,parent_car,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0033,B,TRUE,2026-01-13,M5,parent_car,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0034,B,TRUE,2026-01-13,M5,parent_motorcycle,,,,,morning,07:45,,1-5,,,,,,,,,,,,,,,none,,
+B-DEMO-0035,B,TRUE,2026-01-13,M5,parent_motorcycle,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0036,B,TRUE,2026-01-13,M4,parent_motorcycle,,,,,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0037,B,TRUE,2026-01-13,M4,parent_car,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0038,B,TRUE,2026-01-13,M3,parent_car,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0039,B,TRUE,2026-01-13,M1,parent_motorcycle,,,,,morning,07:45,,1-5,,,,,,,,,,,,,,,none,,
+B-DEMO-0040,B,TRUE,2026-01-13,M5,parent_car,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0041,B,TRUE,2026-01-13,M6,parent_car,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0042,B,TRUE,2026-01-13,M1,private_van,,,,,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0043,B,TRUE,2026-01-13,M5,parent_car,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0044,B,TRUE,2026-01-13,M5,parent_car,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0045,B,TRUE,2026-01-13,M1,parent_car,,,,,afternoon,,16:45,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0046,B,TRUE,2026-01-13,M2,parent_car,,,,,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0047,B,TRUE,2026-01-13,M3,private_van,,,,,afternoon,,17:00,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0048,B,TRUE,2026-01-13,M1,private_van,,,,,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0049,B,TRUE,2026-01-13,M1,parent_car,,,,,afternoon,,17:00,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0050,B,TRUE,2026-01-13,M5,private_van,,,,,afternoon,,17:00,,11-15,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0051,B,TRUE,2026-01-13,M2,parent_car,,,,,afternoon,,16:45,,11-15,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0052,B,TRUE,2026-01-13,M1,parent_car,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0053,B,TRUE,2026-01-13,M4,parent_car,,,,,afternoon,,16:30,,1-5,1-5,,,,,,,,,,,,,none,,
+B-DEMO-0054,B,TRUE,2026-01-13,M4,parent_car,,,,,afternoon,,17:00,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0055,B,TRUE,2026-01-13,M1,parent_car,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0056,B,TRUE,2026-01-13,M1,parent_car,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0057,B,TRUE,2026-01-14,M1,parent_car,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,rain,,
+B-DEMO-0058,B,TRUE,2026-01-14,M4,parent_car,,,,,morning,07:45,,11-15,,,,,,,,,,,,,,,rain,,
+B-DEMO-0059,B,TRUE,2026-01-14,M4,parent_motorcycle,,,,,morning,07:30,,11-15,,,,,,,,,,,,,,,rain,,
+B-DEMO-0060,B,TRUE,2026-01-14,M5,parent_motorcycle,,,,,morning,07:30,,16-20,,,,,,,,,,,,,,,rain,,
+B-DEMO-0061,B,TRUE,2026-01-14,M4,parent_car,,,,,morning,07:45,,11-15,,,,,,,,,,,,,,,rain,,
+B-DEMO-0062,B,TRUE,2026-01-14,M1,parent_car,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,rain,,
+B-DEMO-0063,B,TRUE,2026-01-14,M5,parent_car,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,rain,,
+B-DEMO-0064,B,TRUE,2026-01-14,M2,private_van,,,,,morning,07:30,,11-15,,,,,,,,,,,,,,,rain,,
+B-DEMO-0065,B,TRUE,2026-01-14,M1,parent_motorcycle,,,,,morning,07:45,,11-15,,,,,,,,,,,,,,,rain,,
+B-DEMO-0066,B,TRUE,2026-01-14,M1,walk,,,,,morning,07:30,,16-20,,,,,,,,,,,,,,,rain,,
+B-DEMO-0067,B,TRUE,2026-01-14,M4,parent_motorcycle,,,,,morning,07:30,,11-15,,,,,,,,,,,,,,,rain,,
+B-DEMO-0068,B,TRUE,2026-01-14,M6,parent_motorcycle,,,,,morning,07:45,,11-15,,,,,,,,,,,,,,,rain,,
+B-DEMO-0069,B,TRUE,2026-01-14,M2,parent_car,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,rain,,
+B-DEMO-0070,B,TRUE,2026-01-14,M4,parent_car,,,,,morning,07:30,,16-20,,,,,,,,,,,,,,,rain,,
+B-DEMO-0071,B,TRUE,2026-01-14,M1,parent_car,,,,,afternoon,,16:30,,11-15,11-15,,,,,,,,,,,,,rain,,
+B-DEMO-0072,B,TRUE,2026-01-14,M2,parent_motorcycle,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,rain,,
+B-DEMO-0073,B,TRUE,2026-01-14,M4,parent_motorcycle,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,rain,,
+B-DEMO-0074,B,TRUE,2026-01-14,M6,parent_car,,,,,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,rain,,
+B-DEMO-0075,B,TRUE,2026-01-14,M1,parent_car,,,,,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,rain,,
+B-DEMO-0076,B,TRUE,2026-01-14,M6,parent_motorcycle,,,,,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,rain,,
+B-DEMO-0077,B,TRUE,2026-01-14,M1,parent_motorcycle,,,,,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,rain,,
+B-DEMO-0078,B,TRUE,2026-01-14,M5,walk,,,,,afternoon,,17:00,,11-15,11-15,,,,,,,,,,,,,rain,,
+B-DEMO-0079,B,TRUE,2026-01-14,M3,parent_car,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,rain,,
+B-DEMO-0080,B,TRUE,2026-01-14,M2,parent_car,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,rain,,
+B-DEMO-0081,B,TRUE,2026-01-14,M4,parent_motorcycle,,,,,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,rain,,
+B-DEMO-0082,B,TRUE,2026-01-14,M3,private_van,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,rain,,
+B-DEMO-0083,B,TRUE,2026-01-14,M3,parent_car,,,,,afternoon,,16:45,,16-20,11-15,,,,,,,,,,,,,rain,,
+B-DEMO-0084,B,TRUE,2026-01-14,M3,private_van,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,rain,,
+B-DEMO-0085,B,TRUE,2026-01-15,M5,parent_car,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0086,B,TRUE,2026-01-15,M2,parent_car,,,,,morning,07:45,,1-5,,,,,,,,,,,,,,,none,,
+B-DEMO-0087,B,TRUE,2026-01-15,M4,private_van,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0088,B,TRUE,2026-01-15,M6,parent_motorcycle,,,,,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0089,B,TRUE,2026-01-15,M5,parent_car,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0090,B,TRUE,2026-01-15,M2,parent_car,,,,,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0091,B,TRUE,2026-01-15,M3,parent_car,,,,,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0092,B,TRUE,2026-01-15,M1,parent_motorcycle,,,,,morning,07:30,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0093,B,TRUE,2026-01-15,M1,parent_car,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0094,B,TRUE,2026-01-15,M5,parent_car,,,,,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0095,B,TRUE,2026-01-15,M4,parent_car,,,,,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0096,B,TRUE,2026-01-15,M5,parent_car,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0097,B,TRUE,2026-01-15,M3,walk,,,,,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0098,B,TRUE,2026-01-15,M1,parent_car,,,,,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0099,B,TRUE,2026-01-15,M3,parent_motorcycle,,,,,afternoon,,17:00,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0100,B,TRUE,2026-01-15,M4,parent_motorcycle,,,,,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0101,B,TRUE,2026-01-15,M2,walk,,,,,afternoon,,16:45,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0102,B,TRUE,2026-01-15,M2,parent_car,,,,,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0103,B,TRUE,2026-01-15,M4,private_van,,,,,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0104,B,TRUE,2026-01-15,M4,private_van,,,,,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0105,B,TRUE,2026-01-15,M2,parent_car,,,,,afternoon,,16:30,,1-5,1-5,,,,,,,,,,,,,none,,
+B-DEMO-0106,B,TRUE,2026-01-15,M5,private_van,,,,,afternoon,,17:00,,11-15,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0107,B,TRUE,2026-01-15,M1,parent_motorcycle,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0108,B,TRUE,2026-01-15,M5,walk,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0109,B,TRUE,2026-01-15,M5,parent_car,,,,,afternoon,,17:15,,6-10,1-5,,,,,,,,,,,,,none,,
+B-DEMO-0110,B,TRUE,2026-01-15,M6,walk,,,,,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0111,B,TRUE,2026-01-15,M5,walk,,,,,afternoon,,16:45,,11-15,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0112,B,TRUE,2026-01-15,M1,parent_car,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0113,B,TRUE,2026-01-16,M1,private_van,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0114,B,TRUE,2026-01-16,M6,parent_car,,,,,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0115,B,TRUE,2026-01-16,M2,walk,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0116,B,TRUE,2026-01-16,M2,parent_motorcycle,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0117,B,TRUE,2026-01-16,M6,parent_car,,,,,morning,07:15,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0118,B,TRUE,2026-01-16,M5,parent_motorcycle,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0119,B,TRUE,2026-01-16,M2,parent_car,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0120,B,TRUE,2026-01-16,M4,parent_car,,,,,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0121,B,TRUE,2026-01-16,M3,walk,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0122,B,TRUE,2026-01-16,M5,parent_car,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0123,B,TRUE,2026-01-16,M4,parent_car,,,,,morning,07:15,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0124,B,TRUE,2026-01-16,M5,parent_car,,,,,morning,07:30,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0125,B,TRUE,2026-01-16,M1,parent_motorcycle,,,,,morning,07:45,,6-10,,,,,,,,,,,,,,,none,,
+B-DEMO-0126,B,TRUE,2026-01-16,M3,parent_car,,,,,morning,07:30,,11-15,,,,,,,,,,,,,,,none,,
+B-DEMO-0127,B,TRUE,2026-01-16,M1,parent_car,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0128,B,TRUE,2026-01-16,M5,parent_motorcycle,,,,,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0129,B,TRUE,2026-01-16,M2,parent_car,,,,,afternoon,,16:45,,11-15,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0130,B,TRUE,2026-01-16,M2,parent_car,,,,,afternoon,,16:45,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0131,B,TRUE,2026-01-16,M6,walk,,,,,afternoon,,17:00,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0132,B,TRUE,2026-01-16,M1,parent_car,,,,,afternoon,,17:00,,11-15,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0133,B,TRUE,2026-01-16,M3,parent_car,,,,,afternoon,,17:00,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0134,B,TRUE,2026-01-16,M5,parent_motorcycle,,,,,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0135,B,TRUE,2026-01-16,M1,parent_car,,,,,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0136,B,TRUE,2026-01-16,M6,parent_car,,,,,afternoon,,16:45,,11-15,11-15,,,,,,,,,,,,,none,,
+B-DEMO-0137,B,TRUE,2026-01-16,M3,parent_car,,,,,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0138,B,TRUE,2026-01-16,M5,private_van,,,,,afternoon,,16:30,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0139,B,TRUE,2026-01-16,M5,parent_car,,,,,afternoon,,17:15,,6-10,6-10,,,,,,,,,,,,,none,,
+B-DEMO-0140,B,TRUE,2026-01-16,M1,parent_motorcycle,,,,,afternoon,,17:15,,1-5,1-5,,,,,,,,,,,,,none,,
+C-DEMO-0001,C,TRUE,2026-02-02,M3,private_van,private_van,3-5,20-30,at_gate,,before,17:00,6-10,1-5,6-10,3,30-60,2,many_vehicles,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0002,C,TRUE,2026-02-03,M4,parent_motorcycle,parent_motorcycle,5-10,20-30,side_street,,before,16:30,1-5,6-10,1-5,1,30-60,1,many_vehicles,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0003,C,TRUE,2026-02-04,M5,bicycle,bicycle,lt1,lt10,not_applicable,,07:45,16:45,6-10,6-10,0,,,2,many_vehicles|pickup_crowd,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0004,C,TRUE,2026-02-05,M6,parent_motorcycle,parent_motorcycle,1-3,10-20,inside_school,,07:15,16:30,11-15,1-5,1-5,2,30-60,2,many_vehicles|double_parking,area_unsure,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0005,C,TRUE,2026-02-06,M1,private_van,parent_car,1-3,10-20,side_street,,07:45,17:15,6-10,6-10,1-5,4,60-120,3,many_vehicles|slow_dropoff|narrow_road|pickup_crowd,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0006,C,TRUE,2026-02-02,M5,private_van,private_van,1-3,lt10,at_gate,,07:00,16:45,1-5,6-10,6-10,5,60-120,2,many_vehicles|pickup_crowd,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0007,C,TRUE,2026-02-03,M1,parent_motorcycle,parent_motorcycle,3-5,10-20,side_street,,before,after,0,6-10,1-5,2,30-60,1,many_vehicles,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0008,C,TRUE,2026-02-04,M4,motorcycle_self,motorcycle_self,gt10,gt45,not_applicable,,07:30,17:15,11-15,1-5,0,,,3,many_vehicles|narrow_road,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0009,C,TRUE,2026-02-05,M1,songthaew,songthaew,1-3,20-30,at_gate,,07:15,16:30,1-5,6-10,11-15,5,30-60,4,many_vehicles|pickup_crowd,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0010,C,TRUE,2026-02-06,M5,taxi_app,parent_motorcycle,3-5,20-30,inside_school,,before,17:00,1-5,6-10,6-10,2,60-120,2,many_vehicles|narrow_road,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0011,C,TRUE,2026-02-02,M3,public_transit,public_transit,gt10,30-45,not_applicable,,07:00,16:30,1-5,1-5,0,,,1,many_vehicles|narrow_road|junction_signal,area_gate,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0012,C,TRUE,2026-02-03,M5,private_van,private_van,1-3,10-20,at_gate,,before,17:00,6-10,6-10,1-5,4,30-60,3,double_parking|junction_signal,area_dropoff,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0013,C,TRUE,2026-02-04,M5,motorcycle_self,motorcycle_self,1-3,20-30,not_applicable,,07:30,16:30,6-10,6-10,0,,,3,double_parking|slow_dropoff,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0014,C,TRUE,2026-02-05,M2,parent_car,public_transit,1-3,10-20,side_street,,07:15,16:30,1-5,1-5,6-10,1,60-120,2,many_vehicles|double_parking,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0015,C,TRUE,2026-02-06,M5,walk,walk,lt1,lt10,not_applicable,,before,17:00,1-5,1-5,0,,,1,many_vehicles,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0016,C,TRUE,2026-02-02,M6,other,other,5-10,30-45,not_applicable,,after,16:30,0,1-5,0,,,1,many_vehicles|double_parking,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0017,C,TRUE,2026-02-03,M4,parent_car,parent_car,1-3,20-30,at_gate,,after,17:00,1-5,6-10,6-10,4,60-120,1,many_vehicles|junction_signal,area_gate,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0018,C,TRUE,2026-02-04,M2,parent_car,parent_car,3-5,20-30,at_gate,,before,17:15,6-10,1-5,1-5,2,30-60,2,many_vehicles|pickup_crowd,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0019,C,TRUE,2026-02-05,M2,parent_motorcycle,parent_motorcycle,3-5,20-30,side_street,,07:00,16:30,1-5,6-10,6-10,2,lt30,2,slow_dropoff|narrow_road,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0020,C,TRUE,2026-02-06,M4,parent_motorcycle,parent_car,1-3,10-20,at_gate,,07:15,16:45,6-10,6-10,6-10,2,60-120,2,many_vehicles|slow_dropoff|pickup_crowd,area_unsure,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0021,C,TRUE,2026-02-02,M5,parent_car,parent_car,1-3,10-20,far_walk,,07:45,16:45,1-5,6-10,11-15,1,60-120,3,slow_dropoff|junction_signal,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0022,C,TRUE,2026-02-03,M6,private_van,private_van,3-5,20-30,at_gate,,07:15,after,6-10,0,1-5,5,60-120,3,pickup_crowd,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0023,C,TRUE,2026-02-04,M1,parent_car,parent_car,3-5,30-45,far_walk,,07:15,16:30,11-15,6-10,6-10,2,30-60,3,many_vehicles|double_parking|slow_dropoff|narrow_road|junction_signal,area_front_road,,,,,,,,,2,DEMO scenario (synthetic)
+C-DEMO-0024,C,TRUE,2026-02-05,M5,private_van,parent_motorcycle,3-5,30-45,far_walk,,before,16:30,1-5,6-10,11-15,5,30-60,2,slow_dropoff|narrow_road|junction_signal|weather,area_junction,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0025,C,TRUE,2026-02-06,M5,parent_motorcycle,parent_motorcycle,3-5,10-20,side_street,,07:00,16:30,1-5,6-10,6-10,2,60-120,1,many_vehicles|double_parking|slow_dropoff,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0026,C,TRUE,2026-02-02,M4,motorcycle_self,motorcycle_self,3-5,10-20,not_applicable,,07:00,before,1-5,1-5,0,,,2,many_vehicles|double_parking|weather,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0027,C,TRUE,2026-02-03,M4,parent_motorcycle,parent_motorcycle,5-10,20-30,inside_school,,07:00,17:15,6-10,6-10,1-5,1,30-60,2,pickup_crowd|junction_signal|weather,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0028,C,TRUE,2026-02-04,M6,parent_car,parent_car,3-5,10-20,at_gate,,07:15,before,6-10,1-5,6-10,2,30-60,4,many_vehicles|double_parking|junction_signal,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0029,C,TRUE,2026-02-05,M2,songthaew,songthaew,lt1,lt10,inside_school,,07:00,17:00,1-5,6-10,6-10,5,30-60,2,double_parking|slow_dropoff|narrow_road|pickup_crowd,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0030,C,TRUE,2026-02-06,M5,parent_car,parent_car,3-5,10-20,side_street,,07:00,17:15,1-5,0,0,1,60-120,3,,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0031,C,TRUE,2026-02-02,M2,parent_motorcycle,parent_motorcycle,1-3,10-20,at_gate,,07:15,16:30,6-10,6-10,1-5,1,30-60,2,many_vehicles|double_parking|pickup_crowd|weather,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0032,C,TRUE,2026-02-03,M4,other,other,3-5,20-30,not_applicable,,07:00,after,1-5,1-5,0,,,2,many_vehicles|slow_dropoff|events_roadworks,area_junction,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0033,C,TRUE,2026-02-04,M1,public_transit,public_transit,5-10,20-30,not_applicable,,before,16:45,0,6-10,0,,,3,many_vehicles|slow_dropoff,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0034,C,TRUE,2026-02-05,M6,parent_motorcycle,parent_motorcycle,3-5,10-20,side_street,,07:00,16:45,1-5,1-5,11-15,1,30-60,2,double_parking|slow_dropoff,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0035,C,TRUE,2026-02-06,M4,songthaew,walk,3-5,20-30,side_street,,07:00,17:15,6-10,0,6-10,5,60-120,2,many_vehicles|double_parking|narrow_road|pickup_crowd,area_junction,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0036,C,TRUE,2026-02-02,M6,parent_car,parent_car,3-5,10-20,side_street,,07:15,17:00,11-15,11-15,1-5,4,60-120,2,double_parking|slow_dropoff|events_roadworks,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0037,C,TRUE,2026-02-03,M5,walk,walk,lt1,lt10,not_applicable,,before,17:15,1-5,1-5,0,,,1,,area_gate,,,,,,,,,2,DEMO scenario (synthetic)
+C-DEMO-0038,C,TRUE,2026-02-04,M5,private_van,private_van,5-10,30-45,far_walk,,07:30,after,16-20,6-10,1-5,4,lt30,3,double_parking|slow_dropoff|weather,area_dropoff,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0039,C,TRUE,2026-02-05,M1,parent_motorcycle,parent_motorcycle,3-5,10-20,side_street,,before,17:00,0,6-10,11-15,2,30-60,1,many_vehicles,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0040,C,TRUE,2026-02-06,M1,taxi_app,public_transit,gt10,gt45,at_gate,,07:30,17:00,11-15,11-15,1-5,3,30-60,3,many_vehicles|slow_dropoff|pickup_crowd,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0041,C,TRUE,2026-02-02,M4,parent_motorcycle,parent_motorcycle,lt1,lt10,at_gate,,before,16:45,0,6-10,6-10,2,lt30,2,pickup_crowd|junction_signal|events_roadworks,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0042,C,TRUE,2026-02-03,M2,bicycle,bicycle,1-3,20-30,not_applicable,,07:45,17:00,6-10,1-5,0,,,2,double_parking|pickup_crowd,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0043,C,TRUE,2026-02-04,M3,other,public_transit,1-3,20-30,not_applicable,,07:30,17:00,6-10,6-10,0,,,4,narrow_road|junction_signal|weather,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0044,C,TRUE,2026-02-05,M4,private_van,private_van,1-3,lt10,at_gate,,07:15,16:30,6-10,6-10,1-5,5,60-120,3,many_vehicles|weather,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0045,C,TRUE,2026-02-06,M3,songthaew,songthaew,3-5,10-20,inside_school,,before,16:45,0,11-15,11-15,5,60-120,3,many_vehicles|double_parking|slow_dropoff|pickup_crowd|events_roadworks,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0046,C,TRUE,2026-02-02,M2,parent_car,parent_car,5-10,20-30,far_walk,,07:00,16:30,1-5,6-10,1-5,3,60-120,1,many_vehicles|double_parking|junction_signal,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0047,C,TRUE,2026-02-03,M6,parent_car,parent_car,3-5,20-30,inside_school,,07:30,16:30,11-15,6-10,6-10,1,30-60,4,,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0048,C,TRUE,2026-02-04,M6,parent_car,parent_car,lt1,lt10,at_gate,,07:00,after,1-5,0,6-10,2,60-120,2,many_vehicles|double_parking|slow_dropoff|pickup_crowd,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0049,C,TRUE,2026-02-05,M1,bicycle,public_transit,lt1,lt10,not_applicable,,before,16:30,1-5,6-10,0,,,1,many_vehicles,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0050,C,TRUE,2026-02-06,M3,parent_car,parent_car,1-3,20-30,at_gate,,07:45,before,6-10,0,1-5,3,30-60,2,double_parking|slow_dropoff,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0051,C,TRUE,2026-02-02,M5,parent_car,parent_car,5-10,20-30,inside_school,,after,17:00,6-10,6-10,1-5,3,30-60,1,double_parking|slow_dropoff|junction_signal|weather,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0052,C,TRUE,2026-02-03,M2,private_van,private_van,1-3,10-20,at_gate,,07:00,17:00,1-5,1-5,6-10,5,lt30,1,double_parking|pickup_crowd,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0053,C,TRUE,2026-02-04,M5,other,public_transit,3-5,20-30,not_applicable,,07:15,16:45,6-10,11-15,0,,,1,slow_dropoff|pickup_crowd,area_front_road,,,,,,,,,2,DEMO scenario (synthetic)
+C-DEMO-0054,C,TRUE,2026-02-05,M2,parent_car,parent_car,3-5,20-30,at_gate,,07:15,16:30,1-5,1-5,6-10,3,60-120,3,many_vehicles|slow_dropoff|junction_signal,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0055,C,TRUE,2026-02-06,M1,parent_car,other,1-3,10-20,side_street,,07:00,17:15,1-5,0,1-5,1,lt30,1,many_vehicles|double_parking|narrow_road|weather,area_dropoff,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0056,C,TRUE,2026-02-02,M4,parent_car,parent_car,5-10,30-45,side_street,,07:15,before,6-10,1-5,1-5,1,30-60,4,many_vehicles|slow_dropoff,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0057,C,TRUE,2026-02-03,M3,walk,walk,1-3,20-30,not_applicable,,07:30,17:00,6-10,1-5,0,,,2,many_vehicles|weather,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0058,C,TRUE,2026-02-04,M3,motorcycle_self,motorcycle_self,5-10,20-30,not_applicable,,07:15,after,6-10,0,0,,,2,slow_dropoff|junction_signal,area_dropoff,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0059,C,TRUE,2026-02-05,M4,walk,walk,1-3,10-20,not_applicable,,07:00,before,0,6-10,0,,,3,many_vehicles|double_parking,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0060,C,TRUE,2026-02-06,M6,public_transit,public_transit,1-3,10-20,not_applicable,,07:45,17:00,1-5,1-5,0,,,3,double_parking|slow_dropoff|pickup_crowd|junction_signal,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0061,C,TRUE,2026-02-02,M2,walk,walk,lt1,10-20,not_applicable,,07:15,before,1-5,1-5,0,,,3,many_vehicles|double_parking|slow_dropoff|events_roadworks,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0062,C,TRUE,2026-02-03,M1,parent_motorcycle,parent_motorcycle,3-5,20-30,far_walk,,before,17:00,6-10,1-5,6-10,1,30-60,2,many_vehicles|double_parking|slow_dropoff,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0063,C,TRUE,2026-02-04,M5,parent_car,parent_car,5-10,30-45,inside_school,,07:15,16:30,6-10,11-15,6-10,2,30-60,4,many_vehicles|slow_dropoff|narrow_road|pickup_crowd|junction_signal,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0064,C,TRUE,2026-02-05,M4,parent_motorcycle,parent_motorcycle,1-3,10-20,inside_school,,07:45,after,1-5,0,6-10,1,30-60,3,double_parking|weather|events_roadworks,area_dropoff,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0065,C,TRUE,2026-02-06,M4,walk,walk,lt1,lt10,not_applicable,,07:00,17:15,1-5,1-5,0,,,1,many_vehicles|weather,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0066,C,TRUE,2026-02-02,M3,taxi_app,taxi_app,3-5,30-45,inside_school,,07:15,after,6-10,1-5,6-10,2,lt30,2,many_vehicles|weather,area_front_road,,,,,,,,,2,DEMO scenario (synthetic)
+C-DEMO-0067,C,TRUE,2026-02-03,M1,walk,parent_motorcycle,lt1,10-20,not_applicable,,07:15,17:00,1-5,1-5,0,,,2,narrow_road,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0068,C,TRUE,2026-02-04,M2,walk,walk,lt1,lt10,not_applicable,,07:15,17:00,1-5,6-10,0,,,2,double_parking,area_junction,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0069,C,TRUE,2026-02-05,M4,parent_motorcycle,parent_motorcycle,3-5,20-30,inside_school,,07:15,17:00,6-10,1-5,6-10,2,30-60,3,many_vehicles|pickup_crowd|junction_signal,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0070,C,TRUE,2026-02-06,M2,bicycle,bicycle,1-3,lt10,not_applicable,,07:15,16:30,1-5,6-10,0,,,3,many_vehicles|pickup_crowd|junction_signal,area_junction,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0071,C,TRUE,2026-02-02,M2,parent_car,parent_car,5-10,30-45,inside_school,,07:45,after,6-10,1-5,1-5,2,30-60,4,slow_dropoff|junction_signal,area_unsure,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0072,C,TRUE,2026-02-03,M5,parent_car,parent_car,1-3,10-20,inside_school,,07:15,16:45,6-10,11-15,6-10,2,30-60,2,many_vehicles|junction_signal,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0073,C,TRUE,2026-02-04,M3,private_van,private_van,3-5,20-30,inside_school,,before,16:45,1-5,6-10,11-15,4,30-60,1,many_vehicles|junction_signal,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0074,C,TRUE,2026-02-05,M1,public_transit,public_transit,3-5,20-30,not_applicable,,07:00,17:00,0,1-5,0,,,3,many_vehicles|double_parking|slow_dropoff|pickup_crowd,area_gate,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0075,C,TRUE,2026-02-06,M1,parent_motorcycle,parent_motorcycle,lt1,10-20,at_gate,,07:30,after,6-10,6-10,1-5,2,60-120,4,many_vehicles|events_roadworks,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0076,C,TRUE,2026-02-02,M1,public_transit,public_transit,1-3,10-20,not_applicable,,07:30,before,6-10,1-5,0,,,4,many_vehicles|double_parking|slow_dropoff|narrow_road,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0077,C,TRUE,2026-02-03,M6,parent_motorcycle,parent_motorcycle,5-10,30-45,side_street,,before,16:45,0,11-15,6-10,2,60-120,2,many_vehicles|slow_dropoff,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0078,C,TRUE,2026-02-04,M1,private_van,private_van,gt10,gt45,side_street,,07:15,16:30,0,6-10,1-5,5,30-60,4,many_vehicles|slow_dropoff|pickup_crowd,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0079,C,TRUE,2026-02-05,M4,parent_motorcycle,parent_motorcycle,1-3,10-20,at_gate,,07:00,after,0,0,1-5,2,60-120,1,double_parking|slow_dropoff|junction_signal,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0080,C,TRUE,2026-02-06,M2,parent_car,parent_car,3-5,30-45,inside_school,,07:30,16:45,11-15,11-15,11-15,2,60-120,4,many_vehicles|double_parking|slow_dropoff|junction_signal,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0081,C,TRUE,2026-02-02,M4,parent_motorcycle,parent_motorcycle,3-5,10-20,far_walk,,before,16:45,1-5,6-10,6-10,1,60-120,1,,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0082,C,TRUE,2026-02-03,M5,songthaew,songthaew,3-5,30-45,at_gate,,07:30,17:15,11-15,0,6-10,5,60-120,3,many_vehicles|slow_dropoff|narrow_road|pickup_crowd|events_roadworks,area_gate,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0083,C,TRUE,2026-02-04,M1,parent_car,parent_car,gt10,30-45,at_gate,,07:15,17:15,11-15,6-10,1-5,4,lt30,1,double_parking|narrow_road|pickup_crowd,area_unsure,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0084,C,TRUE,2026-02-05,M3,parent_car,parent_car,1-3,10-20,inside_school,,07:00,16:45,1-5,6-10,6-10,2,30-60,2,many_vehicles|slow_dropoff|narrow_road,area_dropoff,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0085,C,TRUE,2026-02-06,M5,bicycle,bicycle,lt1,lt10,not_applicable,,before,17:00,6-10,1-5,0,,,2,many_vehicles|double_parking|slow_dropoff|junction_signal|weather,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0086,C,TRUE,2026-02-02,M6,bicycle,bicycle,1-3,10-20,not_applicable,,before,16:45,0,11-15,0,,,1,many_vehicles|slow_dropoff|narrow_road|weather,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0087,C,TRUE,2026-02-03,M5,walk,walk,lt1,lt10,not_applicable,,07:30,17:00,6-10,6-10,0,,,3,double_parking|junction_signal,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0088,C,TRUE,2026-02-04,M3,parent_car,parent_car,lt1,lt10,side_street,,07:15,17:00,1-5,1-5,1-5,1,30-60,2,double_parking|slow_dropoff|events_roadworks,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0089,C,TRUE,2026-02-05,M6,parent_motorcycle,parent_motorcycle,1-3,lt10,at_gate,,07:00,16:45,6-10,6-10,11-15,1,60-120,3,many_vehicles|double_parking|narrow_road,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0090,C,TRUE,2026-02-06,M3,parent_car,parent_car,1-3,10-20,at_gate,,before,17:00,0,1-5,6-10,1,60-120,2,,area_unsure,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0091,C,TRUE,2026-02-02,M3,private_van,private_van,5-10,30-45,at_gate,,07:00,17:15,6-10,1-5,6-10,4,60-120,3,double_parking|pickup_crowd|junction_signal,area_junction,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0092,C,TRUE,2026-02-03,M6,public_transit,public_transit,5-10,gt45,not_applicable,,after,16:45,6-10,6-10,0,,,3,many_vehicles|slow_dropoff,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0093,C,TRUE,2026-02-04,M2,parent_motorcycle,parent_motorcycle,5-10,30-45,far_walk,,07:15,17:00,6-10,6-10,1-5,1,30-60,3,many_vehicles|pickup_crowd,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0094,C,TRUE,2026-02-05,M5,public_transit,public_transit,gt10,30-45,not_applicable,,07:00,after,0,1-5,0,,,3,,area_unsure,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0095,C,TRUE,2026-02-06,M1,bicycle,bicycle,1-3,20-30,not_applicable,,07:30,17:00,6-10,1-5,0,,,3,,area_junction,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0096,C,TRUE,2026-02-02,M3,parent_car,parent_car,1-3,20-30,far_walk,,07:30,16:45,6-10,11-15,6-10,3,60-120,2,many_vehicles|double_parking|slow_dropoff,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0097,C,TRUE,2026-02-03,M6,parent_car,parent_car,3-5,20-30,inside_school,,07:00,before,1-5,1-5,1-5,2,lt30,1,many_vehicles|double_parking|slow_dropoff,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0098,C,TRUE,2026-02-04,M2,public_transit,public_transit,3-5,30-45,not_applicable,,07:30,17:15,6-10,0,0,,,3,double_parking,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0099,C,TRUE,2026-02-05,M4,parent_car,parent_car,lt1,lt10,at_gate,,07:15,16:30,1-5,6-10,11-15,1,60-120,3,junction_signal,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0100,C,TRUE,2026-02-06,M5,motorcycle_self,motorcycle_self,lt1,10-20,not_applicable,,before,16:45,1-5,1-5,0,,,1,double_parking|slow_dropoff|junction_signal,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0101,C,TRUE,2026-02-02,M3,motorcycle_self,motorcycle_self,5-10,30-45,not_applicable,,07:30,17:00,1-5,1-5,0,,,3,many_vehicles|double_parking,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0102,C,TRUE,2026-02-03,M6,other,other,3-5,20-30,not_applicable,,07:00,16:45,1-5,0,0,,,2,many_vehicles|narrow_road,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0103,C,TRUE,2026-02-04,M6,parent_motorcycle,parent_motorcycle,lt1,lt10,at_gate,,07:15,16:45,6-10,6-10,1-5,2,60-120,3,many_vehicles|narrow_road|events_roadworks,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0104,C,TRUE,2026-02-05,M2,walk,other,lt1,lt10,not_applicable,,before,16:45,0,6-10,0,,,2,many_vehicles|double_parking,area_gate,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0105,C,TRUE,2026-02-06,M4,parent_car,parent_car,1-3,20-30,side_street,,07:30,16:45,6-10,11-15,1-5,2,60-120,3,many_vehicles|slow_dropoff,area_dropoff,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0106,C,TRUE,2026-02-02,M2,taxi_app,taxi_app,5-10,20-30,inside_school,,07:00,16:30,1-5,6-10,6-10,2,60-120,2,narrow_road,area_junction,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0107,C,TRUE,2026-02-03,M6,parent_motorcycle,parent_motorcycle,5-10,30-45,inside_school,,07:30,16:45,11-15,6-10,11-15,2,30-60,3,junction_signal,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0108,C,TRUE,2026-02-04,M4,parent_car,parent_car,1-3,10-20,inside_school,,after,17:15,1-5,6-10,1-5,1,60-120,2,many_vehicles|double_parking|slow_dropoff|junction_signal,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0109,C,TRUE,2026-02-05,M2,parent_car,parent_car,5-10,30-45,inside_school,,07:15,16:45,6-10,11-15,6-10,4,60-120,3,slow_dropoff|pickup_crowd|junction_signal,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0110,C,TRUE,2026-02-06,M6,bicycle,bicycle,lt1,lt10,not_applicable,,before,after,1-5,0,0,,,1,double_parking|slow_dropoff|pickup_crowd,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0111,C,TRUE,2026-02-02,M5,parent_car,parent_car,3-5,20-30,inside_school,,07:00,17:15,1-5,1-5,1-5,2,30-60,1,slow_dropoff|events_roadworks,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0112,C,TRUE,2026-02-03,M5,motorcycle_self,parent_car,5-10,30-45,not_applicable,,07:45,16:30,6-10,6-10,0,,,3,many_vehicles|narrow_road|junction_signal,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0113,C,TRUE,2026-02-04,M4,parent_motorcycle,parent_motorcycle,3-5,20-30,inside_school,,before,17:00,1-5,11-15,6-10,1,30-60,1,many_vehicles|double_parking,area_unsure,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0114,C,TRUE,2026-02-05,M2,parent_car,parent_car,3-5,20-30,side_street,,07:15,16:30,1-5,6-10,6-10,2,30-60,2,many_vehicles|double_parking|narrow_road|pickup_crowd|weather,area_dropoff,,,,,,,,,2,DEMO scenario (synthetic)
+C-DEMO-0115,C,TRUE,2026-02-06,M1,parent_car,parent_car,5-10,gt45,at_gate,,07:15,17:15,1-5,6-10,1-5,1,60-120,3,many_vehicles|slow_dropoff,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0116,C,TRUE,2026-02-02,M5,parent_car,parent_car,3-5,20-30,inside_school,,before,16:30,6-10,11-15,6-10,2,30-60,2,slow_dropoff,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0117,C,TRUE,2026-02-03,M4,parent_motorcycle,parent_motorcycle,1-3,20-30,at_gate,,07:30,16:30,6-10,6-10,1-5,1,60-120,4,double_parking,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0118,C,TRUE,2026-02-04,M2,walk,walk,1-3,10-20,not_applicable,,after,16:45,6-10,6-10,0,,,1,many_vehicles|double_parking|slow_dropoff|narrow_road|pickup_crowd|junction_signal|weather|events_roadworks,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0119,C,TRUE,2026-02-05,M3,parent_car,parent_car,3-5,10-20,side_street,,07:00,after,1-5,1-5,1-5,1,lt30,1,many_vehicles|narrow_road,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0120,C,TRUE,2026-02-06,M4,parent_car,parent_car,5-10,20-30,far_walk,,before,17:15,1-5,6-10,6-10,2,60-120,2,many_vehicles|pickup_crowd,area_front_road,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0121,C,TRUE,2026-02-02,M3,parent_motorcycle,parent_motorcycle,lt1,lt10,at_gate,,07:15,16:45,1-5,6-10,6-10,1,60-120,2,many_vehicles|double_parking|slow_dropoff|events_roadworks,area_unsure,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0122,C,TRUE,2026-02-03,M6,other,other,3-5,30-45,not_applicable,,07:15,17:15,6-10,1-5,0,,,3,many_vehicles,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0123,C,TRUE,2026-02-04,M2,parent_car,parent_car,1-3,20-30,inside_school,,07:45,after,11-15,6-10,6-10,1,30-60,3,,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0124,C,TRUE,2026-02-05,M1,parent_motorcycle,parent_motorcycle,1-3,20-30,at_gate,,07:30,17:00,11-15,1-5,6-10,1,60-120,4,many_vehicles|double_parking|slow_dropoff|narrow_road|junction_signal,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0125,C,TRUE,2026-02-06,M4,walk,walk,lt1,lt10,not_applicable,,07:00,16:45,0,1-5,0,,,2,many_vehicles|slow_dropoff|junction_signal,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0126,C,TRUE,2026-02-02,M6,parent_motorcycle,parent_motorcycle,1-3,10-20,inside_school,,07:15,17:00,1-5,11-15,6-10,2,60-120,1,many_vehicles|double_parking|slow_dropoff|pickup_crowd,area_junction,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0127,C,TRUE,2026-02-03,M5,other,parent_car,5-10,30-45,not_applicable,,before,16:45,1-5,11-15,0,,,1,many_vehicles|double_parking|slow_dropoff|pickup_crowd|junction_signal,area_gate,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0128,C,TRUE,2026-02-04,M5,taxi_app,taxi_app,5-10,30-45,at_gate,,07:00,16:30,1-5,6-10,6-10,4,30-60,2,slow_dropoff,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0129,C,TRUE,2026-02-05,M5,parent_car,parent_car,3-5,20-30,at_gate,,07:15,17:00,6-10,6-10,1-5,4,30-60,3,many_vehicles|double_parking|slow_dropoff,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0130,C,TRUE,2026-02-06,M1,parent_motorcycle,parent_motorcycle,1-3,20-30,inside_school,,07:15,16:30,11-15,6-10,6-10,2,30-60,1,slow_dropoff|narrow_road|pickup_crowd,area_gate,,,,,,,,,2,DEMO scenario (synthetic)
+C-DEMO-0131,C,TRUE,2026-02-02,M3,public_transit,public_transit,3-5,lt10,not_applicable,,07:00,17:00,0,6-10,0,,,2,many_vehicles|double_parking|narrow_road|weather,area_junction,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0132,C,TRUE,2026-02-03,M6,public_transit,public_transit,lt1,lt10,not_applicable,,07:15,17:00,6-10,1-5,0,,,3,many_vehicles|double_parking|slow_dropoff|junction_signal,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0133,C,TRUE,2026-02-04,M1,other,other,1-3,10-20,not_applicable,,after,after,0,0,0,,,2,double_parking|junction_signal,area_gate,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0134,C,TRUE,2026-02-05,M4,parent_car,parent_car,1-3,10-20,far_walk,,before,17:00,6-10,11-15,11-15,2,30-60,2,many_vehicles|double_parking|pickup_crowd,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0135,C,TRUE,2026-02-06,M2,parent_car,parent_car,1-3,10-20,side_street,,07:00,16:45,1-5,6-10,1-5,2,30-60,1,slow_dropoff|narrow_road,area_dropoff,,,,,,,,,3,DEMO scenario (synthetic)
+C-DEMO-0136,C,TRUE,2026-02-02,M4,motorcycle_self,motorcycle_self,3-5,20-30,not_applicable,,07:30,17:00,6-10,1-5,0,,,4,double_parking|slow_dropoff|junction_signal|events_roadworks,area_dropoff,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0137,C,TRUE,2026-02-03,M3,parent_car,parent_car,5-10,30-45,at_gate,,07:45,before,11-15,6-10,1-5,1,lt30,3,many_vehicles|slow_dropoff|pickup_crowd,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0138,C,TRUE,2026-02-04,M4,parent_car,parent_car,5-10,20-30,at_gate,,before,17:00,0,1-5,11-15,2,lt30,1,many_vehicles|double_parking|pickup_crowd|junction_signal,area_front_road,,,,,,,,,4,DEMO scenario (synthetic)
+C-DEMO-0139,C,TRUE,2026-02-05,M4,taxi_app,taxi_app,1-3,10-20,at_gate,,before,16:30,1-5,1-5,6-10,3,30-60,2,double_parking|pickup_crowd|events_roadworks,area_front_road,,,,,,,,,5,DEMO scenario (synthetic)
+C-DEMO-0140,C,TRUE,2026-02-06,M3,private_van,private_van,1-3,20-30,at_gate,,07:15,16:30,6-10,6-10,1-5,5,60-120,4,narrow_road,area_gate,,,,,,,,,4,DEMO scenario (synthetic)

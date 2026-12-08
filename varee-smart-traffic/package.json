@@ -12,7 +12,8 @@
     "test": "vitest run",
     "test:e2e": "playwright test",
     "demo-data": "tsx scripts/generate-demo-csv.ts",
-    "build:gas": "tsc --noEmit && vite build --config vite.gas.config.ts && cp dist-gas/index.html google-apps-script/index.html"
+    "build:gas": "tsc --noEmit && vite build --config vite.gas.config.ts && cp dist-gas/index.html google-apps-script/index.html",
+    "questionnaire": "tsx scripts/export-questionnaire.ts"
   },
   "dependencies": {
     "leaflet": "^1.9.4",

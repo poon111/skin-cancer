@@ -4,7 +4,7 @@ import { ChartCard, COLORS, Page } from '../components/ui';
 import { FilterBar } from '../components/FilterBar';
 import { Gate } from '../components/Gate';
 import {
-  acceptanceMeans, causeDistribution, defaultFilters, delayByMethod, filterRecords, flexibilityDistribution, gradeBand,
+  acceptanceMeans, causeDistribution, defaultFilters, delayByMethod, delayByPlace, distanceDistribution, placeDistribution, travelTimeDistribution, filterRecords, flexibilityDistribution, gradeBand,
   occupancyDistribution, severityDistribution, slotDistribution, uniqueDates,
 } from '../analytics/aggregate';
 import { useData } from '../services/DataContext';
@@ -45,6 +45,9 @@ export default function Analytics() {
   const depFn = (rs: TrafficRecord[]) => slotDistribution(rs, 'departure', s, lang);
   const sevFn = (rs: TrafficRecord[]) => severityDistribution(rs, k);
   const occFn = (rs: TrafficRecord[]) => occupancyDistribution(rs, k);
+  const distFn = (rs: TrafficRecord[]) => distanceDistribution(rs, k, lang);
+  const ttFn = (rs: TrafficRecord[]) => travelTimeDistribution(rs, k, lang);
+  const placeFn = (rs: TrafficRecord[]) => placeDistribution(rs, k, lang);
   const flexFn = (rs: TrafficRecord[]) => flexibilityDistribution(rs, k, lang);
   const causeFn = (rs: TrafficRecord[]) => causeDistribution(rs, k, lang);
 
@@ -63,6 +66,15 @@ export default function Analytics() {
 
   const delayData = useMemo(() => {
     const per = groups.map((g) => delayByMethod(g.rs, k, lang));
+    const keys = Array.from(new Set(per.flatMap((p) => p.map((x) => x.key))));
+    return keys.map((key) => {
+      const row: Record<string, unknown> = { label: per.flatMap((p) => p).find((x) => x.key === key)!.label };
+      groups.forEach((g, i) => { const x = per[i].find((y) => y.key === key); row[g.name] = x?.morning !== undefined ? Math.round(x.morning * 10) / 10 : 0; });
+      return row;
+    });
+  }, [groups, k, lang]);
+  const placeDelayData = useMemo(() => {
+    const per = groups.map((g) => delayByPlace(g.rs, k, lang));
     const keys = Array.from(new Set(per.flatMap((p) => p.map((x) => x.key))));
     return keys.map((key) => {
       const row: Record<string, unknown> = { label: per.flatMap((p) => p).find((x) => x.key === key)!.label };
@@ -99,6 +111,10 @@ export default function Analytics() {
             </ChartCard>
             <ChartCard title={t('สาเหตุที่นักเรียนรายงาน (% ของผู้ตอบ เลือกได้หลายข้อ)', 'Reported congestion causes (% of respondents, multi-select)')} suppressed={supCount(causeFn)}>{multiBar(merge(causeFn), '%', 'vertical', 'h-80')}</ChartCard>
             <ChartCard title={t('จำนวนนักเรียนต่อคัน (เฉพาะผู้ใช้ยานพาหนะ)', 'Vehicle occupancy (vehicle users)')} suppressed={supCount(occFn)} note={t('นับเฉพาะนักเรียนโรงเรียนนี้ในรถคันเดียวกัน', 'Counts students of this school in the same vehicle.')}>{multiBar(merge(occFn))}</ChartCard>
+            <ChartCard title={t('ระยะทางจากบ้านถึงโรงเรียน (%)', 'Home-to-school distance (%)')} suppressed={supCount(distFn)}>{multiBar(merge(distFn))}</ChartCard>
+            <ChartCard title={t('เวลาเดินทางจากบ้านถึงโรงเรียน (%)', 'Door-to-door travel time (%)')} suppressed={supCount(ttFn)}>{multiBar(merge(ttFn))}</ChartCard>
+            <ChartCard title={t('จุดลงรถ/ขึ้นรถของผู้ใช้ยานพาหนะ (%)', 'Where vehicle users get out/in (%)')} suppressed={supCount(placeFn)}>{multiBar(merge(placeFn), '%', 'vertical')}</ChartCard>
+            <ChartCard title={t('ความล่าช้าช่วงเช้าเฉลี่ยตามจุดลงรถ (นาที)', 'Average morning delay by drop-off arrangement (min)')} note={t('ช่วยตอบว่ารูปแบบรับ-ส่งแบบใดสัมพันธ์กับความล่าช้า (ไม่ใช่การพิสูจน์เหตุและผล)', 'Shows which arrangements go with longer delays (association, not proof of cause).')}>{multiBar(placeDelayData, '', 'vertical')}</ChartCard>
             <ChartCard title={t('ความยืดหยุ่นในการปรับเวลามาถึง', 'Transportation flexibility (arrival time)')} suppressed={supCount(flexFn)}>{multiBar(merge(flexFn))}</ChartCard>
             <ChartCard title={t('ความยอมรับแนวทางแก้ปัญหา (% ที่ให้คะแนน 4–5)', 'Acceptance of proposed solutions (% rating 4–5)')}>
               <div className="h-64"><ResponsiveContainer><BarChart data={accData} layout="vertical" margin={{ left: 30 }}><CartesianGrid strokeDasharray="3 3" /><XAxis type="number" unit="%" domain={[0, 100]} /><YAxis type="category" dataKey="label" width={210} tick={{ fontSize: 11 }} /><Tooltip /><Bar dataKey="pct" fill={COLORS.primary} /></BarChart></ResponsiveContainer></div>

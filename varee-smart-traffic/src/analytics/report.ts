@@ -1,7 +1,7 @@
 import type { Settings, TrafficRecord } from '../types';
 import {
   acceptanceMeans, avgAfternoonDelay, avgMorningDelay, avgPickupWait, carpoolShare, causeDistribution, flexibilityDistribution, flexibleShare,
-  methodDistribution, peakSlot, severityDistribution, slotDistribution, vehicleOccupancy,
+  delayByPlace, distanceDistribution, methodDistribution, peakSlot, severityDistribution, slotDistribution, vehicleOccupancy,
 } from './aggregate';
 import { evaluate } from './evaluation';
 import { generateRecommendations } from '../recommendations/engine';
@@ -34,6 +34,8 @@ export function buildReport(records: TrafficRecord[], s: Settings, mode: 'demo' 
     add('overview', 'avg_morning_delay_min', 'A', mDelay ?? '', A.length); add('overview', 'avg_afternoon_delay_min', 'A', aDelay ?? '', A.length); add('overview', 'avg_pickup_wait_min', 'A', wait ?? '', A.length);
     if (occ) add('overview', 'students_per_vehicle', 'A', occ, A.length);
     acc.forEach((a) => { if (a.positive !== undefined) add('acceptance', 'pct_rating_4_5', a.label, a.positive * 100, a.n); });
+    distanceDistribution(A, k, lang).forEach((m) => add('distance', 'share_pct', m.label, m.suppressed ? 'suppressed' : m.pct, m.suppressed ? 0 : m.count));
+    delayByPlace(A, k, lang).forEach((x) => { if (x.morning !== undefined) add('delay_by_dropoff_place', 'avg_morning_delay_min', x.label, x.morning, x.n); });
     methods.forEach((m) => add('methods', 'share_pct', m.label, m.suppressed ? 'suppressed' : m.pct, m.suppressed ? 0 : m.count));
     arr.forEach((m) => add('arrival', 'share_pct', m.label, m.suppressed ? 'suppressed' : m.pct, m.suppressed ? 0 : m.count));
     dep.forEach((m) => add('departure', 'share_pct', m.label, m.suppressed ? 'suppressed' : m.pct, m.suppressed ? 0 : m.count));
@@ -64,6 +66,7 @@ export function buildReport(records: TrafficRecord[], s: Settings, mode: 'demo' 
       T(`ความล่าช้าเฉลี่ยช่วงเช้า ${fmt(mDelay)} นาที ช่วงบ่าย ${fmt(aDelay)} นาที เวลารอรับเฉลี่ย ${fmt(wait)} นาที`, `Average morning delay ${fmt(mDelay)} min, afternoon ${fmt(aDelay)} min, pickup waiting ${fmt(wait)} min.`),
       T(`ช่วงมาถึงที่หนาแน่นที่สุด: ${pa?.label ?? '–'}; ช่วงออกที่หนาแน่นที่สุด: ${pd?.label ?? '–'}; นักเรียนต่อคัน (ผู้ใช้ยานพาหนะ): ${fmt(occ, 2)}`, `Busiest arrival interval: ${pa?.label ?? '–'}; busiest departure: ${pd?.label ?? '–'}; students per vehicle: ${fmt(occ, 2)}.`),
       T(`นักเรียนที่ปรับเวลามาถึงได้: ${fmt((flexibleShare(A) ?? NaN) * 100, 0)}%; สนใจเดินทางร่วมกัน (ใช่/อาจจะ): ${fmt((carpoolShare(A) ?? NaN) * 100, 0)}%`, `Able to adjust arrival: ${fmt((flexibleShare(A) ?? NaN) * 100, 0)}%; open to shared rides (yes/maybe): ${fmt((carpoolShare(A) ?? NaN) * 100, 0)}%.`),
+      T(`รูปแบบจุดลงรถกับความล่าช้าช่วงเช้า (นาที): ${delayByPlace(A, k, lang).filter((x) => x.morning !== undefined).map((x) => `${x.label} ${fmt(x.morning)}`).join('; ') || '–'}`, `Morning delay by drop-off arrangement (min): ${delayByPlace(A, k, lang).filter((x) => x.morning !== undefined).map((x) => `${x.label} ${fmt(x.morning)}`).join('; ') || '–'}`),
       T(`ความยอมรับแนวทาง (% ให้คะแนน 4–5): ${acc.filter((a) => a.positive !== undefined).map((a) => `${a.label} ${((a.positive as number) * 100).toFixed(0)}%`).join('; ') || '–'}`, `Acceptance (% rating 4–5): ${acc.filter((a) => a.positive !== undefined).map((a) => `${a.label} ${((a.positive as number) * 100).toFixed(0)}%`).join('; ') || '–'}`),
       T(`สาเหตุที่รายงานบ่อย: ${causes.map((c) => `${c.label} (${c.pct.toFixed(0)}%)`).join('; ') || '–'}`, `Most-reported causes: ${causes.map((c) => `${c.label} (${c.pct.toFixed(0)}%)`).join('; ') || '–'}`),
     ] : [T('ข้อมูลยังไม่เพียงพอสำหรับการรายงานผล', 'Not enough data to report findings yet.')],

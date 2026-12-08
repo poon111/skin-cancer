@@ -38,7 +38,10 @@ function buildForm_(def) {
   form.setProgressBar(true);
   form.setConfirmationMessage('ขอบคุณที่ตอบแบบสำรวจ ข้อมูลของคุณช่วยให้โรงเรียนจราจรดีขึ้น');
   form.setAcceptingResponses(false);        // closed until the school approves
-  def.questions.forEach(function (q) { addQuestion_(form, q); });
+  def.questions.forEach(function (q) {
+    if (q.section && def.questions.indexOf(q) > 0) form.addPageBreakItem().setTitle(q.section);
+    addQuestion_(form, q);
+  });
   return form;
 }
 

@@ -14,7 +14,7 @@ Target: Mathayom 1–6 students; initial sample 200–300; the system scales to 
 | C / Form 3 | Post-trial evaluation | after an *approved* trial | repeats A's baseline items + satisfaction + solution tried |
 
 Anonymous (no sign-in, no e-mail, no free text identifiers). Surveys are kept distinct from daily observations; optional vehicle counts are separate records.
-*Note:* the questionnaire from the earlier "master prompt" was not available when the code was written; Form 1 follows the research questions — reconcile before launch.
+The full question list (Thai + English) is in `docs/QUESTIONNAIRE.md`. It was designed from the eight research questions plus distance/travel time (the earlier master-prompt questionnaire was not available), so compare it with any original before launch.
 
 ## 4. Collection schedule
 Morning 07:00–08:00, afternoon 16:30–17:30 (from the original worksheet; adjustable in Admin and `config.gs`), 5 normal school days. Avoid exams, holidays and special events unless recorded (Survey B "unusual conditions"; the validator warns about weekend dates and dates outside the configured period).

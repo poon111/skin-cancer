@@ -2,7 +2,7 @@ import type { TrafficRecord, SolutionKey } from '../types';
 import { SOLUTIONS } from './buckets';
 
 export const CSV_COLUMNS = [
-  'id', 'survey', 'synthetic', 'date', 'grade', 'method', 'session', 'arrival_slot', 'departure_slot',
+  'id', 'survey', 'synthetic', 'date', 'grade', 'method', 'pm_method', 'distance', 'travel_time', 'dropoff_place', 'session', 'arrival_slot', 'departure_slot',
   'morning_delay', 'afternoon_delay', 'pickup_wait', 'occupancy', 'dropoff_duration', 'severity',
   'causes', 'area', 'flex_arrival', 'carpool',
   ...SOLUTIONS.map((s) => `acc_${s.key}`),
@@ -11,7 +11,7 @@ export const CSV_COLUMNS = [
 
 export function recordToRow(r: TrafficRecord): Record<string, unknown> {
   const row: Record<string, unknown> = {
-    id: r.id, survey: r.survey, synthetic: r.synthetic ? 'TRUE' : 'FALSE', date: r.date, grade: r.grade, method: r.method,
+    id: r.id, survey: r.survey, synthetic: r.synthetic ? 'TRUE' : 'FALSE', date: r.date, grade: r.grade, method: r.method, pm_method: r.pmMethod, distance: r.distance, travel_time: r.travelTime, dropoff_place: r.dropoffPlace,
     session: r.session, arrival_slot: r.arrivalSlot, departure_slot: r.departureSlot, morning_delay: r.morningDelay,
     afternoon_delay: r.afternoonDelay, pickup_wait: r.pickupWait, occupancy: r.occupancy, dropoff_duration: r.dropoffDuration,
     severity: r.severity, causes: r.causes?.join('|'), area: r.area, flex_arrival: r.flexArrival, carpool: r.carpool,
@@ -33,6 +33,7 @@ export function rowToRecord(row: Record<string, string>): TrafficRecord {
   return {
     id: row.id, survey: row.survey as TrafficRecord['survey'], synthetic: row.synthetic === 'TRUE', date: row.date,
     grade: str(row.grade) as TrafficRecord['grade'], method: str(row.method) as TrafficRecord['method'],
+    pmMethod: str(row.pm_method) as TrafficRecord['pmMethod'], distance: str(row.distance) as TrafficRecord['distance'], travelTime: str(row.travel_time) as TrafficRecord['travelTime'], dropoffPlace: str(row.dropoff_place) as TrafficRecord['dropoffPlace'],
     session: str(row.session) as TrafficRecord['session'], arrivalSlot: str(row.arrival_slot), departureSlot: str(row.departure_slot),
     morningDelay: str(row.morning_delay) as TrafficRecord['morningDelay'], afternoonDelay: str(row.afternoon_delay) as TrafficRecord['afternoonDelay'],
     pickupWait: str(row.pickup_wait) as TrafficRecord['pickupWait'], occupancy: num(row.occupancy),

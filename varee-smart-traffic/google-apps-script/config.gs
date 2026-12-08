@@ -58,6 +58,9 @@ var SOLUTION_CHOICES = [
   ['stagger_arrival', 'กระจายเวลามาถึงโรงเรียน (สมัครใจ)'], ['shared_ride', 'เดินทางร่วมกัน (ได้รับความยินยอมจากผู้ปกครอง)'],
   ['separate_zones', 'แยกจุดส่งสั้น ๆ ออกจากจุดรอ'], ['pickup_coordination', 'ประสานเวลารับกลับบ้าน'], ['stagger_dismissal', 'กระจายเวลาออกจากโรงเรียน (สมัครใจ)']
 ];
+var DIST_CHOICES = [['lt1', 'น้อยกว่า 1 กม.'], ['1-3', '1–3 กม.'], ['3-5', '3–5 กม.'], ['5-10', '5–10 กม.'], ['gt10', 'มากกว่า 10 กม.']];
+var TRAVEL_CHOICES = [['lt10', 'น้อยกว่า 10 นาที'], ['10-20', '10–20 นาที'], ['20-30', '20–30 นาที'], ['30-45', '30–45 นาที'], ['gt45', 'มากกว่า 45 นาที']];
+var PLACE_CHOICES = [['inside_school', 'จอดส่งภายในบริเวณโรงเรียน'], ['at_gate', 'จอดส่งที่ประตู/ริมถนนหน้าโรงเรียน'], ['side_street', 'จอดส่งที่ถนนข้างเคียงแล้วเดินเข้าโรงเรียน'], ['far_walk', 'ลงรถไกลจากโรงเรียนแล้วเดินมา'], ['not_applicable', 'ไม่เกี่ยวข้อง (เดิน/ขี่เอง)']];
 var TRIED_CHOICES = SOLUTION_CHOICES.concat([['none', 'ไม่ทราบ / ไม่ได้เข้าร่วม']]);
 
 /**
@@ -70,27 +73,31 @@ function formDefs_() {
   var pmB = slotChoices_(VST.AFTERNOON, 'บ่าย ').map(function (c) { return ['pm|' + c[0], c[1]]; });
   var consent = { key: 'consent', type: 'consent', title: 'การยินยอมเข้าร่วม', help: VST.CONSENT_TEXT, required: true };
   var baseline = function () { return [
-    { key: 'grade', type: 'choice', title: 'ระดับชั้น', choices: GRADE_CHOICES, required: true },
-    { key: 'method', type: 'choice', title: 'วิธีเดินทางมาโรงเรียนหลักตอนเช้า', choices: METHOD_CHOICES, required: true },
-    { key: 'arrival_slot', type: 'choice', title: 'ปกติมาถึงโรงเรียนช่วงเวลาใด', choices: am, required: true },
+    { key: 'grade', section: 'ส่วนที่ 1 ข้อมูลทั่วไป', type: 'choice', title: 'ระดับชั้น', choices: GRADE_CHOICES, required: true },
+    { key: 'distance', type: 'choice', title: 'บ้านอยู่ห่างจากโรงเรียนประมาณเท่าใด', choices: DIST_CHOICES, required: true },
+    { key: 'method', section: 'ส่วนที่ 2 การเดินทาง', type: 'choice', title: 'วิธีเดินทางมาโรงเรียนหลักตอนเช้า', choices: METHOD_CHOICES, required: true },
+    { key: 'pm_method', type: 'choice', title: 'วิธีเดินทางกลับบ้านหลักตอนเย็น', choices: METHOD_CHOICES, required: true },
+    { key: 'travel_time', type: 'choice', title: 'ปกติใช้เวลาเดินทางจากบ้านถึงโรงเรียน (รวมเวลาที่ติดขัด) นานเท่าใด', choices: TRAVEL_CHOICES, required: true },
+    { key: 'arrival_slot', section: 'ส่วนที่ 3 เวลาและความล่าช้า', type: 'choice', title: 'ปกติมาถึงโรงเรียนช่วงเวลาใด', choices: am, required: true },
     { key: 'departure_slot', type: 'choice', title: 'ปกติออกจากโรงเรียนช่วงเวลาใด', choices: pm, required: true },
     { key: 'morning_delay', type: 'choice', title: 'ช่วงเช้า คุณเสียเวลาเพราะการจราจรติดขัดหน้าโรงเรียนเฉลี่ยกี่นาที', choices: TIME_CHOICES, required: true },
     { key: 'afternoon_delay', type: 'choice', title: 'ช่วงบ่าย คุณเสียเวลาเพราะการจราจรติดขัดหน้าโรงเรียนเฉลี่ยกี่นาที', choices: TIME_CHOICES, required: true },
     { key: 'pickup_wait', type: 'choice', title: 'ช่วงบ่าย รอรถมารับเฉลี่ยกี่นาที (ถ้าไม่มีคนมารับให้เลือก "ไม่ล่าช้า")', choices: TIME_CHOICES, required: true },
-    { key: 'occupancy', type: 'choice', title: 'ถ้ามีรถมาส่ง/รับ: มีนักเรียนโรงเรียนนี้ในรถคันเดียวกันรวมตัวคุณกี่คน (ข้ามได้ถ้าเดิน/จักรยาน)', choices: OCC_CHOICES, required: false },
+    { key: 'occupancy', section: 'ส่วนที่ 4 การรับ-ส่งนักเรียน', type: 'choice', title: 'ถ้ามีรถมาส่ง/รับ: มีนักเรียนโรงเรียนนี้ในรถคันเดียวกันรวมตัวคุณกี่คน (ข้ามได้ถ้าเดิน/จักรยาน)', choices: OCC_CHOICES, required: false },
+    { key: 'dropoff_place', type: 'choice', title: 'ปกติลงรถ/ขึ้นรถที่ใด', choices: PLACE_CHOICES, required: false },
     { key: 'dropoff_duration', type: 'choice', title: 'ถ้ามีรถมาส่ง: ใช้เวลาจอดส่งหน้าโรงเรียนประมาณเท่าใด (ข้ามได้)', choices: DROP_CHOICES, required: false },
-    { key: 'severity', type: 'scale', title: 'โดยรวม การจราจรหน้าโรงเรียนติดขัดมากเพียงใด (1 = น้อยมาก, 5 = มากที่สุด)', low: 1, high: 5, lowLabel: 'น้อยมาก', highLabel: 'มากที่สุด', required: true },
+    { key: 'severity', section: 'ส่วนที่ 5 ความคิดเห็นเรื่องการจราจร', type: 'scale', title: 'โดยรวม การจราจรหน้าโรงเรียนติดขัดมากเพียงใด (1 = น้อยมาก, 5 = มากที่สุด)', low: 1, high: 5, lowLabel: 'น้อยมาก', highLabel: 'มากที่สุด', required: true },
     { key: 'causes', type: 'checkbox', title: 'คุณคิดว่าสาเหตุของการจราจรติดขัดคืออะไร (เลือกได้หลายข้อ)', choices: CAUSE_CHOICES, required: true },
     { key: 'area', type: 'choice', title: 'บริเวณที่ติดขัดมากที่สุด', choices: VST.AREAS, required: true }
   ]; };
   var a = [consent].concat(baseline(), [
-    { key: 'flex_arrival', type: 'choice', title: 'ถ้าโรงเรียนอนุญาต คุณ/ครอบครัวสามารถปรับเวลามาถึงโรงเรียนได้มากที่สุดเท่าใด', choices: FLEX_CHOICES, required: true },
+    { key: 'flex_arrival', section: 'ส่วนที่ 6 ความยืดหยุ่นและแนวทางแก้ปัญหา', type: 'choice', title: 'ถ้าโรงเรียนอนุญาต คุณ/ครอบครัวสามารถปรับเวลามาถึงโรงเรียนได้มากที่สุดเท่าใด', choices: FLEX_CHOICES, required: true },
     { key: 'carpool', type: 'choice', title: 'สนใจเดินทางร่วมกับเพื่อนนักเรียนโดยได้รับความยินยอมจากผู้ปกครองหรือไม่', choices: YMN_CHOICES, required: true }
   ], SOLUTION_CHOICES.map(function (s) {
     return { key: 'acc_' + s[0], type: 'scale', title: 'คุณยอมรับแนวทางนี้เพียงใด: ' + s[1] + ' (1 = ไม่ยอมรับ, 5 = ยอมรับมาก)', low: 1, high: 5, lowLabel: 'ไม่ยอมรับ', highLabel: 'ยอมรับมาก', required: true };
   }));
   var b = [
-    { key: 'date', type: 'date', title: 'วันที่', required: true },
+    { key: 'date', section: 'บันทึกประจำวัน', type: 'date', title: 'วันที่', required: true },
     { key: 'slot', type: 'choice', title: 'ช่วงเวลาที่มาถึง/ออกจากโรงเรียน', choices: amB.concat(pmB), required: true },
     { key: 'method', type: 'choice', title: 'วิธีเดินทางวันนี้', choices: METHOD_CHOICES, required: true },
     { key: 'delay', type: 'choice', title: 'เสียเวลาเพราะการจราจรติดขัดกี่นาที', choices: TIME_CHOICES, required: true },
@@ -99,7 +106,7 @@ function formDefs_() {
     { key: 'grade', type: 'choice', title: 'ระดับชั้น (ไม่บังคับ)', choices: GRADE_CHOICES, required: false }
   ];
   var c = [consent].concat(baseline(), [
-    { key: 'satisfaction', type: 'scale', title: 'โดยรวมพึงพอใจกับแนวทางที่ทดลองใช้เพียงใด (1 = ไม่พอใจ, 5 = พอใจมาก)', low: 1, high: 5, lowLabel: 'ไม่พอใจ', highLabel: 'พอใจมาก', required: true },
+    { key: 'satisfaction', section: 'ส่วนที่ 6 ผลหลังการทดลอง', type: 'scale', title: 'โดยรวมพึงพอใจกับแนวทางที่ทดลองใช้เพียงใด (1 = ไม่พอใจ, 5 = พอใจมาก)', low: 1, high: 5, lowLabel: 'ไม่พอใจ', highLabel: 'พอใจมาก', required: true },
     { key: 'solution_tried', type: 'choice', title: 'แนวทางที่คุณเข้าร่วมทดลอง', choices: TRIED_CHOICES, required: true }
   ]);
   return {

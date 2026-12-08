@@ -117,7 +117,7 @@ function normalise_(survey, row, head, qs, rowNo) {
     rec.method = f.method; rec.unusual = f.unusual;
     return rec;
   }
-  rec.method = f.method; rec.arrivalSlot = f.arrival_slot; rec.departureSlot = f.departure_slot;
+  rec.method = f.method; rec.pmMethod = f.pm_method; rec.distance = f.distance; rec.travelTime = f.travel_time; rec.dropoffPlace = f.dropoff_place; rec.arrivalSlot = f.arrival_slot; rec.departureSlot = f.departure_slot;
   rec.morningDelay = f.morning_delay; rec.afternoonDelay = f.afternoon_delay; rec.pickupWait = f.pickup_wait;
   if (f.occupancy) rec.occupancy = Number(f.occupancy);
   rec.dropoffDuration = f.dropoff_duration; rec.severity = f.severity; rec.causes = f.causes; rec.area = f.area;

@@ -64,7 +64,7 @@ export default function Collect() {
       {!open && <Card className="border-amber-300 bg-amber-50 text-sm" data-testid="collect-locked">{t('โหมดตัวอย่าง: ยังส่งคำตอบไม่ได้ จะเปิดรับคำตอบหลังโรงเรียนอนุมัติและเชื่อมต่อ Google Sheets แล้วเท่านั้น', 'Preview only: submissions are disabled until the school has approved and Google Sheets is connected.')}</Card>}
       <p className="text-xs text-slate-500">{t('ห้ามกรอกชื่อ รหัสนักเรียน ที่อยู่ เบอร์โทร ทะเบียนรถ', 'Never enter names, student IDs, addresses, phone numbers or licence plates.')}</p>
       <div className="space-y-3">
-        {def.questions.map(field)}
+        {def.questions.map((q) => (<div key={q.key} className="space-y-3">{q.section && <h2 className="h2 mt-4" data-testid={`sec-${q.key}`}>{L(q.section)}</h2>}{field(q)}</div>))}
         <input type="text" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" value={hp} onChange={(e) => setHp(e.target.value)} />
       </div>
       {bad.length > 0 && <p className="text-sm text-bad" role="alert">{t('กรุณาตอบคำถามที่มี * ให้ครบ', 'Please answer all required (*) questions.')}</p>}

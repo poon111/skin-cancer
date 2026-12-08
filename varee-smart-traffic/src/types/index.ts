@@ -14,6 +14,9 @@ export type FlexKey = 'no' | '15' | '30' | '45';
 export type YesMaybeNo = 'yes' | 'maybe' | 'no';
 export type UnusualKey = 'none' | 'rain' | 'exam' | 'school_event' | 'accident_roadworks' | 'other';
 export type Session = 'morning' | 'afternoon';
+export type DistanceKey = 'lt1' | '1-3' | '3-5' | '5-10' | 'gt10';
+export type TravelKey = 'lt10' | '10-20' | '20-30' | '30-45' | 'gt45';
+export type PlaceKey = 'inside_school' | 'at_gate' | 'side_street' | 'far_walk' | 'not_applicable';
 
 /** One de-identified survey response (anonymous). Dates only – no timestamps, no identifiers. */
 export interface TrafficRecord {
@@ -24,6 +27,10 @@ export interface TrafficRecord {
   date: string; // YYYY-MM-DD
   grade?: Grade;
   method?: Method;
+  pmMethod?: Method; // afternoon way home
+  distance?: DistanceKey;
+  travelTime?: TravelKey;
+  dropoffPlace?: PlaceKey;
   session?: Session; // Survey B only
   arrivalSlot?: string; // 'before' | 'HH:MM' (interval start) | 'after'
   departureSlot?: string;

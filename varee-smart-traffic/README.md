@@ -43,7 +43,7 @@ docs/ PROJECT_PROPOSAL.md RESEARCH_METHODOLOGY.md GOOGLE_FORMS_SETUP.md DEPLOYME
 
 ## What is blocked and why (needs the team / school)
 1. **Creating the real Google Forms + Sheet** – requires running `setupAll()` in the team's Google account (authorisation can't be done from here). Forms are created *closed*.
-2. **Questionnaire text** – the "previous master prompt" questionnaire was not available in this session. Form 1 was built from the eight research questions in the brief; compare it with the original and edit `config.gs` if it differs.
+2. **Questionnaire** – a complete 48-question set was designed (see `docs/QUESTIONNAIRE.md`); it is identical in Google Forms and the in-app collector (enforced by a test). Review it with the supervising teacher before launch.
 3. **School approval** – forms must not be opened, shared or turned into QR codes before approval (the app locks QR generation until approval is recorded in Admin).
 4. **Verified facts** – entrance names, road widths, traffic directions, vehicle capacity, student population, service positions, regulations, arrival/dismissal times. The app stores `null` for these; the simulation uses clearly-labelled *adjustable assumptions* until confirmed.
 5. **Map image** – the official map was not bundled (unverified/rights). An administrator uploads a school-approved image in *Map → Configure zones*.

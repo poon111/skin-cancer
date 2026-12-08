@@ -1,4 +1,4 @@
-import type { DropBucket, Grade, Method, SolutionKey, TimeBucket, TrafficRecord, UnusualKey, CauseKey, FlexKey } from '../types';
+import type { DistanceKey, PlaceKey, TravelKey, DropBucket, Grade, Method, SolutionKey, TimeBucket, TrafficRecord, UnusualKey, CauseKey, FlexKey } from '../types';
 import { GRADES, isVehicleMethod } from '../utils/buckets';
 import { windowSlots } from '../utils/time';
 
@@ -68,7 +68,13 @@ function generate(o: GenOpts): TrafficRecord[] {
     const acceptance: Partial<Record<SolutionKey, 1 | 2 | 3 | 4 | 5>> = {
       stagger_arrival: lk(3.0), shared_ride: lk(2.6), separate_zones: lk(3.9), pickup_coordination: lk(3.7), stagger_dismissal: lk(3.1),
     };
+    const distance = pick<DistanceKey>(method === 'walk' ? [['lt1', 80], ['1-3', 20]] : method === 'bicycle' ? [['lt1', 50], ['1-3', 50]] : [['lt1', 8], ['1-3', 30], ['3-5', 30], ['5-10', 22], ['gt10', 10]]);
+    const dIdx = ['lt1', '1-3', '3-5', '5-10', 'gt10'].indexOf(distance);
+    const travelTime = (['lt10', '10-20', '20-30', '30-45', 'gt45'] as TravelKey[])[Math.min(4, Math.max(0, Math.round(dIdx * 0.8 + peakA * 0.8 + gauss() * 0.5)))];
+    const pmMethod = r() < 0.85 ? method : pick<Method>([['parent_car', 30], ['parent_motorcycle', 25], ['public_transit', 20], ['walk', 15], ['other', 10]]);
+    const dropoffPlace = veh ? pick<PlaceKey>([['at_gate', 52], ['inside_school', 22], ['side_street', 16], ['far_walk', 10]]) : 'not_applicable';
     const rec: TrafficRecord = {
+      pmMethod, distance, travelTime, dropoffPlace,
       id: `${o.survey}-DEMO-${String(i + 1).padStart(4, '0')}`, survey: o.survey, synthetic: true, date: o.dates[i % o.dates.length],
       grade: GRADES[Math.floor(r() * 6)] as Grade, method, arrivalSlot, departureSlot, morningDelay, afternoonDelay, pickupWait,
       occupancy: veh ? occupancy : undefined, dropoffDuration: dropSec ? bucketDrop(dropSec) : undefined, severity, causes,

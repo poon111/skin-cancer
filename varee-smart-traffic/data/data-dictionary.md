@@ -12,6 +12,10 @@ All records are **anonymous**. No names, student IDs, addresses, phone numbers, 
 | `date` | all | `YYYY-MM-DD` | B: the observed day. A/C: day of submission |
 | `grade` | A,C (B optional) | `M1`…`M6` | Mathayom level |
 | `method` | all | `walk` `bicycle` `motorcycle_self` `parent_car` `parent_motorcycle` `private_van` `songthaew` `public_transit` `taxi_app` `other` | main transport method. Vehicle-demand methods: `parent_car`, `parent_motorcycle`, `private_van`, `songthaew`, `taxi_app` |
+| `pm_method` | A,C | same values as `method` | main way home in the afternoon |
+| `distance` | A,C | `lt1` `1-3` `3-5` `5-10` `gt10` | home-to-school distance (km range) |
+| `travel_time` | A,C | `lt10` `10-20` `20-30` `30-45` `gt45` | usual door-to-door travel time (minutes) |
+| `dropoff_place` | A,C | `inside_school` `at_gate` `side_street` `far_walk` `not_applicable` | where the student gets out of / into the vehicle (generic arrangements — no entrance names assumed) |
 | `session` | B | `morning` `afternoon` | derived from the chosen time slot |
 | `arrival_slot` | A,B(morning),C | `before`, `HH:MM`, `after` | start of the 15-minute interval in the morning window (configurable) |
 | `departure_slot` | A,B(afternoon),C | same | afternoon window interval |

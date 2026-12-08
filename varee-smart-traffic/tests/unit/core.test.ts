@@ -10,6 +10,7 @@ import { generateRecommendations } from '../../src/recommendations/engine';
 import { evaluate } from '../../src/analytics/evaluation';
 import { validateRecords } from '../../src/utils/validation';
 import { windowSlots } from '../../src/utils/time';
+import { delayByPlace, distanceDistribution, placeDistribution } from '../../src/analytics/aggregate';
 import type { TrafficRecord } from '../../src/types';
 
 const S = DEFAULT_SETTINGS;
@@ -117,5 +118,18 @@ describe('evaluation', () => {
   it('reports no change without post data', () => {
     const e = evaluate(all.filter((r) => r.survey === 'A'), [], S);
     expect(e.hasPost).toBe(false); expect(e.metrics.every((m) => m.changePct === undefined)).toBe(true);
+  });
+});
+
+describe('new questionnaire fields', () => {
+  const a = all.filter((r) => r.survey === 'A');
+  it('demo baseline includes distance, travel time, afternoon method and drop-off place', () => {
+    expect(a.every((r) => r.distance && r.travelTime && r.pmMethod && r.dropoffPlace)).toBe(true);
+    expect(distanceDistribution(a, 5).reduce((x, y) => x + y.count, 0)).toBe(a.length);
+  });
+  it('drop-off arrangement analysis only covers vehicle users and hides small groups', () => {
+    const p = placeDistribution(a, 5);
+    expect(p.find((x) => x.key === ('not_applicable' as string))).toBeUndefined();
+    for (const x of delayByPlace(a, 5)) expect(x.n === 0 || x.morning === undefined || x.n >= 5).toBe(true);
   });
 });
