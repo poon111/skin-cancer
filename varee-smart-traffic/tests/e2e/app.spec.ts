@@ -15,6 +15,7 @@ test.describe('Varee Smart Traffic (demo mode)', () => {
     await expect(page.getByTestId('method-chart')).toBeVisible();
     await page.getByLabel('survey').selectOption('C');
     await page.getByLabel('method').selectOption('taxi_app');
+    await page.getByLabel('grade').selectOption('M1');
     await expect(page.getByTestId('too-few')).toBeVisible();
   });
 
