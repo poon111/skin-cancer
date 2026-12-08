@@ -1,39 +1,59 @@
 /**
  * Web-app API for the Varee Smart Traffic dashboard.
- *  - GET  ?action=status      -> public aggregate counts only
- *  - POST {action, token, payload} (Content-Type text/plain to avoid CORS pre-flight)
- *      ping | records | getSettings | saveSettings* | getObservations | addObservation* | sync*   (* = admin only)
+ *  - GET  (no params)         -> serves the web app (HTML file "index")
+ *  - GET  ?action=status      -> public aggregate counts + public config
+ *  - google.script.run.vstApi(json) (used by the page) or POST {action, token, payload}
+ *      status | submit (public) | ping | records | getSettings | getObservations | saveSettings* | addObservation* | sync*   (* = admin only)
  *
  * Secrets live ONLY in Script Properties: ADMIN_TOKEN, MEMBER_TOKEN. Nothing secret is sent to the browser.
  * Response-level rows contain NO timestamp, e-mail or free text – only categorical answers and the date.
  */
 function doGet(e) {
-  var action = (e && e.parameter && e.parameter.action) || 'status';
-  if (action !== 'status') return json_({ error: 'use POST' });
-  var res = readAllRecords_();
-  var counts = { A: 0, B: 0, C: 0 }, last = null;
-  res.records.forEach(function (r) { counts[r.survey]++; if (!last || r.date > last) last = r.date; });
-  return json_({ counts: counts, lastDate: last });
+  var action = e && e.parameter && e.parameter.action;
+  if (action === 'status') return json_(handle_({ action: 'status' }));
+  // Default: serve the Varee Smart Traffic web app (file "index" = built single-file frontend)
+  // ?p=collect/A opens a page directly (used by QR codes). Hash fragments are NOT passed into Apps Script pages.
+  var route = String((e && e.parameter && e.parameter.p) || '').replace(/[^a-z\/]/g, '').slice(0, 30);
+  return HtmlService.createHtmlOutputFromFile('index')
+    .append('<script>window.__VST_ROUTE__=' + JSON.stringify(route) + ';</script>')
+    .setTitle('Varee Smart Traffic')
+    .addMetaTag('viewport', 'width=device-width, initial-scale=1')
+    .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
 }
 
+/** Called by the web page through google.script.run (no CORS, no URL needed). */
+function vstApi(requestJson) { return JSON.stringify(handle_(JSON.parse(requestJson))); }
+
+/** Same API over plain HTTP (used only when the frontend is hosted elsewhere). */
 function doPost(e) {
+  try { return json_(handle_(JSON.parse(e.postData.contents))); }
+  catch (err) { return json_({ error: String(err && err.message || err) }); }
+}
+
+/** Public (no token): status, submit.  Members: ping, records, getSettings, getObservations.  Admin: saveSettings, addObservation, sync. */
+function handle_(body) {
   try {
-    var body = JSON.parse(e.postData.contents);
-    if (body.action === 'submit') return json_(submit_(body.payload));   // public, anonymous, only while collection is open
+    if (body.action === 'status') {
+      var res = readAllRecords_(), counts = { A: 0, B: 0, C: 0 }, last = null;
+      res.records.forEach(function (r) { counts[r.survey]++; if (!last || r.date > last) last = r.date; });
+      // Non-sensitive public configuration so students' devices use the same windows/areas as the forms.
+      return { counts: counts, lastDate: last, config: { webAppUrl: ScriptApp.getService().getUrl(), collectionOpen: PropertiesService.getScriptProperties().getProperty('COLLECTION_OPEN') === 'true', morning: VST.MORNING, afternoon: VST.AFTERNOON, intervalMin: VST.INTERVAL_MIN, areas: VST.AREAS.map(function (a) { return { key: a[0], label: a[1] }; }) } };
+    }
+    if (body.action === 'submit') return submit_(body.payload);   // public, anonymous, only while collection is open
     var role = roleFor_(body.token);
-    if (!role) return json_({ error: 'unauthorized' });
+    if (!role) return { error: 'unauthorized' };
     var admin = role === 'admin';
     switch (body.action) {
-      case 'ping': return json_({ ok: true, role: role });
-      case 'records': var r = readAllRecords_(); return json_({ records: r.records, fetchedAt: new Date().toISOString() });
-      case 'getSettings': return json_({ settings: JSON.parse(PropertiesService.getScriptProperties().getProperty('SETTINGS_JSON') || 'null') });
-      case 'getObservations': return json_({ observations: readObservations_() });
-      case 'saveSettings': requireAdmin_(admin); PropertiesService.getScriptProperties().setProperty('SETTINGS_JSON', JSON.stringify(body.payload)); return json_({ ok: true });
-      case 'addObservation': requireAdmin_(admin); addObservation_(body.payload); return json_({ ok: true });
-      case 'sync': requireAdmin_(admin); var s = readAllRecords_(); var c = { A: 0, B: 0, C: 0 }; s.records.forEach(function (x) { c[x.survey]++; }); return json_({ ok: true, counts: c, rejected: s.rejected });
-      default: return json_({ error: 'unknown action' });
+      case 'ping': return { ok: true, role: role };
+      case 'records': return { records: readAllRecords_().records, fetchedAt: new Date().toISOString() };
+      case 'getSettings': return { settings: JSON.parse(PropertiesService.getScriptProperties().getProperty('SETTINGS_JSON') || 'null') };
+      case 'getObservations': return { observations: readObservations_() };
+      case 'saveSettings': requireAdmin_(admin); PropertiesService.getScriptProperties().setProperty('SETTINGS_JSON', JSON.stringify(body.payload)); return { ok: true };
+      case 'addObservation': requireAdmin_(admin); addObservation_(body.payload); return { ok: true };
+      case 'sync': requireAdmin_(admin); var s = readAllRecords_(); var c = { A: 0, B: 0, C: 0 }; s.records.forEach(function (x) { c[x.survey]++; }); return { ok: true, counts: c, rejected: s.rejected };
+      default: return { error: 'unknown action' };
     }
-  } catch (err) { return json_({ error: String(err && err.message || err) }); }
+  } catch (err) { return { error: String(err && err.message || err) }; }
 }
 
 function json_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }

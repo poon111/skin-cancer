@@ -20,6 +20,9 @@ VST collects anonymous transportation data from students (Google Forms → Googl
 | Real Google Forms / Sheets / QR codes | ⏳ **blocked on a Google account + school approval** (see below) |
 | Verified school facts (entrances, road sizes, population, capacity, regulations) | ⏳ **not invented** – configurable and empty until the school confirms |
 
+## Easiest path — everything on Google
+Follow **docs/APPS_SCRIPT_ONLY_SETUP.md**: create a Sheet → Extensions → Apps Script → paste the files (incl. the built `google-apps-script/index.html`) → run `setupAll()` → Deploy as Web app. The website, the questionnaires and the data all stay in your Google account.
+
 ## Quick start
 ```bash
 npm install

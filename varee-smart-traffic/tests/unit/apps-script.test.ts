@@ -63,4 +63,22 @@ describe('Apps Script normalisation', () => {
     const rec = g.normalise_('B', rows[0], head, qs, 2);
     expect(rec).toMatchObject({ session: 'afternoon', departureSlot: '16:45', afternoonDelay: '11-15', method: 'parent_car' });
   });
+  it('status is public and exposes only counts + non-sensitive config; protected actions need a token', () => {
+    const props: Record<string, string> = { ADMIN_TOKEN: 'adm-token', MEMBER_TOKEN: 'mem-token', COLLECTION_OPEN: 'false' };
+    const g = load({
+      PropertiesService: { getScriptProperties: () => ({ getProperty: (k: string) => props[k] ?? null, setProperty: (k: string, v: string) => { props[k] = v; } }) },
+      ScriptApp: { getService: () => ({ getUrl: () => 'https://script.google.com/x/exec' }) },
+    });
+    (g as any).readAllRecords_ = () => ({ records: [{ survey: 'A', date: '2026-01-12' }], rejected: 0, problems: [] });
+    const st = g.handle_({ action: 'status' });
+    expect(st.counts).toEqual({ A: 1, B: 0, C: 0 });
+    expect(st.config.collectionOpen).toBe(false);
+    expect(JSON.stringify(st)).not.toMatch(/token/i);
+    expect(g.handle_({ action: 'records' })).toEqual({ error: 'unauthorized' });
+    expect(g.handle_({ action: 'records', token: 'wrong' })).toEqual({ error: 'unauthorized' });
+    expect(g.handle_({ action: 'records', token: 'mem-token' }).records.length).toBe(1);
+    expect(g.handle_({ action: 'saveSettings', token: 'mem-token', payload: {} })).toEqual({ error: 'admin only' });
+    expect(g.handle_({ action: 'ping', token: 'adm-token' })).toEqual({ ok: true, role: 'admin' });
+    expect(JSON.parse(g.vstApi(JSON.stringify({ action: 'ping', token: 'mem-token' })))).toEqual({ ok: true, role: 'member' });
+  });
 });

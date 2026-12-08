@@ -6,6 +6,9 @@ import './index.css';
 import App from './App';
 import { DataProvider } from './services/DataContext';
 
+const startRoute = (window as unknown as { __VST_ROUTE__?: string }).__VST_ROUTE__;
+if (startRoute && !window.location.hash) window.location.hash = `#/${startRoute}`;
+
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
     <HashRouter>

@@ -3,20 +3,27 @@ function getOrCreateSpreadsheet_() {
   var props = PropertiesService.getScriptProperties();
   var id = props.getProperty('SPREADSHEET_ID');
   if (id) return SpreadsheetApp.openById(id);
-  var ss = SpreadsheetApp.create(VST.SPREADSHEET_NAME);
+  // Script opened from a Sheet (Extensions → Apps Script): use THAT sheet.
+  var bound = SpreadsheetApp.getActiveSpreadsheet();
+  var ss = bound || SpreadsheetApp.create(VST.SPREADSHEET_NAME);
   props.setProperty('SPREADSHEET_ID', ss.getId());
-  var obs = ss.insertSheet(VST.SHEETS.OBS);
-  obs.appendRow(['id', 'date', 'period', 'slot', 'vehicleCount', 'note']);
-  obs.setFrozenRows(1);
-  var meta = ss.insertSheet(VST.SHEETS.META);
-  meta.appendRow(['key', 'value']);
-  meta.appendRow(['created', new Date().toISOString()]);
-  meta.appendRow(['note', 'Raw form responses are restricted to project members and supervising teachers. Do not share this spreadsheet publicly.']);
+  if (!ss.getSheetByName(VST.SHEETS.OBS)) {
+    var obs = ss.insertSheet(VST.SHEETS.OBS);
+    obs.appendRow(['id', 'date', 'period', 'slot', 'vehicleCount', 'note']);
+    obs.setFrozenRows(1);
+  }
+  if (!ss.getSheetByName(VST.SHEETS.META)) {
+    var meta = ss.insertSheet(VST.SHEETS.META);
+    meta.appendRow(['key', 'value']);
+    meta.appendRow(['created', new Date().toISOString()]);
+    meta.appendRow(['note', 'Raw form responses are restricted to project members and supervising teachers. Do not share this spreadsheet publicly.']);
+  }
   return ss;
 }
 
 function removeDefaultSheet_(ss) {
   var s = ss.getSheetByName('Sheet1') || ss.getSheetByName('ชีต1');
+  if (s && s.getLastRow() > 0) return; // never delete a sheet that has data
   if (s && ss.getSheets().length > 1) ss.deleteSheet(s);
 }
 

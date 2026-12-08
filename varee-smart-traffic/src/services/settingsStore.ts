@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react';
+import './apiClient';
 import { DEFAULT_SETTINGS } from '../config/defaults';
 import type { MapZone, Settings, VehicleObservation } from '../types';
 
@@ -7,7 +8,7 @@ const OBS_KEY = 'vst.observations.v1';
 const ZONES_KEY = 'vst.zones.v1';
 const MAP_KEY = 'vst.mapimage.v1';
 
-const hasLS = () => typeof localStorage !== 'undefined';
+const hasLS = () => { try { return typeof localStorage !== 'undefined' && !!localStorage; } catch { return false; } };
 const load = <T,>(k: string, fallback: T): T => {
   if (!hasLS()) return fallback;
   try { const s = localStorage.getItem(k); return s ? (JSON.parse(s) as T) : fallback; } catch { return fallback; }
@@ -28,7 +29,8 @@ function merge(base: Settings, over: Partial<Settings>): Settings {
   };
 }
 
-let settings: Settings = merge(DEFAULT_SETTINGS, load<Partial<Settings>>(KEY, {}));
+const gasDefault: Partial<Settings> = typeof window !== 'undefined' && window.google?.script?.run ? { dataMode: 'live' } : {};
+let settings: Settings = merge(merge(DEFAULT_SETTINGS, gasDefault), load<Partial<Settings>>(KEY, {}));
 let observations: VehicleObservation[] = load(OBS_KEY, []);
 let zones: MapZone[] = load(ZONES_KEY, []);
 const subs = new Set<() => void>();

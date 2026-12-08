@@ -6,3 +6,4 @@ test-results
 playwright-report
 .clasp.json
 .clasprc.json
+dist-gas

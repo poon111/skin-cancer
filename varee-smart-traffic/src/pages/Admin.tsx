@@ -134,7 +134,7 @@ export default function Admin() {
             <F k="form1Url" label={t('แบบ 1: แบบสำรวจพฤติกรรมการเดินทาง (Survey A)', 'Form 1: Travel behaviour (Survey A)')} />
             <F k="form2Url" label={t('แบบ 2: บันทึกประสบการณ์การจราจรประจำวัน (Survey B)', 'Form 2: Daily traffic log (Survey B)')} />
             <F k="form3Url" label={t('แบบ 3: ประเมินผลหลังทดลอง (Survey C)', 'Form 3: Post-trial evaluation (Survey C)')} />
-            <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={s.forms.approved} onChange={(e) => updateSettings({ forms: { ...s.forms, approved: e.target.checked } })} data-testid="approve" />{t('โรงเรียนอนุมัติให้เผยแพร่แบบสำรวจแล้ว', 'School has approved distribution of the surveys')}</label>
+            <label className="flex items-center gap-2 text-sm"><input type="checkbox" disabled={d.mode === 'live'} checked={s.forms.approved} onChange={(e) => updateSettings({ forms: { ...s.forms, approved: e.target.checked } })} data-testid="approve" />{d.mode === 'live' ? t('เปิดรับคำตอบ — ควบคุมจาก Apps Script: openCollection() / closeCollection()', 'Collection open — controlled in Apps Script: openCollection() / closeCollection()') : t('โรงเรียนอนุมัติให้เผยแพร่แบบสำรวจแล้ว', 'School has approved distribution of the surveys')}</label>
             <div><label className="label">{t('บันทึกการอนุมัติ (ผู้อนุมัติ/วันที่/เงื่อนไขความยินยอม)', 'Approval record (approver / date / consent conditions)')}</label><input className="input" value={s.forms.approvalNote} onChange={(e) => updateSettings({ forms: { ...s.forms, approvalNote: e.target.value } })} /></div>
             <p className="text-xs text-slate-500">{t('ฟอร์มที่สร้างจากสคริปต์ปิดรับคำตอบไว้ก่อน เปิดรับได้ด้วยฟังก์ชัน openForms() หลังได้รับอนุมัติ', 'Forms created by the script start closed. Open them with openForms() after approval.')}</p>
           </Card>
@@ -143,7 +143,7 @@ export default function Admin() {
             {s.forms.approved ? (
               <div className="flex flex-wrap gap-6" data-testid="qr-area">
                 {s.forms.form1Url && <QR url={s.forms.form1Url} label="Form1" />}{s.forms.form2Url && <QR url={s.forms.form2Url} label="Form2" />}{s.forms.form3Url && <QR url={s.forms.form3Url} label="Form3" />}
-                {(['A', 'B', 'C'] as const).map((k) => <QR key={k} url={`${location.origin}${location.pathname}#/collect/${k}`} label={`App-${k}`} />)}
+                {(['A', 'B', 'C'] as const).map((k) => <QR key={k} url={d.status?.config?.webAppUrl ? `${d.status.config.webAppUrl}?p=collect/${k}` : `${location.origin}${location.pathname}#/collect/${k}`} label={`App-${k}`} />)}
                 {!s.forms.form1Url && !s.forms.form2Url && !s.forms.form3Url && <p className="text-sm text-slate-500">{t('(ไม่ได้ใส่ลิงก์ Google Forms — ใช้ QR ของแบบสำรวจในแอปด้านบน)', '(No Google Forms links — use the in-app collector QR codes.)')}</p>}
               </div>
             ) : <p className="text-sm text-slate-600" data-testid="qr-locked">{t('สร้าง QR ได้หลังจากสร้างฟอร์มจริงและได้รับการอนุมัติจากโรงเรียนเท่านั้น', 'QR codes are generated only after the real forms exist and the school has approved them.')}</p>}
