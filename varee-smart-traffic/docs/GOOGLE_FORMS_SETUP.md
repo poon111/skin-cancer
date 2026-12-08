@@ -36,3 +36,10 @@ Temporarily call `openForms()` only if the supervising teacher agrees to a team-
 
 ## 7. If you edit a form later
 The API maps columns by **question title** and answers by **choice label**. If you rename a question or choice in the Forms editor, update `config.gs` identically, otherwise that column will be ignored/rejected (see `validateAll()` and Admin → Validation).
+
+## 8. Built-in data collector (alternative to Google Forms links)
+The web app also contains the three surveys at `#/collect/A`, `#/collect/B`, `#/collect/C` (same questions, same keys). Submissions go to the Apps Script `submit` action and are appended to the same `Form1/2/3_Responses` sheets, so analytics treat both sources identically.
+* **Closed by default.** Run `openCollection()` in Apps Script only after written school approval (`closeCollection()` stops it instantly). The web app also needs live mode + the approval box ticked in Admin → Surveys, otherwise it shows a preview with Submit disabled.
+* Server-side checks: consent required, every answer must be one of the allowed choices, unknown fields ignored, a daily cap (3000), script lock against concurrent writes. No names/IDs/e-mail/timestamps are returned by the read API.
+* Admin → Surveys shows QR codes for these in-app links once approval is recorded.
+* The endpoint is public by design (students must be able to submit without signing in); the only protection is the open/closed switch and validation, so close it when collection ends.

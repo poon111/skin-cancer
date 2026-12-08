@@ -83,3 +83,15 @@ test.describe('Varee Smart Traffic (demo mode)', () => {
     expect(overflow).toBe(false);
   });
 });
+
+test.describe('Data collector', () => {
+  test('preview in demo mode: renders, validates required answers, cannot submit', async ({ page }) => {
+    await page.goto('/#/collect/A');
+    await expect(page.getByTestId('collect-locked')).toBeVisible();
+    await expect(page.getByTestId('q-consent')).toBeVisible();
+    await expect(page.getByTestId('q-severity')).toBeVisible();
+    await expect(page.getByTestId('submit')).toBeDisabled();
+    await page.goto('/#/collect/B');
+    await expect(page.getByTestId('q-slot')).toContainText('07:30');
+  });
+});

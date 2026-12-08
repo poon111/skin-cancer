@@ -12,7 +12,8 @@ export default function Home() {
   const d = useData();
   const counts = d.mode === 'live' && d.status ? d.status.counts : { A: d.records.filter((r) => r.survey === 'A').length, B: d.records.filter((r) => r.survey === 'B').length, C: d.records.filter((r) => r.survey === 'C').length };
   const lastDate = d.mode === 'live' ? d.status?.lastDate : uniqueDates(d.records).slice(-1)[0];
-  const open = s.forms.approved && s.forms.form1Url;
+  const inApp = s.forms.approved && d.mode === 'live';
+  const open = inApp || (s.forms.approved && s.forms.form1Url);
   const objectives = [
     t('ทราบว่าการจราจรติดขัดรุนแรงที่สุดเมื่อใด', 'Find when congestion is most severe'),
     t('ทราบว่าวิธีเดินทางใดสร้างความต้องการรถมากที่สุด', 'Find which transport methods drive vehicle demand'),
@@ -28,7 +29,9 @@ export default function Home() {
             'A Mathayom 4 student research project that uses real transportation data from students (via Google Forms) to understand why congestion occurs around the school and to propose low-cost behavioural improvements without major construction.')}
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
-          {open ? (
+          {inApp ? (
+            <Link className="btn bg-white text-brand-900 hover:bg-brand-50" to="/collect/A">{t('เปิดแบบสอบถามนักเรียน', 'Open the student questionnaire')}</Link>
+          ) : open ? (
             <a className="btn bg-white text-brand-900 hover:bg-brand-50" href={s.forms.form1Url} target="_blank" rel="noreferrer">{t('เปิดแบบสอบถามนักเรียน', 'Open the student questionnaire')}</a>
           ) : (
             <button className="btn bg-white/70 text-brand-900" disabled title={t('รอการอนุมัติจากโรงเรียน', 'Waiting for school approval')}>{t('เปิดแบบสอบถามนักเรียน', 'Open the student questionnaire')}</button>

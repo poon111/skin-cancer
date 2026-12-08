@@ -30,6 +30,7 @@ function setupAll() {
   var props = PropertiesService.getScriptProperties();
   if (!props.getProperty('ADMIN_TOKEN')) Logger.log('TODO: add Script property ADMIN_TOKEN');
   if (!props.getProperty('MEMBER_TOKEN')) Logger.log('TODO: add Script property MEMBER_TOKEN');
+  Logger.log('In-app collector stays CLOSED until you run openCollection() after written school approval.');
   Logger.log('Next: deploy as Web app (Execute as: Me, Access: Anyone) and copy the /exec URL to VITE_API_URL.');
 }
 

@@ -30,3 +30,6 @@ VST is a **student research project**, not an official school service. Language 
 ## Troubleshooting
 * *Too few responses*: broaden filters. * *Insufficient data for recommendations*: fewer than 30 baseline responses.
 * *Unauthorized*: wrong token. * *Records missing*: Admin → Validation (rows may be rejected for invalid values) or a form question/choice was renamed (see GOOGLE_FORMS_SETUP §7).
+
+## Data collector (students)
+Open `#/collect/A` (once), `#/collect/B` (optional daily log, < 1 minute) or `#/collect/C` (after an approved trial). It is anonymous; tick the consent box, answer the starred questions, press Submit. Before school approval the page is a preview and Submit is disabled.

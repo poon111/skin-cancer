@@ -16,6 +16,7 @@ VST collects anonymous transportation data from students (Google Forms → Googl
 | Analytics, privacy suppression, simulation, rule-based recommendations, before/after evaluation, report (PDF/CSV) | ✅ built, unit-tested (Vitest) and e2e-tested (Playwright) |
 | Google Apps Script (forms, sheets, API, validation) | ✅ written and syntax/logic-checked locally; **must be run by the team in their Google account** |
 | Synthetic demo data | ✅ clearly labelled, never mixed with real data |
+| Built-in anonymous data collector (`#/collect/A|B|C`) → Apps Script → Sheets | ✅ built; closed until `openCollection()` after school approval |
 | Real Google Forms / Sheets / QR codes | ⏳ **blocked on a Google account + school approval** (see below) |
 | Verified school facts (entrances, road sizes, population, capacity, regulations) | ⏳ **not invented** – configurable and empty until the school confirms |
 

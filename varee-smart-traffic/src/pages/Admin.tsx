@@ -143,7 +143,8 @@ export default function Admin() {
             {s.forms.approved ? (
               <div className="flex flex-wrap gap-6" data-testid="qr-area">
                 {s.forms.form1Url && <QR url={s.forms.form1Url} label="Form1" />}{s.forms.form2Url && <QR url={s.forms.form2Url} label="Form2" />}{s.forms.form3Url && <QR url={s.forms.form3Url} label="Form3" />}
-                {!s.forms.form1Url && !s.forms.form2Url && !s.forms.form3Url && <p className="text-sm text-slate-500">{t('ใส่ลิงก์ฟอร์มก่อน', 'Enter form links first.')}</p>}
+                {(['A', 'B', 'C'] as const).map((k) => <QR key={k} url={`${location.origin}${location.pathname}#/collect/${k}`} label={`App-${k}`} />)}
+                {!s.forms.form1Url && !s.forms.form2Url && !s.forms.form3Url && <p className="text-sm text-slate-500">{t('(ไม่ได้ใส่ลิงก์ Google Forms — ใช้ QR ของแบบสำรวจในแอปด้านบน)', '(No Google Forms links — use the in-app collector QR codes.)')}</p>}
               </div>
             ) : <p className="text-sm text-slate-600" data-testid="qr-locked">{t('สร้าง QR ได้หลังจากสร้างฟอร์มจริงและได้รับการอนุมัติจากโรงเรียนเท่านั้น', 'QR codes are generated only after the real forms exist and the school has approved them.')}</p>}
           </Card>

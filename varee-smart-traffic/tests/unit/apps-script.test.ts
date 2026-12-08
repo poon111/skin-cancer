@@ -3,10 +3,10 @@ import vm from 'node:vm';
 import { describe, expect, it } from 'vitest';
 
 /** Loads the Apps Script sources in a sandbox to check that sheet rows normalise into the app's record shape. */
-function load() {
+function load(extra: Record<string, unknown> = {}) {
   const dir = new URL('../../google-apps-script/', import.meta.url);
   const code = ['config.gs', 'validation.gs', 'api.gs'].map((f) => readFileSync(new URL(f, dir), 'utf8')).join('\n');
-  const ctx: Record<string, unknown> = { Utilities: { formatDate: (d: Date) => new Date(d).toISOString().slice(0, 10) } };
+  const ctx: Record<string, unknown> = { Utilities: { formatDate: (d: Date) => new Date(d).toISOString().slice(0, 10) }, ...extra };
   vm.createContext(ctx);
   vm.runInContext(code, ctx);
   return ctx as Record<string, (...a: unknown[]) => any>;
@@ -40,5 +40,27 @@ describe('Apps Script normalisation', () => {
   it('slot choices follow the configured windows', () => {
     const g = load();
     expect(g.slotChoices_({ start: '07:00', end: '08:00' }).map((c: string[]) => c[0])).toEqual(['before', '07:00', '07:15', '07:30', '07:45', 'after']);
+  });
+  it('in-app collector: closed by default, validates, appends a Forms-compatible row', () => {
+    const rows: unknown[][] = [];
+    const props: Record<string, string> = {};
+    const g = load({
+      PropertiesService: { getScriptProperties: () => ({ getProperty: (k: string) => props[k] ?? null, setProperty: (k: string, v: string) => { props[k] = v; } }) },
+      LockService: { getScriptLock: () => ({ waitLock() {}, releaseLock() {} }) },
+      CacheService: { getScriptCache: () => ({ get: () => null, put() {} }) },
+    });
+    (g as any).getOrCreateSpreadsheet_ = () => ({ getSheetByName: () => ({ appendRow: (r: unknown[]) => rows.push(r) }) });
+    expect(() => g.submit_({ survey: 'B', answers: {} })).toThrow('closed');
+    props.COLLECTION_OPEN = 'true';
+    expect(() => g.submit_({ survey: 'B', answers: { date: '2026-01-13' } })).toThrow('missing');
+    expect(() => g.submit_({ survey: 'B', answers: { date: '2026-01-13', slot: 'am|99:99', method: 'walk', delay: '0', unusual: ['none'] } })).toThrow('invalid');
+    expect(() => g.submit_({ survey: 'A', answers: {} })).toThrow('consent');
+    expect(g.submit_({ survey: 'B', answers: { date: '2026-01-13', slot: 'pm|16:45', method: 'parent_car', delay: '11-15', unusual: ['none'], ignored: 'x' } })).toEqual({ ok: true });
+    expect(rows.length).toBe(1);
+    // round-trip through the reader used for Google-Forms rows
+    const qs = g.formDefs_().B.questions;
+    const head = ['Timestamp', ...qs.map((q: { title: string }) => q.title)];
+    const rec = g.normalise_('B', rows[0], head, qs, 2);
+    expect(rec).toMatchObject({ session: 'afternoon', departureSlot: '16:45', afternoonDelay: '11-15', method: 'parent_car' });
   });
 });

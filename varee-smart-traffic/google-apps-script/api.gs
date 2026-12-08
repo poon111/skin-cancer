@@ -19,6 +19,7 @@ function doGet(e) {
 function doPost(e) {
   try {
     var body = JSON.parse(e.postData.contents);
+    if (body.action === 'submit') return json_(submit_(body.payload));   // public, anonymous, only while collection is open
     var role = roleFor_(body.token);
     if (!role) return json_({ error: 'unauthorized' });
     var admin = role === 'admin';
@@ -116,4 +117,49 @@ function readObservations_() {
 function addObservation_(o) {
   if (!o || !/^\d{4}-\d{2}-\d{2}$/.test(o.date) || !(o.vehicleCount >= 0)) throw new Error('invalid observation');
   getOrCreateSpreadsheet_().getSheetByName(VST.SHEETS.OBS).appendRow([o.id, o.date, o.period, o.slot, o.vehicleCount, String(o.note || '').slice(0, 200)]);
+}
+
+// ---------- built-in anonymous data collector ----------
+var DAILY_SUBMIT_CAP = 3000;   // simple abuse guard across all surveys
+
+/** Run ONLY after written school approval; closeCollection() stops the in-app collector at once. */
+function openCollection() { PropertiesService.getScriptProperties().setProperty('COLLECTION_OPEN', 'true'); }
+function closeCollection() { PropertiesService.getScriptProperties().setProperty('COLLECTION_OPEN', 'false'); }
+
+function ensureSheet_(ss, k, qs) {
+  var sh = ss.getSheetByName(VST.SHEETS[k]);
+  if (!sh) { sh = ss.insertSheet(VST.SHEETS[k]); sh.appendRow(['Timestamp'].concat(qs.map(function (q) { return q.title; }))); sh.setFrozenRows(1); }
+  return sh;
+}
+
+/** payload = { survey: 'A'|'B'|'C', answers: { key: value | [values] | number } }. Unknown keys are ignored. */
+function submit_(payload) {
+  var props = PropertiesService.getScriptProperties();
+  if (props.getProperty('COLLECTION_OPEN') !== 'true') throw new Error('collection is closed');
+  var k = payload && payload.survey, defs = formDefs_();
+  if (!defs[k]) throw new Error('unknown survey');
+  var qs = defs[k].questions, ans = payload.answers || {}, cells = [];
+  var lock = LockService.getScriptLock(); lock.waitLock(10000);
+  try {
+    var cache = CacheService.getScriptCache(), dayKey = 'n_' + Utilities.formatDate(new Date(), VST.TZ, 'yyyyMMdd');
+    var n = Number(cache.get(dayKey) || 0);
+    if (n >= DAILY_SUBMIT_CAP) throw new Error('daily limit reached');
+    qs.forEach(function (q) {
+      var v = ans[q.key];
+      if (q.type === 'consent') { if (v !== 'yes') throw new Error('consent required'); cells.push('ยินยอม'); return; }
+      var empty = v === undefined || v === null || v === '' || (Array.isArray(v) && !v.length);
+      if (empty) { if (q.required) throw new Error('missing: ' + q.key); cells.push(''); return; }
+      if (q.type === 'choice') { var m = {}; q.choices.forEach(function (c) { m[c[0]] = c[1]; }); if (!m[String(v)]) throw new Error('invalid: ' + q.key); cells.push(m[String(v)]); }
+      else if (q.type === 'checkbox') {
+        var mm = {}; q.choices.forEach(function (c) { mm[c[0]] = c[1]; });
+        if (!Array.isArray(v) || v.some(function (x) { return !mm[String(x)]; })) throw new Error('invalid: ' + q.key);
+        cells.push(v.map(function (x) { return mm[String(x)]; }).join(', '));
+      }
+      else if (q.type === 'scale') { var num = Number(v); if (!(num >= q.low && num <= q.high)) throw new Error('invalid: ' + q.key); cells.push(num); }
+      else if (q.type === 'date') { if (!/^\d{4}-\d{2}-\d{2}$/.test(String(v))) throw new Error('invalid: ' + q.key); cells.push(String(v)); }
+    });
+    ensureSheet_(getOrCreateSpreadsheet_(), k, qs).appendRow([new Date()].concat(cells));
+    cache.put(dayKey, String(n + 1), 90000);
+  } finally { lock.releaseLock(); }
+  return { ok: true };
 }
